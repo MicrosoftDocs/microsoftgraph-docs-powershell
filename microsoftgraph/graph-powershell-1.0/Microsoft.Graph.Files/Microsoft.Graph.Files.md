@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Files
-Module Guid: a28c799f-a361-445e-8167-38d95c809eb9
+Module Guid: 3c9175d4-ad62-4a0d-a929-3c1c5043822a
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.files/?view=graph-powershell-1.0
 Help Version: 1.0.0.0
 Locale: en-US
@@ -173,6 +173,8 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Get-MgDriveItemSubscriptionCount](Get-MgDriveItemSubscriptionCount.md)
 
+### [Get-MgDriveItemSubscriptionVapidPublicKey](Get-MgDriveItemSubscriptionVapidPublicKey.md)
+
 ### [Get-MgDriveItemThumbnail](Get-MgDriveItemThumbnail.md)
 
 ### [Get-MgDriveItemThumbnailCount](Get-MgDriveItemThumbnailCount.md)
@@ -281,6 +283,8 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Get-MgDriveListSubscriptionCount](Get-MgDriveListSubscriptionCount.md)
 
+### [Get-MgDriveListSubscriptionVapidPublicKey](Get-MgDriveListSubscriptionVapidPublicKey.md)
+
 ### [Get-MgDriveRoot](Get-MgDriveRoot.md)
 
 ### [Get-MgDriveRootActivityByInterval](Get-MgDriveRootActivityByInterval.md)
@@ -376,6 +380,8 @@ Microsoft Graph PowerShell Cmdlets
 ### [Get-MgDriveRootSubscription](Get-MgDriveRootSubscription.md)
 
 ### [Get-MgDriveRootSubscriptionCount](Get-MgDriveRootSubscriptionCount.md)
+
+### [Get-MgDriveRootSubscriptionVapidPublicKey](Get-MgDriveRootSubscriptionVapidPublicKey.md)
 
 ### [Get-MgDriveRootThumbnail](Get-MgDriveRootThumbnail.md)
 
@@ -523,6 +529,8 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Get-MgGroupDriveItemSubscriptionCount](Get-MgGroupDriveItemSubscriptionCount.md)
 
+### [Get-MgGroupDriveItemSubscriptionVapidPublicKey](Get-MgGroupDriveItemSubscriptionVapidPublicKey.md)
+
 ### [Get-MgGroupDriveItemThumbnail](Get-MgGroupDriveItemThumbnail.md)
 
 ### [Get-MgGroupDriveItemThumbnailCount](Get-MgGroupDriveItemThumbnailCount.md)
@@ -629,6 +637,8 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Get-MgGroupDriveListSubscriptionCount](Get-MgGroupDriveListSubscriptionCount.md)
 
+### [Get-MgGroupDriveListSubscriptionVapidPublicKey](Get-MgGroupDriveListSubscriptionVapidPublicKey.md)
+
 ### [Get-MgGroupDriveRoot](Get-MgGroupDriveRoot.md)
 
 ### [Get-MgGroupDriveRootActivityByInterval](Get-MgGroupDriveRootActivityByInterval.md)
@@ -724,6 +734,8 @@ Microsoft Graph PowerShell Cmdlets
 ### [Get-MgGroupDriveRootSubscription](Get-MgGroupDriveRootSubscription.md)
 
 ### [Get-MgGroupDriveRootSubscriptionCount](Get-MgGroupDriveRootSubscriptionCount.md)
+
+### [Get-MgGroupDriveRootSubscriptionVapidPublicKey](Get-MgGroupDriveRootSubscriptionVapidPublicKey.md)
 
 ### [Get-MgGroupDriveRootThumbnail](Get-MgGroupDriveRootThumbnail.md)
 
@@ -871,6 +883,8 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Get-MgShareListSubscriptionCount](Get-MgShareListSubscriptionCount.md)
 
+### [Get-MgShareListSubscriptionVapidPublicKey](Get-MgShareListSubscriptionVapidPublicKey.md)
+
 ### [Get-MgSharePermission](Get-MgSharePermission.md)
 
 ### [Get-MgShareRoot](Get-MgShareRoot.md)
@@ -1011,6 +1025,8 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Get-MgUserDriveItemSubscriptionCount](Get-MgUserDriveItemSubscriptionCount.md)
 
+### [Get-MgUserDriveItemSubscriptionVapidPublicKey](Get-MgUserDriveItemSubscriptionVapidPublicKey.md)
+
 ### [Get-MgUserDriveItemThumbnail](Get-MgUserDriveItemThumbnail.md)
 
 ### [Get-MgUserDriveItemThumbnailCount](Get-MgUserDriveItemThumbnailCount.md)
@@ -1117,6 +1133,8 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Get-MgUserDriveListSubscriptionCount](Get-MgUserDriveListSubscriptionCount.md)
 
+### [Get-MgUserDriveListSubscriptionVapidPublicKey](Get-MgUserDriveListSubscriptionVapidPublicKey.md)
+
 ### [Get-MgUserDriveRoot](Get-MgUserDriveRoot.md)
 
 ### [Get-MgUserDriveRootActivityByInterval](Get-MgUserDriveRootActivityByInterval.md)
@@ -1212,6 +1230,8 @@ Microsoft Graph PowerShell Cmdlets
 ### [Get-MgUserDriveRootSubscription](Get-MgUserDriveRootSubscription.md)
 
 ### [Get-MgUserDriveRootSubscriptionCount](Get-MgUserDriveRootSubscriptionCount.md)
+
+### [Get-MgUserDriveRootSubscriptionVapidPublicKey](Get-MgUserDriveRootSubscriptionVapidPublicKey.md)
 
 ### [Get-MgUserDriveRootThumbnail](Get-MgUserDriveRootThumbnail.md)
 
@@ -2139,6 +2159,48 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Restore-MgUserDriveRootVersion](Restore-MgUserDriveRootVersion.md)
 
+### [Revoke-MgDriveItemListItemPermissionGrant](Revoke-MgDriveItemListItemPermissionGrant.md)
+
+### [Revoke-MgDriveItemPermissionGrant](Revoke-MgDriveItemPermissionGrant.md)
+
+### [Revoke-MgDriveListItemPermissionGrant](Revoke-MgDriveListItemPermissionGrant.md)
+
+### [Revoke-MgDriveListPermissionGrant](Revoke-MgDriveListPermissionGrant.md)
+
+### [Revoke-MgDriveRootListItemPermissionGrant](Revoke-MgDriveRootListItemPermissionGrant.md)
+
+### [Revoke-MgDriveRootPermissionGrant](Revoke-MgDriveRootPermissionGrant.md)
+
+### [Revoke-MgGroupDriveItemListItemPermissionGrant](Revoke-MgGroupDriveItemListItemPermissionGrant.md)
+
+### [Revoke-MgGroupDriveItemPermissionGrant](Revoke-MgGroupDriveItemPermissionGrant.md)
+
+### [Revoke-MgGroupDriveListItemPermissionGrant](Revoke-MgGroupDriveListItemPermissionGrant.md)
+
+### [Revoke-MgGroupDriveListPermissionGrant](Revoke-MgGroupDriveListPermissionGrant.md)
+
+### [Revoke-MgGroupDriveRootListItemPermissionGrant](Revoke-MgGroupDriveRootListItemPermissionGrant.md)
+
+### [Revoke-MgGroupDriveRootPermissionGrant](Revoke-MgGroupDriveRootPermissionGrant.md)
+
+### [Revoke-MgShareListItemPermissionGrant](Revoke-MgShareListItemPermissionGrant.md)
+
+### [Revoke-MgShareListPermissionGrant](Revoke-MgShareListPermissionGrant.md)
+
+### [Revoke-MgSharePermissionGrant](Revoke-MgSharePermissionGrant.md)
+
+### [Revoke-MgUserDriveItemListItemPermissionGrant](Revoke-MgUserDriveItemListItemPermissionGrant.md)
+
+### [Revoke-MgUserDriveItemPermissionGrant](Revoke-MgUserDriveItemPermissionGrant.md)
+
+### [Revoke-MgUserDriveListItemPermissionGrant](Revoke-MgUserDriveListItemPermissionGrant.md)
+
+### [Revoke-MgUserDriveListPermissionGrant](Revoke-MgUserDriveListPermissionGrant.md)
+
+### [Revoke-MgUserDriveRootListItemPermissionGrant](Revoke-MgUserDriveRootListItemPermissionGrant.md)
+
+### [Revoke-MgUserDriveRootPermissionGrant](Revoke-MgUserDriveRootPermissionGrant.md)
+
 ### [Search-MgDrive](Search-MgDrive.md)
 
 ### [Search-MgDriveItem](Search-MgDriveItem.md)
@@ -2682,23 +2744,4 @@ Microsoft Graph PowerShell Cmdlets
 ### [Update-MgUserDriveRootThumbnail](Update-MgUserDriveRootThumbnail.md)
 
 ### [Update-MgUserDriveRootVersion](Update-MgUserDriveRootVersion.md)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
