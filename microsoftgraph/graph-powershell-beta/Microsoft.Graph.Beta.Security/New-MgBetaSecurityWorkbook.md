@@ -413,8 +413,8 @@ Maximum length is 256 characters.
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecurityworkbook)
-- [](https://learn.microsoft.com/graph/api/security-post-workbooks?view=graph-rest-beta)
+- [New-MgBetaSecurityWorkbook](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecurityworkbook)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/security-post-workbooks?view=graph-rest-beta)
 
 
 

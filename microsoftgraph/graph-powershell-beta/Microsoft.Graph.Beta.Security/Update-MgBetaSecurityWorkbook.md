@@ -652,8 +652,8 @@ INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/update-mgbetasecurityworkbook)
-- [](https://learn.microsoft.com/graph/api/security-workbook-update?view=graph-rest-beta)
+- [Update-MgBetaSecurityWorkbook](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/update-mgbetasecurityworkbook)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/security-workbook-update?view=graph-rest-beta)
 
 
 

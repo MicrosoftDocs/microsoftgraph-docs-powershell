@@ -496,8 +496,8 @@ INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/remove-mgbetasecurityworkbook)
-- [](https://learn.microsoft.com/graph/api/security-delete-workbooks?view=graph-rest-beta)
+- [Remove-MgBetaSecurityWorkbook](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/remove-mgbetasecurityworkbook)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/security-delete-workbooks?view=graph-rest-beta)
 
 
 
