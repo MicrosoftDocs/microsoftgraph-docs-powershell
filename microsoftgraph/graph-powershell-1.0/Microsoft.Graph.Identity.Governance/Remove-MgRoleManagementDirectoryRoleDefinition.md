@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Identity.Governance-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.identity.governance/remove-mgrolemanagementdirectoryroledefinition
 Locale: en-US
 Module Name: Microsoft.Graph.Identity.Governance
-ms.date: 10/02/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Remove-MgRoleManagementDirectoryRoleDefinition
 ---
@@ -15,6 +15,8 @@ title: Remove-MgRoleManagementDirectoryRoleDefinition
 
 Delete a unifiedRoleDefinition object.
 You can't delete built-in roles.
+Deleting an active custom role definition soft-deletes it.
+You can then restore the role or permanently delete it from the deleted-items collection.
 This feature requires a Microsoft Entra ID P1 or P2 license.
 
 > [!NOTE]
@@ -49,6 +51,8 @@ This cmdlet has the following aliases,
 
 Delete a unifiedRoleDefinition object.
 You can't delete built-in roles.
+Deleting an active custom role definition soft-deletes it.
+You can then restore the role or permanently delete it from the deleted-items collection.
 This feature requires a Microsoft Entra ID P1 or P2 license.
 
 **Permissions**
@@ -456,6 +460,7 @@ INPUTOBJECT `<IIdentityGovernanceIdentity>`: Identity Parameter
   [PrivilegedAccessGroupEligibilityScheduleId <String>]: The unique identifier of privilegedAccessGroupEligibilitySchedule
   [PrivilegedAccessGroupEligibilityScheduleInstanceId <String>]: The unique identifier of privilegedAccessGroupEligibilityScheduleInstance
   [PrivilegedAccessGroupEligibilityScheduleRequestId <String>]: The unique identifier of privilegedAccessGroupEligibilityScheduleRequest
+  [RoleManagementCustomCalloutExtensionId <String>]: The unique identifier of roleManagementCustomCalloutExtension
   [RunId <String>]: The unique identifier of run
   [RunId1 <String>]: The unique identifier of run
   [StartDateTime <DateTime?>]: Usage: startDateTime={startDateTime}
