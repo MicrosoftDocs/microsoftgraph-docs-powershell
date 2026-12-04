@@ -49,16 +49,6 @@ This cmdlet has the following aliases,
 
 Create new navigation property to impactedResources for directory
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AddedDateTime
@@ -735,6 +725,7 @@ All characters and Unicode (all languages) are supported.
 ## RELATED LINKS
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/new-mgbetadirectoryimpactedresource)
+
 
 
 
