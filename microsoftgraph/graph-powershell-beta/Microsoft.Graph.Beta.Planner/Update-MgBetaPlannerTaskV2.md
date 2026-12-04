@@ -90,16 +90,6 @@ This cmdlet has the following aliases,
 
 Update the properties of a task object.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -1865,6 +1855,7 @@ For example, in the access reviews decisions API, this property might record the
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/update-mgbetaplannertaskv2)
 - [](https://learn.microsoft.com/graph/api/task-update?view=graph-rest-beta)
+
 
 
 

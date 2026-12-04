@@ -56,16 +56,6 @@ This cmdlet has the following aliases,
 
 Create a new plan object.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -1980,6 +1970,7 @@ Read-only.
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/new-mgbetaplannerplanv2)
 - [](https://learn.microsoft.com/graph/api/planner-post-plans_v2?view=graph-rest-beta)
+
 
 
 

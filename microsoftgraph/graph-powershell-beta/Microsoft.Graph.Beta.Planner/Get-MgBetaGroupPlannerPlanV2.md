@@ -59,16 +59,6 @@ Read-only.
 Nullable.
 The collection of Planner Graph V4 plans owned by the group.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -All
@@ -587,6 +577,7 @@ INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/get-mgbetagroupplannerplanv2)
 - [](https://learn.microsoft.com/graph/api/plannergroup-list-plans_v2?view=graph-rest-beta)
+
 
 
 

@@ -55,16 +55,6 @@ This cmdlet has the following aliases,
 
 Read the properties and relationships of task object.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -All
@@ -557,6 +547,7 @@ INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/get-mgbetaplannertaskv2)
 - [](https://learn.microsoft.com/graph/api/task-get?view=graph-rest-beta)
 - [](https://learn.microsoft.com/graph/api/plan-list-tasks?view=graph-rest-beta)
+
 
 
 

@@ -44,16 +44,6 @@ This cmdlet has the following aliases,
 
 Delete a task object.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -Break
@@ -415,6 +405,7 @@ INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/remove-mgbetaplannertaskv2)
 - [](https://learn.microsoft.com/graph/api/plan-delete-tasks?view=graph-rest-beta)
+
 
 
 
