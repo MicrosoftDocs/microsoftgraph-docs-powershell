@@ -70,16 +70,6 @@ Revoke access to a listItem or driveItem granted via a sharing link by removing 
 Recipients who already redeemed the link and recipients who only received an invitation both lose access.
 Revoking a grant removes the recipient from this sharing link only; it doesn't remove any access the recipient has through a different sharing link, a direct grant, or membership in a group that has access.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -600,6 +590,7 @@ INPUTOBJECT `<ISitesIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.sites/revoke-mgbetagroupsitepermissiongrant)
 - [](https://learn.microsoft.com/graph/api/permission-revokegrants?view=graph-rest-beta)
+
 
 
 
