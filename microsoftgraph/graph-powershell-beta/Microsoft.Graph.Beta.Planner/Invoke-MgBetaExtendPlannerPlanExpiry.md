@@ -382,7 +382,7 @@ INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/invoke-mgbetaextendplannerplanexpiry)
+- [Invoke-MgBetaExtendPlannerPlanExpiry](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/invoke-mgbetaextendplannerplanexpiry)
 
 
 

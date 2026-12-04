@@ -1532,8 +1532,8 @@ For example, in the access reviews decisions API, this property might record the
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/new-mgbetaplannertaskv2)
-- [](https://learn.microsoft.com/graph/api/plan-post-tasks?view=graph-rest-beta)
+- [New-MgBetaPlannerTaskV2](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/new-mgbetaplannertaskv2)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/plan-post-tasks?view=graph-rest-beta)
 
 
 

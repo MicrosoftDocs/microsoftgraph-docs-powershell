@@ -1853,8 +1853,8 @@ For example, in the access reviews decisions API, this property might record the
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/update-mgbetaplannertaskv2)
-- [](https://learn.microsoft.com/graph/api/task-update?view=graph-rest-beta)
+- [Update-MgBetaPlannerTaskV2](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/update-mgbetaplannertaskv2)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/task-update?view=graph-rest-beta)
 
 
 

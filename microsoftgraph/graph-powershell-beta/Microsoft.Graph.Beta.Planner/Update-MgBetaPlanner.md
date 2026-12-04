@@ -3306,8 +3306,8 @@ Read-only.
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/update-mgbetaplanner)
-- [](https://learn.microsoft.com/graph/api/planner-update?view=graph-rest-beta)
+- [Update-MgBetaPlanner](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/update-mgbetaplanner)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/planner-update?view=graph-rest-beta)
 
 
 
