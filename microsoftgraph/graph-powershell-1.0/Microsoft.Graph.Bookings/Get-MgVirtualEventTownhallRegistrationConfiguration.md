@@ -49,14 +49,6 @@ This cmdlet has the following aliases,
 
 Read the properties and relationships of a virtualEventTownhallRegistrationConfiguration object.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Bookings
-
-Get-MgVirtualEventTownhallRegistrationConfiguration -VirtualEventTownhallId $virtualEventTownhallId
-
 ## PARAMETERS
 
 ### -Break
@@ -371,6 +363,7 @@ INPUTOBJECT `<IBookingsIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.bookings/get-mgvirtualeventtownhallregistrationconfiguration)
 - [](https://learn.microsoft.com/graph/api/virtualeventtownhallregistrationconfiguration-get?view=graph-rest-1.0)
+
 
 
 
