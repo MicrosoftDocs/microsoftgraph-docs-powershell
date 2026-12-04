@@ -15,6 +15,9 @@ title: Get-MgBetaGroupPlanner
 
 Read the properties and relationships of plannerGroup object.
 
+> [!NOTE]
+> To view the v1.0 release of this cmdlet, view [Get-MgGroupPlanner](/powershell/module/Microsoft.Graph.Planner/Get-MgGroupPlanner?view=graph-powershell-1.0)
+
 ## SYNTAX
 
 ### Get (Default)
