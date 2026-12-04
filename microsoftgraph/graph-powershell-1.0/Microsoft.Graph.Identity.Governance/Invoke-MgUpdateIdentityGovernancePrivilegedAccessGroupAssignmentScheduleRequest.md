@@ -74,16 +74,6 @@ This cmdlet has the following aliases,
 Update a privilegedAccessGroupAssignmentScheduleRequest object with the result of a custom extension evaluation.
 This action is used to submit the result of a custom extension evaluation for a role assignment request.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -731,6 +721,7 @@ Required.
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.governance/invoke-mgupdateidentitygovernanceprivilegedaccessgroupassignmentschedulerequest)
 - [](https://learn.microsoft.com/graph/api/privilegedaccessgroupassignmentschedulerequest-updaterequest?view=graph-rest-1.0)
+
 
 
 
