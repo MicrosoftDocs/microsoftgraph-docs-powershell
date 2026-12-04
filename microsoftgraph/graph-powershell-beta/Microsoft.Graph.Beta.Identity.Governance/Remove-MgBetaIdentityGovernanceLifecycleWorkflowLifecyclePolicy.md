@@ -47,16 +47,6 @@ This cmdlet has the following aliases,
 Delete a lifecyclePolicy object.
 This is a soft-delete operation: the policy can be restored with the restore action and appears under the deleted items container until it's permanently removed.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -Break
@@ -510,6 +500,7 @@ INPUTOBJECT `<IIdentityGovernanceIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/remove-mgbetaidentitygovernancelifecycleworkflowlifecyclepolicy)
 - [](https://learn.microsoft.com/graph/api/identitygovernance-lifecyclepolicy-delete?view=graph-rest-beta)
+
 
 
 

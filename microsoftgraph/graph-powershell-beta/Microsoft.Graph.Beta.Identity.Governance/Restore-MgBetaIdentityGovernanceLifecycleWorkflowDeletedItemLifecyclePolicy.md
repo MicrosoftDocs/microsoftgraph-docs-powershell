@@ -47,16 +47,6 @@ This cmdlet has the following aliases,
 Restore a soft-deleted lifecyclePolicy object.
 Use this action to recover a policy that was removed with the delete operation and still appears in the deleted items container.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -Break
@@ -468,6 +458,7 @@ INPUTOBJECT `<IIdentityGovernanceIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/restore-mgbetaidentitygovernancelifecycleworkflowdeleteditemlifecyclepolicy)
 - [](https://learn.microsoft.com/graph/api/identitygovernance-lifecyclepolicy-restore?view=graph-rest-beta)
+
 
 
 
