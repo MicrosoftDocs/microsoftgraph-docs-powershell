@@ -719,8 +719,8 @@ Required.
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.governance/invoke-mgupdaterolemanagemententitlementmanagementroleassignmentschedulerequest)
-- [](https://learn.microsoft.com/graph/api/unifiedroleassignmentschedulerequest-updaterequest?view=graph-rest-1.0)
+- [Invoke-MgUpdateRoleManagementEntitlementManagementRoleAssignmentScheduleRequest](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.governance/invoke-mgupdaterolemanagemententitlementmanagementroleassignmentschedulerequest)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/unifiedroleassignmentschedulerequest-updaterequest?view=graph-rest-1.0)
 
 
 
