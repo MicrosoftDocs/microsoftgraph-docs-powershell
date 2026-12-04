@@ -16,6 +16,9 @@ title: Set-MgUserSettingWorkHourAndLocationOccurrenceCurrentLocation
 Update a user's work location for the current day or current active segment.
 This action quickly updates the user's work location without modifying individual occurrences.
 
+> [!NOTE]
+> To view the beta release of this cmdlet, view [Set-MgBetaUserSettingWorkHourAndLocationOccurrenceCurrentLocation](/powershell/module/Microsoft.Graph.Beta.Users/Set-MgBetaUserSettingWorkHourAndLocationOccurrenceCurrentLocation?view=graph-powershell-beta)
+
 ## SYNTAX
 
 ### SetExpanded (Default)
