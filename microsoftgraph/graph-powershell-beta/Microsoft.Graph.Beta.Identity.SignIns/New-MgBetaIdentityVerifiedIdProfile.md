@@ -56,8 +56,9 @@ This cmdlet has the following aliases,
 Create a new verifiedIdProfile object.
 
 ## EXAMPLES
+### Example 1: Code snippet
 
-### EXAMPLE 1
+```powershell
 
 Import-Module Microsoft.Graph.Beta.Identity.SignIns
 
@@ -69,9 +70,7 @@ $params = @{
 	verifierDid = "did:web:eu.did-dev.contoso.io"
 	priority = 0
 	verifiedIdProfileConfiguration = @{
-		methodType = "tenantCustomCredential"
 		type = "verifiedIdentity"
-		manifestUrl = "https://verifiedid.contoso.com/manifest"
 		acceptedIssuer = "did:web:eu.did-dev.contoso.io"
 		claimBindingSource = "directory"
 		claimBindings = @(
@@ -89,25 +88,19 @@ $params = @{
 		isEnabled = $true
 		sourcePhotoClaimName = "portrait"
 	}
-	mobileDriversLicenseConfiguration = @{
-		acceptedRegions = @(
-		"region-code"
+	verifiedIdUsageConfigurations = @(
+		@{
+			isEnabledForTestOnly = $true
+			purpose = "recovery"
+		}
 	)
-	documentStandard = "document-standard"
-}
-verifiedIdUsageConfigurations = @(
-	@{
-		isEnabledForTestOnly = $true
-		purpose = "verification"
-	}
-)
-selfServiceIssuance = @{
-	isEnabled = $true
-	issuanceUrl = "https://verifiedid.contoso.com/issue"
-}
 }
 
 New-MgBetaIdentityVerifiedIdProfile -BodyParameter $params
+
+```
+This example shows how to use the New-MgBetaIdentityVerifiedIdProfile Cmdlet.
+
 
 ## PARAMETERS
 
