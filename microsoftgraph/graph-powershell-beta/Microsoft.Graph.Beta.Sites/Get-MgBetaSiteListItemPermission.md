@@ -71,16 +71,6 @@ Nullable.
 | Delegated (personal Microsoft account) | Not supported |
 | Application | Sites.Read.All, Sites.FullControl.All, Sites.Manage.All, Sites.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -All
@@ -689,6 +679,7 @@ INPUTOBJECT `<ISitesIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.sites/get-mgbetasitelistitempermission)
 - [](https://learn.microsoft.com/graph/api/listitem-list-permissions?view=graph-rest-beta)
+
 
 
 
