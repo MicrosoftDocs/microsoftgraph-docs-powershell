@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Groups-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.groups/update-mggroup
 Locale: en-US
 Module Name: Microsoft.Graph.Groups
-ms.date: 10/02/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgGroup
 ---
@@ -13,12 +13,9 @@ title: Update-MgGroup
 
 ## SYNOPSIS
 
-Create a new group object if it doesn't exist, or update the properties of an existing group object.\rYou can create or update the following types of group: By default, this operation returns only a subset of the properties for each group.
+Create a new group object if it doesn't exist, or update the properties of an existing group object.\r\nYou can create or update the following types of group: By default, this operation returns only a subset of the properties for each group.
 For a list of properties that are returned by default, see the Properties section of the group resource.
 To get properties that are not returned by default, do a GET operation and specify the properties in a $select OData query option.
-
-> [!NOTE]
-> To view the beta release of this cmdlet, view [Update-MgBetaGroup](/powershell/module/Microsoft.Graph.Beta.Groups/Update-MgBetaGroup?view=graph-powershell-beta)
 
 ## SYNTAX
 
@@ -147,32 +144,20 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Create a new group object if it doesn't exist, or update the properties of an existing group object.\rYou can create or update the following types of group: By default, this operation returns only a subset of the properties for each group.
+Create a new group object if it doesn't exist, or update the properties of an existing group object.\r\nYou can create or update the following types of group: By default, this operation returns only a subset of the properties for each group.
 For a list of properties that are returned by default, see the Properties section of the group resource.
 To get properties that are not returned by default, do a GET operation and specify the properties in a $select OData query option.
 
-**Permissions**
-
-| Permission type | Permissions (from least to most privileged) |
-| --------------- | ------------------------------------------  |
-| Delegated (work or school account) | Group-NestingSupport.ReadWrite.All, Directory.ReadWrite.All, Group-PreferredDataLocation.ReadWrite.All, Group.ManageProtection.All, Group.ReadWrite.All,  |
-| Delegated (personal Microsoft account) | Not supported |
-| Application | Group-NestingSupport.ReadWrite.All, Directory.ReadWrite.All, Group-PreferredDataLocation.ReadWrite.All, Group.ManageProtection.All, Group.ReadWrite.All,  |
-
 ## EXAMPLES
-### Example 1: Update the properties of a group
 
-```powershell
+### EXAMPLE 1
+
 $GroupUpdate= @{
   "Description"= "This is a test group"
   "DisplayName"= "Test Group 1"
 
 Update-MgGroup -GroupId '74a7bfca-7fbc-4a67-b4bb-3ef115b114f1' 
   -BodyParameter $GroupUpdate
-```
-
-In this example, the first command defines a list of all properties that need to be updated and assign then the new values in the variable $GroupUpdate .
-The second command updates the properties of the group specified by the GroupId.
 
 ## PARAMETERS
 
@@ -326,8 +311,8 @@ Requires $select to retrieve.
 This property can be specified during group creation or update.
 However, for cloud security groups, it's immutable once set.
 This property can be updated only in delegated scenarios where the caller requires both the Microsoft Graph permission and a supported administrator role.
-See Key differences from Microsoft 365 group labeling to learn more about managing this property for Microsoft 365 vs.
-cloud security groups.
+To learn more about managing this property for Microsoft 365 vs.
+cloud security groups, see Key differences from Microsoft 365 group labeling.
 To construct, see NOTES section for ASSIGNEDLABELS properties and create a hash table.
 
 ```yaml
@@ -1168,7 +1153,7 @@ HelpMessage: ''
 
 ### -InfoCatalogs
 
-
+.
 
 ```yaml
 Type: System.String[]
@@ -1943,7 +1928,7 @@ HelpMessage: ''
 
 ### -OrganizationId
 
-
+.
 
 ```yaml
 Type: System.String
@@ -2007,7 +1992,7 @@ HelpMessage: ''
 
 ### -PermissionGrants
 
-
+.
 To construct, see NOTES section for PERMISSIONGRANTS properties and create a hash table.
 
 ```yaml
@@ -2865,7 +2850,7 @@ HelpMessage: ''
 
 ### -WelcomeMessageEnabled
 
-
+.
 
 ```yaml
 Type: System.Management.Automation.SwitchParameter
@@ -2989,8 +2974,8 @@ Requires $select to retrieve.
 This property can be specified during group creation or update.
 However, for cloud security groups, it's immutable once set.
 This property can be updated only in delegated scenarios where the caller requires both the Microsoft Graph permission and a supported administrator role.
-See Key differences from Microsoft 365 group labeling to learn more about managing this property for Microsoft 365 vs.
-cloud security groups.
+To learn more about managing this property for Microsoft 365 vs.
+cloud security groups, see Key differences from Microsoft 365 group labeling.
   [DisplayName <String>]: The display name of the label.
 Read-only.
   [LabelId <String>]: The unique identifier of the label.
@@ -3004,7 +2989,7 @@ IDs are available in servicePlans > servicePlanId in the tenant's subscribedSkus
   [SkuId <String>]: The unique identifier for the SKU.
 Corresponds to the skuId from subscribedSkus or companySubscription.
 
-BODYPARAMETER `<IMicrosoftGraphGroup>`: group
+BODYPARAMETER <IMicrosoftGraphGroup>: group
   [(Any) <Object>]: This indicates any property can be added to this object.
   [DeletedDateTime <DateTime?>]: Date and time when this object was deleted.
 Always null when the object hasn't been deleted.
@@ -3056,8 +3041,8 @@ Requires $select to retrieve.
 This property can be specified during group creation or update.
 However, for cloud security groups, it's immutable once set.
 This property can be updated only in delegated scenarios where the caller requires both the Microsoft Graph permission and a supported administrator role.
-See Key differences from Microsoft 365 group labeling to learn more about managing this property for Microsoft 365 vs.
-cloud security groups.
+To learn more about managing this property for Microsoft 365 vs.
+cloud security groups, see Key differences from Microsoft 365 group labeling.
     [DisplayName <String>]: The display name of the label.
 Read-only.
     [LabelId <String>]: The unique identifier of the label.
@@ -3843,6 +3828,13 @@ Read-only.
           [DisplayName <String>]: The name of the device on which Platform Credential is registered.
           [KeyStrength <String>]: authenticationMethodKeyStrength
           [Platform <String>]: authenticationMethodPlatform
+        [ResourceAccountKeyAuthenticationMethods <IMicrosoftGraphResourceAccountKeyAuthenticationMethod[]>]: Represents the resource account key credentials registered to a user for authentication on shared devices.
+          [CreatedDateTime <DateTime?>]: Represents the date and time when an entity was created.
+Read-only.
+          [Id <String>]: The unique identifier for an entity.
+Read-only.
+          [Device <IMicrosoftGraphDevice>]: device
+          [DisplayName <String>]: The display name of the resource account key credential as shown in the Teams Room interface.
         [SoftwareOathMethods <IMicrosoftGraphSoftwareOathAuthenticationMethod[]>]: The software OATH time-based one-time password (TOTP) applications registered to a user for authentication.
           [CreatedDateTime <DateTime?>]: Represents the date and time when an entity was created.
 Read-only.
@@ -4038,7 +4030,7 @@ Always set to en-us.
           [Mentions <IMicrosoftGraphChatMessageMention[]>]: List of entities mentioned in the chat message.
 Supported entities are: user, bot, team, channel, chat, and tag.
             [Id <Int32?>]: Index of an entity being mentioned in the specified chatMessage.
-Matches the {index} value in the corresponding `<at id='{index}'>` tag in the message body.
+Matches the {index} value in the corresponding <at id='{index}'> tag in the message body.
             [MentionText <String>]: String used to represent the mention.
 For example, a user's display name, a team name.
             [Mentioned <IMicrosoftGraphChatMessageMentionedIdentitySet>]: chatMessageMentionedIdentitySet
@@ -5074,6 +5066,26 @@ The value allows the client to validate the authenticity of the notification rec
 Specifies the resource that is monitored for changes.
 Don't include the base URL (https://graph.microsoft.com/v1.0/).
 See the possible resource path values for each supported resource.
+                  [VapidPublicKey <String>]: Optional.
+The application server's VAPID public key, base64url-encoded (P-256 uncompressed point, 65 bytes pre-encoding).
+Obtained by calling the getVapidPublicKey function on the subscription collection.
+The browser passes this value to PushManager.subscribe({ applicationServerKey: vapidPublicKey }) to bind the push subscription to this server identity.
+Required when notificationUrl targets a known Web Push service origin (for example, *.push.apple.com, fcm.googleapis.com, updates.push.services.mozilla.com); rejected with 400 Bad Request if supplied on a standard webhook subscription.
+For more information, see RFC 8292.
+                  [WebPushEncryptionP256DhPublicKey <String>]: Optional.
+The subscriber's ECDH public key, base64url-encoded (P-256 uncompressed point, 65 bytes pre-encoding).
+Obtained from the browser via PushSubscription.getKey('p256dh').
+Used as the peer public key during ECDH key agreement to derive the per-message content encryption key for RFC 8291 payload encryption.
+Required when notificationUrl targets a known Web Push service origin; rejected with 400 Bad Request if supplied on a standard webhook subscription.
+For more information, see RFC 8291 Section 3.
+                  [WebPushEncryptionSecret <String>]: Optional.
+The subscriber's auth secret, base64url-encoded (16 bytes pre-encoding).
+Obtained from the browser via PushSubscription.getKey('auth').
+Used as the HMAC-SHA-256 salt for the HKDF combine step that derives key material for RFC 8291 payload encryption.
+Write-only: this value is never returned in GET responses (returned as null).
+Treat as a secret.
+Required when notificationUrl targets a known Web Push service origin; rejected with 400 Bad Request if supplied on a standard webhook subscription.
+For more information, see RFC 8291 Section 3.
                 [Thumbnails <IMicrosoftGraphThumbnailSet[]>]: Collection of thumbnailSet objects associated with the item.
 For more information, see getting thumbnails.
 Read-only.
@@ -7451,9 +7463,9 @@ This attribute returns an empty string.Requires $select to retrieve.
         [Id <String>]: The unique identifier for an entity.
 Read-only.
         [Activity <String>]: The supplemental information to a user's availability.
-Possible values are available, away, beRightBack, busy, doNotDisturb, offline, outOfOffice, presenceUnknown.
+Possible values are Available, Away, BeRightBack, Busy, DoNotDisturb, Offline, OutOfOffice, PresenceUnknown.
         [Availability <String>]: The base presence information for a user.
-Possible values are available, away, beRightBack, busy, doNotDisturb, focusing, inACall, inAMeeting, offline, presenting, presenceUnknown.
+Possible values are Available, Away, BeRightBack, Busy, DoNotDisturb, Focusing, InACall, InAMeeting, Offline, Presenting, PresenceUnknown.
         [OutOfOfficeSettings <IMicrosoftGraphOutOfOfficeSettings>]: outOfOfficeSettings
           [(Any) <Object>]: This indicates any property can be added to this object.
           [IsOutOfOffice <Boolean?>]: If true, either of the following is met:The current time falls within the out-of-office window configured in Outlook or Teams.An event marked as 'Show as Out of Office' appears on the user's calendar.Otherwise, false.
@@ -8046,8 +8058,8 @@ By convention, this value should map to the user's email name.
 The general format is alias@domain, where the domain must be present in the tenant's collection of verified domains.
 This property is required when a user is created.
 The verified domains for the tenant can be accessed from the verifiedDomains property of organization.NOTE: This property can't contain accent characters.
-Only the following characters are allowed A - Z, a - z, 0 - 9, ', ., -, _, !, #, ^, ~,
- 
+Only the following characters are allowed A - Z, a - z, 0 - 9, ' .
+- _ ! # ^ ~.
 For the complete list of allowed characters, see username policies.
 Returned by default.
 Supports $filter (eq, ne, not, ge, le, in, startsWith, endsWith) and $orderby.
@@ -8355,7 +8367,7 @@ Returned by default.
 Nullable.
   [WelcomeMessageEnabled <Boolean?>]: 
 
-CALENDAR `<IMicrosoftGraphCalendar>`: calendar
+CALENDAR <IMicrosoftGraphCalendar>: calendar
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -8966,14 +8978,14 @@ Returned by default.
 This property can be set when the conversation is created, but it cannot be updated.
   [UniqueSenders <String[]>]: All the users that sent a message to this Conversation.
 
-CREATEDONBEHALFOF `<IMicrosoftGraphDirectoryObject>`: directoryObject
+CREATEDONBEHALFOF <IMicrosoftGraphDirectoryObject>: directoryObject
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
   [DeletedDateTime <DateTime?>]: Date and time when this object was deleted.
 Always null when the object hasn't been deleted.
 
-DRIVE `<IMicrosoftGraphDrive>`: drive
+DRIVE <IMicrosoftGraphDrive>: drive
   [(Any) <Object>]: This indicates any property can be added to this object.
   [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -9430,6 +9442,13 @@ Read-only.
         [DisplayName <String>]: The name of the device on which Platform Credential is registered.
         [KeyStrength <String>]: authenticationMethodKeyStrength
         [Platform <String>]: authenticationMethodPlatform
+      [ResourceAccountKeyAuthenticationMethods <IMicrosoftGraphResourceAccountKeyAuthenticationMethod[]>]: Represents the resource account key credentials registered to a user for authentication on shared devices.
+        [CreatedDateTime <DateTime?>]: Represents the date and time when an entity was created.
+Read-only.
+        [Id <String>]: The unique identifier for an entity.
+Read-only.
+        [Device <IMicrosoftGraphDevice>]: device
+        [DisplayName <String>]: The display name of the resource account key credential as shown in the Teams Room interface.
       [SoftwareOathMethods <IMicrosoftGraphSoftwareOathAuthenticationMethod[]>]: The software OATH time-based one-time password (TOTP) applications registered to a user for authentication.
         [CreatedDateTime <DateTime?>]: Represents the date and time when an entity was created.
 Read-only.
@@ -9877,7 +9896,7 @@ Always set to en-us.
         [Mentions <IMicrosoftGraphChatMessageMention[]>]: List of entities mentioned in the chat message.
 Supported entities are: user, bot, team, channel, chat, and tag.
           [Id <Int32?>]: Index of an entity being mentioned in the specified chatMessage.
-Matches the {index} value in the corresponding `<at id='{index}'>` tag in the message body.
+Matches the {index} value in the corresponding <at id='{index}'> tag in the message body.
           [MentionText <String>]: String used to represent the mention.
 For example, a user's display name, a team name.
           [Mentioned <IMicrosoftGraphChatMessageMentionedIdentitySet>]: chatMessageMentionedIdentitySet
@@ -10913,6 +10932,26 @@ The value allows the client to validate the authenticity of the notification rec
 Specifies the resource that is monitored for changes.
 Don't include the base URL (https://graph.microsoft.com/v1.0/).
 See the possible resource path values for each supported resource.
+                [VapidPublicKey <String>]: Optional.
+The application server's VAPID public key, base64url-encoded (P-256 uncompressed point, 65 bytes pre-encoding).
+Obtained by calling the getVapidPublicKey function on the subscription collection.
+The browser passes this value to PushManager.subscribe({ applicationServerKey: vapidPublicKey }) to bind the push subscription to this server identity.
+Required when notificationUrl targets a known Web Push service origin (for example, *.push.apple.com, fcm.googleapis.com, updates.push.services.mozilla.com); rejected with 400 Bad Request if supplied on a standard webhook subscription.
+For more information, see RFC 8292.
+                [WebPushEncryptionP256DhPublicKey <String>]: Optional.
+The subscriber's ECDH public key, base64url-encoded (P-256 uncompressed point, 65 bytes pre-encoding).
+Obtained from the browser via PushSubscription.getKey('p256dh').
+Used as the peer public key during ECDH key agreement to derive the per-message content encryption key for RFC 8291 payload encryption.
+Required when notificationUrl targets a known Web Push service origin; rejected with 400 Bad Request if supplied on a standard webhook subscription.
+For more information, see RFC 8291 Section 3.
+                [WebPushEncryptionSecret <String>]: Optional.
+The subscriber's auth secret, base64url-encoded (16 bytes pre-encoding).
+Obtained from the browser via PushSubscription.getKey('auth').
+Used as the HMAC-SHA-256 salt for the HKDF combine step that derives key material for RFC 8291 payload encryption.
+Write-only: this value is never returned in GET responses (returned as null).
+Treat as a secret.
+Required when notificationUrl targets a known Web Push service origin; rejected with 400 Bad Request if supplied on a standard webhook subscription.
+For more information, see RFC 8291 Section 3.
               [Thumbnails <IMicrosoftGraphThumbnailSet[]>]: Collection of thumbnailSet objects associated with the item.
 For more information, see getting thumbnails.
 Read-only.
@@ -12013,8 +12052,8 @@ Requires $select to retrieve.
 This property can be specified during group creation or update.
 However, for cloud security groups, it's immutable once set.
 This property can be updated only in delegated scenarios where the caller requires both the Microsoft Graph permission and a supported administrator role.
-See Key differences from Microsoft 365 group labeling to learn more about managing this property for Microsoft 365 vs.
-cloud security groups.
+To learn more about managing this property for Microsoft 365 vs.
+cloud security groups, see Key differences from Microsoft 365 group labeling.
           [DisplayName <String>]: The display name of the label.
 Read-only.
           [LabelId <String>]: The unique identifier of the label.
@@ -13667,9 +13706,9 @@ This attribute returns an empty string.Requires $select to retrieve.
       [Id <String>]: The unique identifier for an entity.
 Read-only.
       [Activity <String>]: The supplemental information to a user's availability.
-Possible values are available, away, beRightBack, busy, doNotDisturb, offline, outOfOffice, presenceUnknown.
+Possible values are Available, Away, BeRightBack, Busy, DoNotDisturb, Offline, OutOfOffice, PresenceUnknown.
       [Availability <String>]: The base presence information for a user.
-Possible values are available, away, beRightBack, busy, doNotDisturb, focusing, inACall, inAMeeting, offline, presenting, presenceUnknown.
+Possible values are Available, Away, BeRightBack, Busy, DoNotDisturb, Focusing, InACall, InAMeeting, Offline, Presenting, PresenceUnknown.
       [OutOfOfficeSettings <IMicrosoftGraphOutOfOfficeSettings>]: outOfOfficeSettings
         [(Any) <Object>]: This indicates any property can be added to this object.
         [IsOutOfOffice <Boolean?>]: If true, either of the following is met:The current time falls within the out-of-office window configured in Outlook or Teams.An event marked as 'Show as Out of Office' appears on the user's calendar.Otherwise, false.
@@ -14259,8 +14298,8 @@ By convention, this value should map to the user's email name.
 The general format is alias@domain, where the domain must be present in the tenant's collection of verified domains.
 This property is required when a user is created.
 The verified domains for the tenant can be accessed from the verifiedDomains property of organization.NOTE: This property can't contain accent characters.
-Only the following characters are allowed A - Z, a - z, 0 - 9, ', ., -, _, !, #, ^, ~,
- 
+Only the following characters are allowed A - Z, a - z, 0 - 9, ' .
+- _ ! # ^ ~.
 For the complete list of allowed characters, see username policies.
 Returned by default.
 Supports $filter (eq, ne, not, ge, le, in, startsWith, endsWith) and $orderby.
@@ -14781,6 +14820,13 @@ Read-only.
         [DisplayName <String>]: The name of the device on which Platform Credential is registered.
         [KeyStrength <String>]: authenticationMethodKeyStrength
         [Platform <String>]: authenticationMethodPlatform
+      [ResourceAccountKeyAuthenticationMethods <IMicrosoftGraphResourceAccountKeyAuthenticationMethod[]>]: Represents the resource account key credentials registered to a user for authentication on shared devices.
+        [CreatedDateTime <DateTime?>]: Represents the date and time when an entity was created.
+Read-only.
+        [Id <String>]: The unique identifier for an entity.
+Read-only.
+        [Device <IMicrosoftGraphDevice>]: device
+        [DisplayName <String>]: The display name of the resource account key credential as shown in the Teams Room interface.
       [SoftwareOathMethods <IMicrosoftGraphSoftwareOathAuthenticationMethod[]>]: The software OATH time-based one-time password (TOTP) applications registered to a user for authentication.
         [CreatedDateTime <DateTime?>]: Represents the date and time when an entity was created.
 Read-only.
@@ -15228,7 +15274,7 @@ Always set to en-us.
         [Mentions <IMicrosoftGraphChatMessageMention[]>]: List of entities mentioned in the chat message.
 Supported entities are: user, bot, team, channel, chat, and tag.
           [Id <Int32?>]: Index of an entity being mentioned in the specified chatMessage.
-Matches the {index} value in the corresponding `<at id='{index}'>` tag in the message body.
+Matches the {index} value in the corresponding <at id='{index}'> tag in the message body.
           [MentionText <String>]: String used to represent the mention.
 For example, a user's display name, a team name.
           [Mentioned <IMicrosoftGraphChatMessageMentionedIdentitySet>]: chatMessageMentionedIdentitySet
@@ -16264,6 +16310,26 @@ The value allows the client to validate the authenticity of the notification rec
 Specifies the resource that is monitored for changes.
 Don't include the base URL (https://graph.microsoft.com/v1.0/).
 See the possible resource path values for each supported resource.
+                [VapidPublicKey <String>]: Optional.
+The application server's VAPID public key, base64url-encoded (P-256 uncompressed point, 65 bytes pre-encoding).
+Obtained by calling the getVapidPublicKey function on the subscription collection.
+The browser passes this value to PushManager.subscribe({ applicationServerKey: vapidPublicKey }) to bind the push subscription to this server identity.
+Required when notificationUrl targets a known Web Push service origin (for example, *.push.apple.com, fcm.googleapis.com, updates.push.services.mozilla.com); rejected with 400 Bad Request if supplied on a standard webhook subscription.
+For more information, see RFC 8292.
+                [WebPushEncryptionP256DhPublicKey <String>]: Optional.
+The subscriber's ECDH public key, base64url-encoded (P-256 uncompressed point, 65 bytes pre-encoding).
+Obtained from the browser via PushSubscription.getKey('p256dh').
+Used as the peer public key during ECDH key agreement to derive the per-message content encryption key for RFC 8291 payload encryption.
+Required when notificationUrl targets a known Web Push service origin; rejected with 400 Bad Request if supplied on a standard webhook subscription.
+For more information, see RFC 8291 Section 3.
+                [WebPushEncryptionSecret <String>]: Optional.
+The subscriber's auth secret, base64url-encoded (16 bytes pre-encoding).
+Obtained from the browser via PushSubscription.getKey('auth').
+Used as the HMAC-SHA-256 salt for the HKDF combine step that derives key material for RFC 8291 payload encryption.
+Write-only: this value is never returned in GET responses (returned as null).
+Treat as a secret.
+Required when notificationUrl targets a known Web Push service origin; rejected with 400 Bad Request if supplied on a standard webhook subscription.
+For more information, see RFC 8291 Section 3.
               [Thumbnails <IMicrosoftGraphThumbnailSet[]>]: Collection of thumbnailSet objects associated with the item.
 For more information, see getting thumbnails.
 Read-only.
@@ -17364,8 +17430,8 @@ Requires $select to retrieve.
 This property can be specified during group creation or update.
 However, for cloud security groups, it's immutable once set.
 This property can be updated only in delegated scenarios where the caller requires both the Microsoft Graph permission and a supported administrator role.
-See Key differences from Microsoft 365 group labeling to learn more about managing this property for Microsoft 365 vs.
-cloud security groups.
+To learn more about managing this property for Microsoft 365 vs.
+cloud security groups, see Key differences from Microsoft 365 group labeling.
           [DisplayName <String>]: The display name of the label.
 Read-only.
           [LabelId <String>]: The unique identifier of the label.
@@ -19018,9 +19084,9 @@ This attribute returns an empty string.Requires $select to retrieve.
       [Id <String>]: The unique identifier for an entity.
 Read-only.
       [Activity <String>]: The supplemental information to a user's availability.
-Possible values are available, away, beRightBack, busy, doNotDisturb, offline, outOfOffice, presenceUnknown.
+Possible values are Available, Away, BeRightBack, Busy, DoNotDisturb, Offline, OutOfOffice, PresenceUnknown.
       [Availability <String>]: The base presence information for a user.
-Possible values are available, away, beRightBack, busy, doNotDisturb, focusing, inACall, inAMeeting, offline, presenting, presenceUnknown.
+Possible values are Available, Away, BeRightBack, Busy, DoNotDisturb, Focusing, InACall, InAMeeting, Offline, Presenting, PresenceUnknown.
       [OutOfOfficeSettings <IMicrosoftGraphOutOfOfficeSettings>]: outOfOfficeSettings
         [(Any) <Object>]: This indicates any property can be added to this object.
         [IsOutOfOffice <Boolean?>]: If true, either of the following is met:The current time falls within the out-of-office window configured in Outlook or Teams.An event marked as 'Show as Out of Office' appears on the user's calendar.Otherwise, false.
@@ -19610,8 +19676,8 @@ By convention, this value should map to the user's email name.
 The general format is alias@domain, where the domain must be present in the tenant's collection of verified domains.
 This property is required when a user is created.
 The verified domains for the tenant can be accessed from the verifiedDomains property of organization.NOTE: This property can't contain accent characters.
-Only the following characters are allowed A - Z, a - z, 0 - 9, ', ., -, _, !, #, ^, ~,
- 
+Only the following characters are allowed A - Z, a - z, 0 - 9, ' .
+- _ ! # ^ ~.
 For the complete list of allowed characters, see username policies.
 Returned by default.
 Supports $filter (eq, ne, not, ge, le, in, startsWith, endsWith) and $orderby.
@@ -19949,7 +20015,7 @@ Once renewed, the group expiration is extended by the number of days defined.
   [ManagedGroupTypes <String>]: The group type for which the expiration policy applies.
 Possible values are All, Selected or None.
 
-INPUTOBJECT `<IGroupsIdentity>`: Identity Parameter
+INPUTOBJECT <IGroupsIdentity>: Identity Parameter
   [AttachmentId <String>]: The unique identifier of attachment
   [ConversationId <String>]: The unique identifier of conversation
   [ConversationThreadId <String>]: The unique identifier of conversationThread
@@ -19970,7 +20036,7 @@ INPUTOBJECT `<IGroupsIdentity>`: Identity Parameter
   [StartDateTime <String>]: Usage: startDateTime='{startDateTime}'
   [UniqueName <String>]: Alternate key of group
 
-LICENSEPROCESSINGSTATE `<IMicrosoftGraphLicenseProcessingState>`: licenseProcessingState
+LICENSEPROCESSINGSTATE <IMicrosoftGraphLicenseProcessingState>: licenseProcessingState
   [(Any) <Object>]: This indicates any property can be added to this object.
   [State <String>]: 
 
@@ -20001,7 +20067,7 @@ Read-only.
   [DeletedDateTime <DateTime?>]: Date and time when this object was deleted.
 Always null when the object hasn't been deleted.
 
-ONENOTE `<IMicrosoftGraphOnenote>`: onenote
+ONENOTE <IMicrosoftGraphOnenote>: onenote
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -20175,7 +20241,7 @@ Nullable.
  Read-only.
 Nullable.
 
-ONPREMISESEXTENSIONATTRIBUTES `<IMicrosoftGraphOnPremisesExtensionAttributes>`: onPremisesExtensionAttributes
+ONPREMISESEXTENSIONATTRIBUTES <IMicrosoftGraphOnPremisesExtensionAttributes>: onPremisesExtensionAttributes
   [(Any) <Object>]: This indicates any property can be added to this object.
   [ExtensionAttribute1 <String>]: First customizable extension attribute.
   [ExtensionAttribute10 <String>]: Tenth customizable extension attribute.
@@ -20205,7 +20271,7 @@ Other objects contain the same value for the property.
 Current possible values: UserPrincipalName or ProxyAddress
   [Value <String>]: Value of the property causing the error.
 
-ONPREMISESSYNCBEHAVIOR `<IMicrosoftGraphOnPremisesSyncBehavior>`: onPremisesSyncBehavior
+ONPREMISESSYNCBEHAVIOR <IMicrosoftGraphOnPremisesSyncBehavior>: onPremisesSyncBehavior
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -20243,7 +20309,7 @@ Read-only.
   [ResourceAppId <String>]: ID of the Microsoft Entra app that is hosting the resource.
 Read-only.
 
-PHOTO `<IMicrosoftGraphProfilePhoto>`: profilePhoto
+PHOTO <IMicrosoftGraphProfilePhoto>: profilePhoto
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -20262,7 +20328,7 @@ Read-only.
   [Width <Int32?>]: The width of the photo.
 Read-only.
 
-PLANNER `<IMicrosoftGraphPlannerGroup>`: plannerGroup
+PLANNER <IMicrosoftGraphPlannerGroup>: plannerGroup
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -20904,6 +20970,13 @@ Read-only.
         [DisplayName <String>]: The name of the device on which Platform Credential is registered.
         [KeyStrength <String>]: authenticationMethodKeyStrength
         [Platform <String>]: authenticationMethodPlatform
+      [ResourceAccountKeyAuthenticationMethods <IMicrosoftGraphResourceAccountKeyAuthenticationMethod[]>]: Represents the resource account key credentials registered to a user for authentication on shared devices.
+        [CreatedDateTime <DateTime?>]: Represents the date and time when an entity was created.
+Read-only.
+        [Id <String>]: The unique identifier for an entity.
+Read-only.
+        [Device <IMicrosoftGraphDevice>]: device
+        [DisplayName <String>]: The display name of the resource account key credential as shown in the Teams Room interface.
       [SoftwareOathMethods <IMicrosoftGraphSoftwareOathAuthenticationMethod[]>]: The software OATH time-based one-time password (TOTP) applications registered to a user for authentication.
         [CreatedDateTime <DateTime?>]: Represents the date and time when an entity was created.
 Read-only.
@@ -21351,7 +21424,7 @@ Always set to en-us.
         [Mentions <IMicrosoftGraphChatMessageMention[]>]: List of entities mentioned in the chat message.
 Supported entities are: user, bot, team, channel, chat, and tag.
           [Id <Int32?>]: Index of an entity being mentioned in the specified chatMessage.
-Matches the {index} value in the corresponding `<at id='{index}'>` tag in the message body.
+Matches the {index} value in the corresponding <at id='{index}'> tag in the message body.
           [MentionText <String>]: String used to represent the mention.
 For example, a user's display name, a team name.
           [Mentioned <IMicrosoftGraphChatMessageMentionedIdentitySet>]: chatMessageMentionedIdentitySet
@@ -22329,6 +22402,26 @@ The value allows the client to validate the authenticity of the notification rec
 Specifies the resource that is monitored for changes.
 Don't include the base URL (https://graph.microsoft.com/v1.0/).
 See the possible resource path values for each supported resource.
+          [VapidPublicKey <String>]: Optional.
+The application server's VAPID public key, base64url-encoded (P-256 uncompressed point, 65 bytes pre-encoding).
+Obtained by calling the getVapidPublicKey function on the subscription collection.
+The browser passes this value to PushManager.subscribe({ applicationServerKey: vapidPublicKey }) to bind the push subscription to this server identity.
+Required when notificationUrl targets a known Web Push service origin (for example, *.push.apple.com, fcm.googleapis.com, updates.push.services.mozilla.com); rejected with 400 Bad Request if supplied on a standard webhook subscription.
+For more information, see RFC 8292.
+          [WebPushEncryptionP256DhPublicKey <String>]: Optional.
+The subscriber's ECDH public key, base64url-encoded (P-256 uncompressed point, 65 bytes pre-encoding).
+Obtained from the browser via PushSubscription.getKey('p256dh').
+Used as the peer public key during ECDH key agreement to derive the per-message content encryption key for RFC 8291 payload encryption.
+Required when notificationUrl targets a known Web Push service origin; rejected with 400 Bad Request if supplied on a standard webhook subscription.
+For more information, see RFC 8291 Section 3.
+          [WebPushEncryptionSecret <String>]: Optional.
+The subscriber's auth secret, base64url-encoded (16 bytes pre-encoding).
+Obtained from the browser via PushSubscription.getKey('auth').
+Used as the HMAC-SHA-256 salt for the HKDF combine step that derives key material for RFC 8291 payload encryption.
+Write-only: this value is never returned in GET responses (returned as null).
+Treat as a secret.
+Required when notificationUrl targets a known Web Push service origin; rejected with 400 Bad Request if supplied on a standard webhook subscription.
+For more information, see RFC 8291 Section 3.
         [Thumbnails <IMicrosoftGraphThumbnailSet[]>]: Collection of thumbnailSet objects associated with the item.
 For more information, see getting thumbnails.
 Read-only.
@@ -23277,8 +23370,8 @@ Requires $select to retrieve.
 This property can be specified during group creation or update.
 However, for cloud security groups, it's immutable once set.
 This property can be updated only in delegated scenarios where the caller requires both the Microsoft Graph permission and a supported administrator role.
-See Key differences from Microsoft 365 group labeling to learn more about managing this property for Microsoft 365 vs.
-cloud security groups.
+To learn more about managing this property for Microsoft 365 vs.
+cloud security groups, see Key differences from Microsoft 365 group labeling.
           [DisplayName <String>]: The display name of the label.
 Read-only.
           [LabelId <String>]: The unique identifier of the label.
@@ -25094,9 +25187,9 @@ This attribute returns an empty string.Requires $select to retrieve.
       [Id <String>]: The unique identifier for an entity.
 Read-only.
       [Activity <String>]: The supplemental information to a user's availability.
-Possible values are available, away, beRightBack, busy, doNotDisturb, offline, outOfOffice, presenceUnknown.
+Possible values are Available, Away, BeRightBack, Busy, DoNotDisturb, Offline, OutOfOffice, PresenceUnknown.
       [Availability <String>]: The base presence information for a user.
-Possible values are available, away, beRightBack, busy, doNotDisturb, focusing, inACall, inAMeeting, offline, presenting, presenceUnknown.
+Possible values are Available, Away, BeRightBack, Busy, DoNotDisturb, Focusing, InACall, InAMeeting, Offline, Presenting, PresenceUnknown.
       [OutOfOfficeSettings <IMicrosoftGraphOutOfOfficeSettings>]: outOfOfficeSettings
         [(Any) <Object>]: This indicates any property can be added to this object.
         [IsOutOfOffice <Boolean?>]: If true, either of the following is met:The current time falls within the out-of-office window configured in Outlook or Teams.An event marked as 'Show as Out of Office' appears on the user's calendar.Otherwise, false.
@@ -25686,8 +25779,8 @@ By convention, this value should map to the user's email name.
 The general format is alias@domain, where the domain must be present in the tenant's collection of verified domains.
 This property is required when a user is created.
 The verified domains for the tenant can be accessed from the verifiedDomains property of organization.NOTE: This property can't contain accent characters.
-Only the following characters are allowed A - Z, a - z, 0 - 9, ', ., -, _, !, #, ^, ~,
- 
+Only the following characters are allowed A - Z, a - z, 0 - 9, ' .
+- _ ! # ^ ~.
 For the complete list of allowed characters, see username policies.
 Returned by default.
 Supports $filter (eq, ne, not, ge, le, in, startsWith, endsWith) and $orderby.
@@ -25799,7 +25892,7 @@ Read-only.
 This relationship can only be used to load a specific term set.
   [TermStores <IMicrosoftGraphTermStore[]>]: The collection of termStores under this site.
 
-TEAM `<IMicrosoftGraphTeam>`: team
+TEAM <IMicrosoftGraphTeam>: team
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -26310,6 +26403,13 @@ Read-only.
             [DisplayName <String>]: The name of the device on which Platform Credential is registered.
             [KeyStrength <String>]: authenticationMethodKeyStrength
             [Platform <String>]: authenticationMethodPlatform
+          [ResourceAccountKeyAuthenticationMethods <IMicrosoftGraphResourceAccountKeyAuthenticationMethod[]>]: Represents the resource account key credentials registered to a user for authentication on shared devices.
+            [CreatedDateTime <DateTime?>]: Represents the date and time when an entity was created.
+Read-only.
+            [Id <String>]: The unique identifier for an entity.
+Read-only.
+            [Device <IMicrosoftGraphDevice>]: device
+            [DisplayName <String>]: The display name of the resource account key credential as shown in the Teams Room interface.
           [SoftwareOathMethods <IMicrosoftGraphSoftwareOathAuthenticationMethod[]>]: The software OATH time-based one-time password (TOTP) applications registered to a user for authentication.
             [CreatedDateTime <DateTime?>]: Represents the date and time when an entity was created.
 Read-only.
@@ -26718,7 +26818,7 @@ Always set to en-us.
             [Mentions <IMicrosoftGraphChatMessageMention[]>]: List of entities mentioned in the chat message.
 Supported entities are: user, bot, team, channel, chat, and tag.
               [Id <Int32?>]: Index of an entity being mentioned in the specified chatMessage.
-Matches the {index} value in the corresponding `<at id='{index}'>` tag in the message body.
+Matches the {index} value in the corresponding <at id='{index}'> tag in the message body.
               [MentionText <String>]: String used to represent the mention.
 For example, a user's display name, a team name.
               [Mentioned <IMicrosoftGraphChatMessageMentionedIdentitySet>]: chatMessageMentionedIdentitySet
@@ -27740,6 +27840,26 @@ The value allows the client to validate the authenticity of the notification rec
 Specifies the resource that is monitored for changes.
 Don't include the base URL (https://graph.microsoft.com/v1.0/).
 See the possible resource path values for each supported resource.
+              [VapidPublicKey <String>]: Optional.
+The application server's VAPID public key, base64url-encoded (P-256 uncompressed point, 65 bytes pre-encoding).
+Obtained by calling the getVapidPublicKey function on the subscription collection.
+The browser passes this value to PushManager.subscribe({ applicationServerKey: vapidPublicKey }) to bind the push subscription to this server identity.
+Required when notificationUrl targets a known Web Push service origin (for example, *.push.apple.com, fcm.googleapis.com, updates.push.services.mozilla.com); rejected with 400 Bad Request if supplied on a standard webhook subscription.
+For more information, see RFC 8292.
+              [WebPushEncryptionP256DhPublicKey <String>]: Optional.
+The subscriber's ECDH public key, base64url-encoded (P-256 uncompressed point, 65 bytes pre-encoding).
+Obtained from the browser via PushSubscription.getKey('p256dh').
+Used as the peer public key during ECDH key agreement to derive the per-message content encryption key for RFC 8291 payload encryption.
+Required when notificationUrl targets a known Web Push service origin; rejected with 400 Bad Request if supplied on a standard webhook subscription.
+For more information, see RFC 8291 Section 3.
+              [WebPushEncryptionSecret <String>]: Optional.
+The subscriber's auth secret, base64url-encoded (16 bytes pre-encoding).
+Obtained from the browser via PushSubscription.getKey('auth').
+Used as the HMAC-SHA-256 salt for the HKDF combine step that derives key material for RFC 8291 payload encryption.
+Write-only: this value is never returned in GET responses (returned as null).
+Treat as a secret.
+Required when notificationUrl targets a known Web Push service origin; rejected with 400 Bad Request if supplied on a standard webhook subscription.
+For more information, see RFC 8291 Section 3.
             [System <IMicrosoftGraphSystemFacet>]: systemFacet
               [(Any) <Object>]: This indicates any property can be added to this object.
           [Owner <IMicrosoftGraphIdentitySet>]: identitySet
@@ -29269,9 +29389,9 @@ This attribute returns an empty string.Requires $select to retrieve.
           [Id <String>]: The unique identifier for an entity.
 Read-only.
           [Activity <String>]: The supplemental information to a user's availability.
-Possible values are available, away, beRightBack, busy, doNotDisturb, offline, outOfOffice, presenceUnknown.
+Possible values are Available, Away, BeRightBack, Busy, DoNotDisturb, Offline, OutOfOffice, PresenceUnknown.
           [Availability <String>]: The base presence information for a user.
-Possible values are available, away, beRightBack, busy, doNotDisturb, focusing, inACall, inAMeeting, offline, presenting, presenceUnknown.
+Possible values are Available, Away, BeRightBack, Busy, DoNotDisturb, Focusing, InACall, InAMeeting, Offline, Presenting, PresenceUnknown.
           [OutOfOfficeSettings <IMicrosoftGraphOutOfOfficeSettings>]: outOfOfficeSettings
             [(Any) <Object>]: This indicates any property can be added to this object.
             [IsOutOfOffice <Boolean?>]: If true, either of the following is met:The current time falls within the out-of-office window configured in Outlook or Teams.An event marked as 'Show as Out of Office' appears on the user's calendar.Otherwise, false.
@@ -29516,8 +29636,8 @@ Requires $select to retrieve.
 This property can be specified during group creation or update.
 However, for cloud security groups, it's immutable once set.
 This property can be updated only in delegated scenarios where the caller requires both the Microsoft Graph permission and a supported administrator role.
-See Key differences from Microsoft 365 group labeling to learn more about managing this property for Microsoft 365 vs.
-cloud security groups.
+To learn more about managing this property for Microsoft 365 vs.
+cloud security groups, see Key differences from Microsoft 365 group labeling.
                 [DisplayName <String>]: The display name of the label.
 Read-only.
                 [LabelId <String>]: The unique identifier of the label.
@@ -30237,8 +30357,8 @@ By convention, this value should map to the user's email name.
 The general format is alias@domain, where the domain must be present in the tenant's collection of verified domains.
 This property is required when a user is created.
 The verified domains for the tenant can be accessed from the verifiedDomains property of organization.NOTE: This property can't contain accent characters.
-Only the following characters are allowed A - Z, a - z, 0 - 9, ', ., -, _, !, #, ^, ~,
- 
+Only the following characters are allowed A - Z, a - z, 0 - 9, ' .
+- _ ! # ^ ~.
 For the complete list of allowed characters, see username policies.
 Returned by default.
 Supports $filter (eq, ne, not, ge, le, in, startsWith, endsWith) and $orderby.
@@ -31250,27 +31370,5 @@ Always null when the object hasn't been deleted.
 
 ## RELATED LINKS
 
-- [Update-MgGroup](https://learn.microsoft.com/powershell/module/microsoft.graph.groups/update-mggroup)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/group-upsert?view=graph-rest-1.0)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.groups/update-mggroup)
+- [](https://learn.microsoft.com/graph/api/group-upsert?view=graph-rest-1.0)
