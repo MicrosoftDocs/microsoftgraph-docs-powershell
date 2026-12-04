@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Calendar-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.calendar/get-mgbetausercalendardelta
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Calendar
-ms.date: 08/07/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Get-MgBetaUserCalendarDelta
 ---
@@ -13,6 +13,7 @@ title: Get-MgBetaUserCalendarDelta
 
 ## SYNOPSIS
 
+Get a set of calendar resources added, updated, or deleted in a user's mailbox.
 Typically, synchronizing calendars in a mailbox in a local store entails a round of multiple delta function calls.
 The initial call is a full synchronization, and every subsequent delta call in the same round gets the incremental changes (additions, deletions, or updates).
 Using deltas allows you to incrementally maintain and synchronize a local store of calendars in the specified mailbox.
@@ -47,6 +48,7 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
+Get a set of calendar resources added, updated, or deleted in a user's mailbox.
 Typically, synchronizing calendars in a mailbox in a local store entails a round of multiple delta function calls.
 The initial call is a full synchronization, and every subsequent delta call in the same round gets the incremental changes (additions, deletions, or updates).
 Using deltas allows you to incrementally maintain and synchronize a local store of calendars in the specified mailbox.
