@@ -386,7 +386,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER <IPathsCdcc6IDirectoryImpactedresourcesMicrosoftGraphAddtagPostRequestbodyContentApplicationJsonSchema>: .
+BODYPARAMETER `<IPathsCdcc6IDirectoryImpactedresourcesMicrosoftGraphAddtagPostRequestbodyContentApplicationJsonSchema>`: .
   [(Any) <Object>]: This indicates any property can be added to this object.
   [DisplayName <String>]: 
   [ResourceIds <String[]>]:
@@ -396,3 +396,25 @@ BODYPARAMETER <IPathsCdcc6IDirectoryImpactedresourcesMicrosoftGraphAddtagPostReq
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/add-mgbetabulkdirectoryimpactedresourcetag)
 - [](https://learn.microsoft.com/graph/api/impactedresource-addtag-collection?view=graph-rest-beta)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

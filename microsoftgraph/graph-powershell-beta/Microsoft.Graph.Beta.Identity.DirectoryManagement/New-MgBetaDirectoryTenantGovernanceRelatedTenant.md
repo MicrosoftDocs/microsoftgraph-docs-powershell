@@ -502,7 +502,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-APPB2BSIGNINACTIVITYMETRICS <IMicrosoftGraphB2BSignInActivityMetrics>: b2BSignInActivityMetrics
+APPB2BSIGNINACTIVITYMETRICS `<IMicrosoftGraphB2BSignInActivityMetrics>`: b2BSignInActivityMetrics
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -540,7 +540,7 @@ This value is the key of the resource.
 Read-only.
     [UpdateDateTime <DateTime?>]: Timestamp that represents the most recent time B2B registration data was aggregated and have sufficiently changed for the related tenant.
 
-B2BREGISTRATIONMETRICS <IMicrosoftGraphB2BRegistrationMetrics>: b2bRegistrationMetrics
+B2BREGISTRATIONMETRICS `<IMicrosoftGraphB2BRegistrationMetrics>`: b2bRegistrationMetrics
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -574,7 +574,7 @@ This value is the key of the resource.
 Read-only.
     [UpdateDateTime <DateTime?>]: Timestamp that represents the most recent time B2B registration data was aggregated and have sufficiently changed for the related tenant.
 
-B2BSIGNINACTIVITYMETRICS <IMicrosoftGraphB2BSignInActivityMetrics>: b2BSignInActivityMetrics
+B2BSIGNINACTIVITYMETRICS `<IMicrosoftGraphB2BSignInActivityMetrics>`: b2BSignInActivityMetrics
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -612,7 +612,7 @@ This value is the key of the resource.
 Read-only.
     [UpdateDateTime <DateTime?>]: Timestamp that represents the most recent time B2B registration data was aggregated and have sufficiently changed for the related tenant.
 
-BILLINGMETRICS <IMicrosoftGraphBillingMetrics>: billingMetrics
+BILLINGMETRICS `<IMicrosoftGraphBillingMetrics>`: billingMetrics
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -656,7 +656,7 @@ This value is the key of the resource.
 Read-only.
     [UpdateDateTime <DateTime?>]: Timestamp that represents when billing metrics are aggregated and have sufficiently changed for the related tenant.
 
-BODYPARAMETER <IMicrosoftGraphRelatedTenant>: relatedTenant
+BODYPARAMETER `<IMicrosoftGraphRelatedTenant>`: relatedTenant
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -777,7 +777,7 @@ This collection is returned only when explicitly requested by using a nested $ex
 Read-only.
       [UpdateDateTime <DateTime?>]: Timestamp that represents when multitenant application metrics are aggregated and have sufficiently changed for the related tenant.
 
-MULTITENANTAPPLICATIONMETRICS <IMicrosoftGraphMultiTenantApplicationMetrics>: multiTenantApplicationMetrics
+MULTITENANTAPPLICATIONMETRICS `<IMicrosoftGraphMultiTenantApplicationMetrics>`: multiTenantApplicationMetrics
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -815,3 +815,25 @@ Read-only.
 ## RELATED LINKS
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/new-mgbetadirectorytenantgovernancerelatedtenant)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
