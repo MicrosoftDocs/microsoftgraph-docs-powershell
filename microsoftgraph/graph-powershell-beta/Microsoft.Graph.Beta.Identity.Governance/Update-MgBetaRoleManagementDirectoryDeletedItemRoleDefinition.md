@@ -999,7 +999,7 @@ Not supported for custom roles.
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/update-mgbetarolemanagementdirectorydeleteditemroledefinition)
+- [Update-MgBetaRoleManagementDirectoryDeletedItemRoleDefinition](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/update-mgbetarolemanagementdirectorydeleteditemroledefinition)
 
 
 

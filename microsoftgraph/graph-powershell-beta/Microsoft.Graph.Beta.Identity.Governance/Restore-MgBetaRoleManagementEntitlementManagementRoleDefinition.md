@@ -454,8 +454,8 @@ INPUTOBJECT `<IIdentityGovernanceIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/restore-mgbetarolemanagemententitlementmanagementroledefinition)
-- [](https://learn.microsoft.com/graph/api/unifiedroledefinition-restore?view=graph-rest-beta)
+- [Restore-MgBetaRoleManagementEntitlementManagementRoleDefinition](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/restore-mgbetarolemanagemententitlementmanagementroledefinition)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/unifiedroledefinition-restore?view=graph-rest-beta)
 
 
 

@@ -1000,7 +1000,7 @@ Not supported for custom roles.
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/new-mgbetarolemanagemententitlementmanagementdeleteditemroledefinitioninheritpermissionfrom)
+- [New-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinitionInheritPermissionFrom](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/new-mgbetarolemanagemententitlementmanagementdeleteditemroledefinitioninheritpermissionfrom)
 
 
 

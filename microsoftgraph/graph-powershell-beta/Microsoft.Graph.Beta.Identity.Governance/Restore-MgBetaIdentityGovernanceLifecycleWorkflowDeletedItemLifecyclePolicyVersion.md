@@ -478,8 +478,8 @@ INPUTOBJECT `<IIdentityGovernanceIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/restore-mgbetaidentitygovernancelifecycleworkflowdeleteditemlifecyclepolicyversion)
-- [](https://learn.microsoft.com/graph/api/identitygovernance-lifecyclepolicy-restore?view=graph-rest-beta)
+- [Restore-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyVersion](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/restore-mgbetaidentitygovernancelifecycleworkflowdeleteditemlifecyclepolicyversion)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/identitygovernance-lifecyclepolicy-restore?view=graph-rest-beta)
 
 
 
