@@ -50,14 +50,6 @@ This cmdlet has the following aliases,
 
 Get all retained targeted messages sent to a specific user in group chats and channels.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Teams
-
-Get-MgUserTeamworkRetainedTargetedMessage -UserId $userId
-
 ## PARAMETERS
 
 ### -Break
@@ -517,6 +509,7 @@ INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.teams/get-mguserteamworkretainedtargetedmessage)
 - [](https://learn.microsoft.com/graph/api/userteamwork-getallretainedtargetedmessages?view=graph-rest-1.0)
+
 
 
 
