@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Identity.Governance-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.identity.governance/invoke-mgpreviewidentitygovernancelifecycleworkflowtaskfailure
 Locale: en-US
 Module Name: Microsoft.Graph.Identity.Governance
-ms.date: 10/02/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Invoke-MgPreviewIdentityGovernanceLifecycleWorkflowTaskFailure
 ---
@@ -16,9 +16,6 @@ title: Invoke-MgPreviewIdentityGovernanceLifecycleWorkflowTaskFailure
 Validate the tasks configured in a workflow to check for configuration errors.
 This action identifies any tasks that would fail during execution, allowing you to fix issues before running the workflow.
 Returns an empty collection if no task failures are detected.
-
-> [!NOTE]
-> To view the beta release of this cmdlet, view [Invoke-MgBetaPreviewIdentityGovernanceLifecycleWorkflowTaskFailure](/powershell/module/Microsoft.Graph.Beta.Identity.Governance/Invoke-MgBetaPreviewIdentityGovernanceLifecycleWorkflowTaskFailure?view=graph-powershell-beta)
 
 ## SYNTAX
 
@@ -51,6 +48,20 @@ This cmdlet has the following aliases,
 Validate the tasks configured in a workflow to check for configuration errors.
 This action identifies any tasks that would fail during execution, allowing you to fix issues before running the workflow.
 Returns an empty collection if no task failures are detected.
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+Import-Module Microsoft.Graph.Identity.Governance
+
+Invoke-MgPreviewIdentityGovernanceLifecycleWorkflowTaskFailure -WorkflowId $workflowId
+
+### EXAMPLE 2
+
+Import-Module Microsoft.Graph.Identity.Governance
+
+Invoke-MgPreviewIdentityGovernanceLifecycleWorkflowTaskFailure -WorkflowId $workflowId
 
 ## PARAMETERS
 
@@ -340,7 +351,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-INPUTOBJECT `<IIdentityGovernanceIdentity>`: Identity Parameter
+INPUTOBJECT <IIdentityGovernanceIdentity>: Identity Parameter
   [AccessPackageAssignmentId <String>]: The unique identifier of accessPackageAssignment
   [AccessPackageAssignmentPolicyId <String>]: The unique identifier of accessPackageAssignmentPolicy
   [AccessPackageAssignmentRequestId <String>]: The unique identifier of accessPackageAssignmentRequest
@@ -394,6 +405,7 @@ INPUTOBJECT `<IIdentityGovernanceIdentity>`: Identity Parameter
   [PrivilegedAccessGroupEligibilityScheduleId <String>]: The unique identifier of privilegedAccessGroupEligibilitySchedule
   [PrivilegedAccessGroupEligibilityScheduleInstanceId <String>]: The unique identifier of privilegedAccessGroupEligibilityScheduleInstance
   [PrivilegedAccessGroupEligibilityScheduleRequestId <String>]: The unique identifier of privilegedAccessGroupEligibilityScheduleRequest
+  [RoleManagementCustomCalloutExtensionId <String>]: The unique identifier of roleManagementCustomCalloutExtension
   [RunId <String>]: The unique identifier of run
   [RunId1 <String>]: The unique identifier of run
   [StartDateTime <DateTime?>]: Usage: startDateTime={startDateTime}
@@ -423,28 +435,5 @@ INPUTOBJECT `<IIdentityGovernanceIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [Invoke-MgPreviewIdentityGovernanceLifecycleWorkflowTaskFailure](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.governance/invoke-mgpreviewidentitygovernancelifecycleworkflowtaskfailure)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/identitygovernance-workflow-previewtaskfailures?view=graph-rest-1.0)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.governance/invoke-mgpreviewidentitygovernancelifecycleworkflowtaskfailure)
+- [](https://learn.microsoft.com/graph/api/identitygovernance-workflow-previewtaskfailures?view=graph-rest-1.0)
