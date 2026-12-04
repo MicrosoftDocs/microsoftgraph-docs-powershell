@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/invoke-mgbetamarkdirectoryrecommendationplanned
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Identity.DirectoryManagement
-ms.date: 09/22/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Invoke-MgBetaMarkDirectoryRecommendationPlanned
 ---
@@ -13,7 +13,7 @@ title: Invoke-MgBetaMarkDirectoryRecommendationPlanned
 
 ## SYNOPSIS
 
-Invoke action markPlanned
+Mark a recommendation object as planned and update its status to planned.
 
 ## SYNTAX
 
@@ -42,7 +42,7 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Invoke action markPlanned
+Mark a recommendation object as planned and update its status to planned.
 
 **Permissions**
 
@@ -412,6 +412,7 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 ## RELATED LINKS
 
 - [Invoke-MgBetaMarkDirectoryRecommendationPlanned](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/invoke-mgbetamarkdirectoryrecommendationplanned)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/recommendation-markplanned?view=graph-rest-beta)
 
 
 

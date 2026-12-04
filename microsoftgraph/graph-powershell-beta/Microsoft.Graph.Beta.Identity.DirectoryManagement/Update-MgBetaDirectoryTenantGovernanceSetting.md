@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/update-mgbetadirectorytenantgovernancesetting
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Identity.DirectoryManagement
-ms.date: 09/22/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaDirectoryTenantGovernanceSetting
 ---
@@ -15,6 +15,9 @@ title: Update-MgBetaDirectoryTenantGovernanceSetting
 
 Update the canReceiveInvitations property of the tenantGovernanceSetting singleton.
 This property controls whether the tenant can receive governance invitations.
+
+> [!NOTE]
+> To view the v1.0 release of this cmdlet, view [Update-MgDirectoryTenantGovernanceSetting](/powershell/module/Microsoft.Graph.Identity.DirectoryManagement/Update-MgDirectoryTenantGovernanceSetting?view=graph-powershell-1.0)
 
 ## SYNTAX
 
@@ -133,7 +136,10 @@ HelpMessage: ''
 
 ### -CanReceiveInvitations
 
-
+Indicates whether the tenant can receive governance invitations.
+When set to false, the tenant cannot receive new governance invitations.
+When set to true, other tenants can send your tenant invitations by providing your tenant id or domain name.
+Default value is false.
 
 ```yaml
 Type: System.Management.Automation.SwitchParameter
@@ -261,7 +267,10 @@ HelpMessage: ''
 
 ### -IsRelatedTenantsEnabled
 
-
+Indicates whether the related tenants feature is enabled for tenant discovery.
+When set to false, related tenant APIs don't work.
+This property can be enabled by calling the enableRelatedTenants action.
+Default value is false.
 
 ```yaml
 Type: System.Management.Automation.SwitchParameter
@@ -421,8 +430,14 @@ BODYPARAMETER `<IMicrosoftGraphTenantGovernanceSetting>`: tenantGovernanceSettin
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
-  [CanReceiveInvitations <Boolean?>]: 
-  [IsRelatedTenantsEnabled <Boolean?>]:
+  [CanReceiveInvitations <Boolean?>]: Indicates whether the tenant can receive governance invitations.
+When set to false, the tenant cannot receive new governance invitations.
+When set to true, other tenants can send your tenant invitations by providing your tenant id or domain name.
+Default value is false.
+  [IsRelatedTenantsEnabled <Boolean?>]: Indicates whether the related tenants feature is enabled for tenant discovery.
+When set to false, related tenant APIs don't work.
+This property can be enabled by calling the enableRelatedTenants action.
+Default value is false.
 
 
 ## RELATED LINKS

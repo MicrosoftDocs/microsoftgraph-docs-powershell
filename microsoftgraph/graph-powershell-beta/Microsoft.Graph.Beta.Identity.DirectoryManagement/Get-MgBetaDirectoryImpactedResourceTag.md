@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/get-mgbetadirectoryimpactedresourcetag
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Identity.DirectoryManagement
-ms.date: 09/22/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Get-MgBetaDirectoryImpactedResourceTag
 ---
@@ -13,7 +13,8 @@ title: Get-MgBetaDirectoryImpactedResourceTag
 
 ## SYNOPSIS
 
-Get tags from directory
+The user-defined free-form labels applied to the impactedResource.
+The collection isn't directly writable; tags are created and removed through the addTag and removeTag actions.
 
 ## SYNTAX
 
@@ -55,7 +56,8 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Get tags from directory
+The user-defined free-form labels applied to the impactedResource.
+The collection isn't directly writable; tags are created and removed through the addTag and removeTag actions.
 
 ## PARAMETERS
 

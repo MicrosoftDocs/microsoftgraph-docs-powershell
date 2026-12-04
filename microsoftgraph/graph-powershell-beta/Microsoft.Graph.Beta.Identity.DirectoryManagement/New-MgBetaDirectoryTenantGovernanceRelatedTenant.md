@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/new-mgbetadirectorytenantgovernancerelatedtenant
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Identity.DirectoryManagement
-ms.date: 09/22/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgBetaDirectoryTenantGovernanceRelatedTenant
 ---
@@ -14,6 +14,9 @@ title: New-MgBetaDirectoryTenantGovernanceRelatedTenant
 ## SYNOPSIS
 
 Create new navigation property to relatedTenants for directory
+
+> [!NOTE]
+> To view the v1.0 release of this cmdlet, view [New-MgDirectoryTenantGovernanceRelatedTenant](/powershell/module/Microsoft.Graph.Identity.DirectoryManagement/New-MgDirectoryTenantGovernanceRelatedTenant?view=graph-powershell-1.0)
 
 ## SYNTAX
 
@@ -228,7 +231,8 @@ HelpMessage: ''
 
 ### -CreatedDateTime
 
-
+The date and time when the related tenant was discovered.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
 
 ```yaml
 Type: System.DateTime
@@ -497,31 +501,37 @@ APPB2BSIGNINACTIVITYMETRICS `<IMicrosoftGraphB2BSignInActivityMetrics>`: b2BSign
 Read-only.
   [Initial <IMicrosoftGraphB2BSignInActivityMetricsInitial>]: b2BSignInActivityMetricsInitial
     [(Any) <Object>]: This indicates any property can be added to this object.
-    [InboundMonthlyTotalApplications <Decimal?>]: 
-    [InboundMonthlyTotalUsers <Decimal?>]: 
-    [OutboundMonthlyTotalApplications <Decimal?>]: 
-    [OutboundMonthlyTotalUsers <Decimal?>]: 
-    [WatermarkDateTime <DateTime?>]: 
+    [InboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by inbound users in the last month.
+    [InboundMonthlyTotalUsers <Decimal?>]: The total number of unique inbound users with sign-in activity in the last month.
+    [OutboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by outbound users in the last month.
+    [OutboundMonthlyTotalUsers <Decimal?>]: The total number of unique outbound users with sign-in activity in the last month.
+    [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [CreatedDateTime <DateTime?>]: 
-  [InvestigationHints <IMicrosoftGraphInvestigationActionStep[]>]: 
+    [CreatedDateTime <DateTime?>]: Timestamp that represents when the time B2B sign-in activity content was initially aggregated for the related tenant.
+  [InvestigationHints <IMicrosoftGraphInvestigationActionStep[]>]: Ordered drill-in guidance for investigating sign-in user and application counts.
+This collection is returned only when explicitly requested by using a nested $expand query parameter, for example $expand=b2BSignInActivityMetrics($expand=investigationHints).
     [ActionUrl <IMicrosoftGraphInvestigationActionUrl>]: investigationActionUrl
       [(Any) <Object>]: This indicates any property can be added to this object.
-      [DisplayName <String>]: 
-      [Url <String>]: 
-    [StepNumber <String>]: 
-    [Text <String>]: 
+      [DisplayName <String>]: A machine-readable directive that describes how a client should run the step, in the form metricPath§operation§input§output (for example, b2BRegistrationMetrics.recent.inboundTotalUsers§single§§$verifiedDomains).
+Clients use this value to chain steps together and to interpret the output of the associated url.
+      [Url <String>]: A Microsoft Graph or Azure Resource Manager (ARM) URL template that the client invokes to retrieve the drill-in data for the step.
+The template can include placeholders such as {@id}, {startDate}, {endDate}, or {sourceDomain} that the client resolves from the related tenant, the caller context, or the output of earlier steps.
+This value can be empty for steps that only transform data returned by a previous step.
+    [StepNumber <String>]: The one-based order, as a string, in which the step should be evaluated by a client.
+Steps are intended to be run in ascending stepNumber order because later steps can depend on the output of earlier steps.
+This value is the key of the resource.
+    [Text <String>]: Human-readable guidance that explains what the step does and why it's useful for investigating the related metric.
   [Recent <IMicrosoftGraphB2BSignInActivityMetricsRecent>]: b2BSignInActivityMetricsRecent
     [(Any) <Object>]: This indicates any property can be added to this object.
-    [InboundMonthlyTotalApplications <Decimal?>]: 
-    [InboundMonthlyTotalUsers <Decimal?>]: 
-    [OutboundMonthlyTotalApplications <Decimal?>]: 
-    [OutboundMonthlyTotalUsers <Decimal?>]: 
-    [WatermarkDateTime <DateTime?>]: 
+    [InboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by inbound users in the last month.
+    [InboundMonthlyTotalUsers <Decimal?>]: The total number of unique inbound users with sign-in activity in the last month.
+    [OutboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by outbound users in the last month.
+    [OutboundMonthlyTotalUsers <Decimal?>]: The total number of unique outbound users with sign-in activity in the last month.
+    [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [UpdateDateTime <DateTime?>]: 
+    [UpdateDateTime <DateTime?>]: Timestamp that represents the most recent time B2B registration data was aggregated and have sufficiently changed for the related tenant.
 
 B2BREGISTRATIONMETRICS `<IMicrosoftGraphB2BRegistrationMetrics>`: b2bRegistrationMetrics
   [(Any) <Object>]: This indicates any property can be added to this object.
@@ -529,27 +539,33 @@ B2BREGISTRATIONMETRICS `<IMicrosoftGraphB2BRegistrationMetrics>`: b2bRegistratio
 Read-only.
   [Initial <IMicrosoftGraphB2BRegistrationMetricsInitial>]: b2BRegistrationMetricsInitial
     [(Any) <Object>]: This indicates any property can be added to this object.
-    [InboundTotalUsers <Decimal?>]: 
-    [OutboundTotalUsers <Decimal?>]: 
-    [WatermarkDateTime <DateTime?>]: 
+    [InboundTotalUsers <Decimal?>]: The total number of inbound B2B guest users registered.
+    [OutboundTotalUsers <Decimal?>]: The total number of outbound B2B users from this tenant registered in other tenants.
+    [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [CreatedDateTime <DateTime?>]: 
-  [InvestigationHints <IMicrosoftGraphInvestigationActionStep[]>]: 
+    [CreatedDateTime <DateTime?>]: Timestamp that represents the date time that B2B registration data was initially aggregated.
+  [InvestigationHints <IMicrosoftGraphInvestigationActionStep[]>]: Ordered drill-in guidance for investigating B2B registration metrics.
+This collection is returned only when explicitly requested by using a nested $expand query parameter, for example $expand=b2BRegistrationMetrics($expand=investigationHints).
     [ActionUrl <IMicrosoftGraphInvestigationActionUrl>]: investigationActionUrl
       [(Any) <Object>]: This indicates any property can be added to this object.
-      [DisplayName <String>]: 
-      [Url <String>]: 
-    [StepNumber <String>]: 
-    [Text <String>]: 
+      [DisplayName <String>]: A machine-readable directive that describes how a client should run the step, in the form metricPath§operation§input§output (for example, b2BRegistrationMetrics.recent.inboundTotalUsers§single§§$verifiedDomains).
+Clients use this value to chain steps together and to interpret the output of the associated url.
+      [Url <String>]: A Microsoft Graph or Azure Resource Manager (ARM) URL template that the client invokes to retrieve the drill-in data for the step.
+The template can include placeholders such as {@id}, {startDate}, {endDate}, or {sourceDomain} that the client resolves from the related tenant, the caller context, or the output of earlier steps.
+This value can be empty for steps that only transform data returned by a previous step.
+    [StepNumber <String>]: The one-based order, as a string, in which the step should be evaluated by a client.
+Steps are intended to be run in ascending stepNumber order because later steps can depend on the output of earlier steps.
+This value is the key of the resource.
+    [Text <String>]: Human-readable guidance that explains what the step does and why it's useful for investigating the related metric.
   [Recent <IMicrosoftGraphB2BRegistrationMetricsRecent>]: b2BRegistrationMetricsRecent
     [(Any) <Object>]: This indicates any property can be added to this object.
-    [InboundTotalUsers <Decimal?>]: 
-    [OutboundTotalUsers <Decimal?>]: 
-    [WatermarkDateTime <DateTime?>]: 
+    [InboundTotalUsers <Decimal?>]: The total number of inbound B2B guest users registered.
+    [OutboundTotalUsers <Decimal?>]: The total number of outbound B2B users from this tenant registered in other tenants.
+    [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [UpdateDateTime <DateTime?>]: 
+    [UpdateDateTime <DateTime?>]: Timestamp that represents the most recent time B2B registration data was aggregated and have sufficiently changed for the related tenant.
 
 B2BSIGNINACTIVITYMETRICS `<IMicrosoftGraphB2BSignInActivityMetrics>`: b2BSignInActivityMetrics
   [(Any) <Object>]: This indicates any property can be added to this object.
@@ -557,31 +573,37 @@ B2BSIGNINACTIVITYMETRICS `<IMicrosoftGraphB2BSignInActivityMetrics>`: b2BSignInA
 Read-only.
   [Initial <IMicrosoftGraphB2BSignInActivityMetricsInitial>]: b2BSignInActivityMetricsInitial
     [(Any) <Object>]: This indicates any property can be added to this object.
-    [InboundMonthlyTotalApplications <Decimal?>]: 
-    [InboundMonthlyTotalUsers <Decimal?>]: 
-    [OutboundMonthlyTotalApplications <Decimal?>]: 
-    [OutboundMonthlyTotalUsers <Decimal?>]: 
-    [WatermarkDateTime <DateTime?>]: 
+    [InboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by inbound users in the last month.
+    [InboundMonthlyTotalUsers <Decimal?>]: The total number of unique inbound users with sign-in activity in the last month.
+    [OutboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by outbound users in the last month.
+    [OutboundMonthlyTotalUsers <Decimal?>]: The total number of unique outbound users with sign-in activity in the last month.
+    [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [CreatedDateTime <DateTime?>]: 
-  [InvestigationHints <IMicrosoftGraphInvestigationActionStep[]>]: 
+    [CreatedDateTime <DateTime?>]: Timestamp that represents when the time B2B sign-in activity content was initially aggregated for the related tenant.
+  [InvestigationHints <IMicrosoftGraphInvestigationActionStep[]>]: Ordered drill-in guidance for investigating sign-in user and application counts.
+This collection is returned only when explicitly requested by using a nested $expand query parameter, for example $expand=b2BSignInActivityMetrics($expand=investigationHints).
     [ActionUrl <IMicrosoftGraphInvestigationActionUrl>]: investigationActionUrl
       [(Any) <Object>]: This indicates any property can be added to this object.
-      [DisplayName <String>]: 
-      [Url <String>]: 
-    [StepNumber <String>]: 
-    [Text <String>]: 
+      [DisplayName <String>]: A machine-readable directive that describes how a client should run the step, in the form metricPath§operation§input§output (for example, b2BRegistrationMetrics.recent.inboundTotalUsers§single§§$verifiedDomains).
+Clients use this value to chain steps together and to interpret the output of the associated url.
+      [Url <String>]: A Microsoft Graph or Azure Resource Manager (ARM) URL template that the client invokes to retrieve the drill-in data for the step.
+The template can include placeholders such as {@id}, {startDate}, {endDate}, or {sourceDomain} that the client resolves from the related tenant, the caller context, or the output of earlier steps.
+This value can be empty for steps that only transform data returned by a previous step.
+    [StepNumber <String>]: The one-based order, as a string, in which the step should be evaluated by a client.
+Steps are intended to be run in ascending stepNumber order because later steps can depend on the output of earlier steps.
+This value is the key of the resource.
+    [Text <String>]: Human-readable guidance that explains what the step does and why it's useful for investigating the related metric.
   [Recent <IMicrosoftGraphB2BSignInActivityMetricsRecent>]: b2BSignInActivityMetricsRecent
     [(Any) <Object>]: This indicates any property can be added to this object.
-    [InboundMonthlyTotalApplications <Decimal?>]: 
-    [InboundMonthlyTotalUsers <Decimal?>]: 
-    [OutboundMonthlyTotalApplications <Decimal?>]: 
-    [OutboundMonthlyTotalUsers <Decimal?>]: 
-    [WatermarkDateTime <DateTime?>]: 
+    [InboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by inbound users in the last month.
+    [InboundMonthlyTotalUsers <Decimal?>]: The total number of unique inbound users with sign-in activity in the last month.
+    [OutboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by outbound users in the last month.
+    [OutboundMonthlyTotalUsers <Decimal?>]: The total number of unique outbound users with sign-in activity in the last month.
+    [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [UpdateDateTime <DateTime?>]: 
+    [UpdateDateTime <DateTime?>]: Timestamp that represents the most recent time B2B registration data was aggregated and have sufficiently changed for the related tenant.
 
 BILLINGMETRICS `<IMicrosoftGraphBillingMetrics>`: billingMetrics
   [(Any) <Object>]: This indicates any property can be added to this object.
@@ -589,37 +611,43 @@ BILLINGMETRICS `<IMicrosoftGraphBillingMetrics>`: billingMetrics
 Read-only.
   [Initial <IMicrosoftGraphBillingMetricsInitial>]: billingMetricsInitial
     [(Any) <Object>]: This indicates any property can be added to this object.
-    [ForeignAssociatedTenantBillingManagementActiveCount <Decimal?>]: 
-    [ForeignAssociatedTenantCount <Decimal?>]: 
-    [ForeignAssociatedTenantProvisioningActiveCount <Decimal?>]: 
-    [LocalAssociatedTenantBillingManagementActiveCount <Decimal?>]: 
-    [LocalAssociatedTenantCount <Decimal?>]: 
-    [LocalAssociatedTenantIds <String[]>]: 
-    [LocalAssociatedTenantProvisioningActiveCount <Decimal?>]: 
-    [WatermarkDateTime <DateTime?>]: 
+    [ForeignAssociatedTenantBillingManagementActiveCount <Decimal?>]: The number of foreign associated tenants with active billing management.
+    [ForeignAssociatedTenantCount <Decimal?>]: The total number of foreign associated tenants.
+    [ForeignAssociatedTenantProvisioningActiveCount <Decimal?>]: The number of foreign associated tenants with active provisioning.
+    [LocalAssociatedTenantBillingManagementActiveCount <Decimal?>]: The number of local associated tenants with active billing management.
+    [LocalAssociatedTenantCount <Decimal?>]: The total number of local associated tenants.
+    [LocalAssociatedTenantIds <String[]>]: The list of local associated tenant IDs.
+    [LocalAssociatedTenantProvisioningActiveCount <Decimal?>]: The number of local associated tenants with active provisioning.
+    [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [CreatedDateTime <DateTime?>]: 
-  [InvestigationHints <IMicrosoftGraphInvestigationActionStep[]>]: 
+    [CreatedDateTime <DateTime?>]: Timestamp that represents when billing metrics are initially aggregated for the related tenant.
+  [InvestigationHints <IMicrosoftGraphInvestigationActionStep[]>]: Ordered drill-in guidance for investigating billing relationship counts.
+This collection is returned only when explicitly requested by using a nested $expand query parameter, for example $expand=billingMetrics($expand=investigationHints).
     [ActionUrl <IMicrosoftGraphInvestigationActionUrl>]: investigationActionUrl
       [(Any) <Object>]: This indicates any property can be added to this object.
-      [DisplayName <String>]: 
-      [Url <String>]: 
-    [StepNumber <String>]: 
-    [Text <String>]: 
+      [DisplayName <String>]: A machine-readable directive that describes how a client should run the step, in the form metricPath§operation§input§output (for example, b2BRegistrationMetrics.recent.inboundTotalUsers§single§§$verifiedDomains).
+Clients use this value to chain steps together and to interpret the output of the associated url.
+      [Url <String>]: A Microsoft Graph or Azure Resource Manager (ARM) URL template that the client invokes to retrieve the drill-in data for the step.
+The template can include placeholders such as {@id}, {startDate}, {endDate}, or {sourceDomain} that the client resolves from the related tenant, the caller context, or the output of earlier steps.
+This value can be empty for steps that only transform data returned by a previous step.
+    [StepNumber <String>]: The one-based order, as a string, in which the step should be evaluated by a client.
+Steps are intended to be run in ascending stepNumber order because later steps can depend on the output of earlier steps.
+This value is the key of the resource.
+    [Text <String>]: Human-readable guidance that explains what the step does and why it's useful for investigating the related metric.
   [Recent <IMicrosoftGraphBillingMetricsRecent>]: billingMetricsRecent
     [(Any) <Object>]: This indicates any property can be added to this object.
-    [ForeignAssociatedTenantBillingManagementActiveCount <Decimal?>]: 
-    [ForeignAssociatedTenantCount <Decimal?>]: 
-    [ForeignAssociatedTenantProvisioningActiveCount <Decimal?>]: 
-    [LocalAssociatedTenantBillingManagementActiveCount <Decimal?>]: 
-    [LocalAssociatedTenantCount <Decimal?>]: 
-    [LocalAssociatedTenantIds <String[]>]: 
-    [LocalAssociatedTenantProvisioningActiveCount <Decimal?>]: 
-    [WatermarkDateTime <DateTime?>]: 
+    [ForeignAssociatedTenantBillingManagementActiveCount <Decimal?>]: The number of foreign associated tenants with active billing management.
+    [ForeignAssociatedTenantCount <Decimal?>]: The total number of foreign associated tenants.
+    [ForeignAssociatedTenantProvisioningActiveCount <Decimal?>]: The number of foreign associated tenants with active provisioning.
+    [LocalAssociatedTenantBillingManagementActiveCount <Decimal?>]: The number of local associated tenants with active billing management.
+    [LocalAssociatedTenantCount <Decimal?>]: The total number of local associated tenants.
+    [LocalAssociatedTenantIds <String[]>]: The list of local associated tenant IDs.
+    [LocalAssociatedTenantProvisioningActiveCount <Decimal?>]: The number of local associated tenants with active provisioning.
+    [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [UpdateDateTime <DateTime?>]: 
+    [UpdateDateTime <DateTime?>]: Timestamp that represents when billing metrics are aggregated and have sufficiently changed for the related tenant.
 
 BODYPARAMETER `<IMicrosoftGraphRelatedTenant>`: relatedTenant
   [(Any) <Object>]: This indicates any property can be added to this object.
@@ -631,52 +659,59 @@ Read-only.
 Read-only.
     [Initial <IMicrosoftGraphB2BSignInActivityMetricsInitial>]: b2BSignInActivityMetricsInitial
       [(Any) <Object>]: This indicates any property can be added to this object.
-      [InboundMonthlyTotalApplications <Decimal?>]: 
-      [InboundMonthlyTotalUsers <Decimal?>]: 
-      [OutboundMonthlyTotalApplications <Decimal?>]: 
-      [OutboundMonthlyTotalUsers <Decimal?>]: 
-      [WatermarkDateTime <DateTime?>]: 
+      [InboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by inbound users in the last month.
+      [InboundMonthlyTotalUsers <Decimal?>]: The total number of unique inbound users with sign-in activity in the last month.
+      [OutboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by outbound users in the last month.
+      [OutboundMonthlyTotalUsers <Decimal?>]: The total number of unique outbound users with sign-in activity in the last month.
+      [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
       [Id <String>]: The unique identifier for an entity.
 Read-only.
-      [CreatedDateTime <DateTime?>]: 
-    [InvestigationHints <IMicrosoftGraphInvestigationActionStep[]>]: 
+      [CreatedDateTime <DateTime?>]: Timestamp that represents when the time B2B sign-in activity content was initially aggregated for the related tenant.
+    [InvestigationHints <IMicrosoftGraphInvestigationActionStep[]>]: Ordered drill-in guidance for investigating sign-in user and application counts.
+This collection is returned only when explicitly requested by using a nested $expand query parameter, for example $expand=b2BSignInActivityMetrics($expand=investigationHints).
       [ActionUrl <IMicrosoftGraphInvestigationActionUrl>]: investigationActionUrl
         [(Any) <Object>]: This indicates any property can be added to this object.
-        [DisplayName <String>]: 
-        [Url <String>]: 
-      [StepNumber <String>]: 
-      [Text <String>]: 
+        [DisplayName <String>]: A machine-readable directive that describes how a client should run the step, in the form metricPath§operation§input§output (for example, b2BRegistrationMetrics.recent.inboundTotalUsers§single§§$verifiedDomains).
+Clients use this value to chain steps together and to interpret the output of the associated url.
+        [Url <String>]: A Microsoft Graph or Azure Resource Manager (ARM) URL template that the client invokes to retrieve the drill-in data for the step.
+The template can include placeholders such as {@id}, {startDate}, {endDate}, or {sourceDomain} that the client resolves from the related tenant, the caller context, or the output of earlier steps.
+This value can be empty for steps that only transform data returned by a previous step.
+      [StepNumber <String>]: The one-based order, as a string, in which the step should be evaluated by a client.
+Steps are intended to be run in ascending stepNumber order because later steps can depend on the output of earlier steps.
+This value is the key of the resource.
+      [Text <String>]: Human-readable guidance that explains what the step does and why it's useful for investigating the related metric.
     [Recent <IMicrosoftGraphB2BSignInActivityMetricsRecent>]: b2BSignInActivityMetricsRecent
       [(Any) <Object>]: This indicates any property can be added to this object.
-      [InboundMonthlyTotalApplications <Decimal?>]: 
-      [InboundMonthlyTotalUsers <Decimal?>]: 
-      [OutboundMonthlyTotalApplications <Decimal?>]: 
-      [OutboundMonthlyTotalUsers <Decimal?>]: 
-      [WatermarkDateTime <DateTime?>]: 
+      [InboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by inbound users in the last month.
+      [InboundMonthlyTotalUsers <Decimal?>]: The total number of unique inbound users with sign-in activity in the last month.
+      [OutboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by outbound users in the last month.
+      [OutboundMonthlyTotalUsers <Decimal?>]: The total number of unique outbound users with sign-in activity in the last month.
+      [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
       [Id <String>]: The unique identifier for an entity.
 Read-only.
-      [UpdateDateTime <DateTime?>]: 
+      [UpdateDateTime <DateTime?>]: Timestamp that represents the most recent time B2B registration data was aggregated and have sufficiently changed for the related tenant.
   [B2BRegistrationMetrics <IMicrosoftGraphB2BRegistrationMetrics>]: b2bRegistrationMetrics
     [(Any) <Object>]: This indicates any property can be added to this object.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
     [Initial <IMicrosoftGraphB2BRegistrationMetricsInitial>]: b2BRegistrationMetricsInitial
       [(Any) <Object>]: This indicates any property can be added to this object.
-      [InboundTotalUsers <Decimal?>]: 
-      [OutboundTotalUsers <Decimal?>]: 
-      [WatermarkDateTime <DateTime?>]: 
+      [InboundTotalUsers <Decimal?>]: The total number of inbound B2B guest users registered.
+      [OutboundTotalUsers <Decimal?>]: The total number of outbound B2B users from this tenant registered in other tenants.
+      [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
       [Id <String>]: The unique identifier for an entity.
 Read-only.
-      [CreatedDateTime <DateTime?>]: 
-    [InvestigationHints <IMicrosoftGraphInvestigationActionStep[]>]: 
+      [CreatedDateTime <DateTime?>]: Timestamp that represents the date time that B2B registration data was initially aggregated.
+    [InvestigationHints <IMicrosoftGraphInvestigationActionStep[]>]: Ordered drill-in guidance for investigating B2B registration metrics.
+This collection is returned only when explicitly requested by using a nested $expand query parameter, for example $expand=b2BRegistrationMetrics($expand=investigationHints).
     [Recent <IMicrosoftGraphB2BRegistrationMetricsRecent>]: b2BRegistrationMetricsRecent
       [(Any) <Object>]: This indicates any property can be added to this object.
-      [InboundTotalUsers <Decimal?>]: 
-      [OutboundTotalUsers <Decimal?>]: 
-      [WatermarkDateTime <DateTime?>]: 
+      [InboundTotalUsers <Decimal?>]: The total number of inbound B2B guest users registered.
+      [OutboundTotalUsers <Decimal?>]: The total number of outbound B2B users from this tenant registered in other tenants.
+      [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
       [Id <String>]: The unique identifier for an entity.
 Read-only.
-      [UpdateDateTime <DateTime?>]: 
+      [UpdateDateTime <DateTime?>]: Timestamp that represents the most recent time B2B registration data was aggregated and have sufficiently changed for the related tenant.
   [B2BSignInActivityMetrics <IMicrosoftGraphB2BSignInActivityMetrics>]: b2BSignInActivityMetrics
   [BillingMetrics <IMicrosoftGraphBillingMetrics>]: billingMetrics
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -684,53 +719,56 @@ Read-only.
 Read-only.
     [Initial <IMicrosoftGraphBillingMetricsInitial>]: billingMetricsInitial
       [(Any) <Object>]: This indicates any property can be added to this object.
-      [ForeignAssociatedTenantBillingManagementActiveCount <Decimal?>]: 
-      [ForeignAssociatedTenantCount <Decimal?>]: 
-      [ForeignAssociatedTenantProvisioningActiveCount <Decimal?>]: 
-      [LocalAssociatedTenantBillingManagementActiveCount <Decimal?>]: 
-      [LocalAssociatedTenantCount <Decimal?>]: 
-      [LocalAssociatedTenantIds <String[]>]: 
-      [LocalAssociatedTenantProvisioningActiveCount <Decimal?>]: 
-      [WatermarkDateTime <DateTime?>]: 
+      [ForeignAssociatedTenantBillingManagementActiveCount <Decimal?>]: The number of foreign associated tenants with active billing management.
+      [ForeignAssociatedTenantCount <Decimal?>]: The total number of foreign associated tenants.
+      [ForeignAssociatedTenantProvisioningActiveCount <Decimal?>]: The number of foreign associated tenants with active provisioning.
+      [LocalAssociatedTenantBillingManagementActiveCount <Decimal?>]: The number of local associated tenants with active billing management.
+      [LocalAssociatedTenantCount <Decimal?>]: The total number of local associated tenants.
+      [LocalAssociatedTenantIds <String[]>]: The list of local associated tenant IDs.
+      [LocalAssociatedTenantProvisioningActiveCount <Decimal?>]: The number of local associated tenants with active provisioning.
+      [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
       [Id <String>]: The unique identifier for an entity.
 Read-only.
-      [CreatedDateTime <DateTime?>]: 
-    [InvestigationHints <IMicrosoftGraphInvestigationActionStep[]>]: 
+      [CreatedDateTime <DateTime?>]: Timestamp that represents when billing metrics are initially aggregated for the related tenant.
+    [InvestigationHints <IMicrosoftGraphInvestigationActionStep[]>]: Ordered drill-in guidance for investigating billing relationship counts.
+This collection is returned only when explicitly requested by using a nested $expand query parameter, for example $expand=billingMetrics($expand=investigationHints).
     [Recent <IMicrosoftGraphBillingMetricsRecent>]: billingMetricsRecent
       [(Any) <Object>]: This indicates any property can be added to this object.
-      [ForeignAssociatedTenantBillingManagementActiveCount <Decimal?>]: 
-      [ForeignAssociatedTenantCount <Decimal?>]: 
-      [ForeignAssociatedTenantProvisioningActiveCount <Decimal?>]: 
-      [LocalAssociatedTenantBillingManagementActiveCount <Decimal?>]: 
-      [LocalAssociatedTenantCount <Decimal?>]: 
-      [LocalAssociatedTenantIds <String[]>]: 
-      [LocalAssociatedTenantProvisioningActiveCount <Decimal?>]: 
-      [WatermarkDateTime <DateTime?>]: 
+      [ForeignAssociatedTenantBillingManagementActiveCount <Decimal?>]: The number of foreign associated tenants with active billing management.
+      [ForeignAssociatedTenantCount <Decimal?>]: The total number of foreign associated tenants.
+      [ForeignAssociatedTenantProvisioningActiveCount <Decimal?>]: The number of foreign associated tenants with active provisioning.
+      [LocalAssociatedTenantBillingManagementActiveCount <Decimal?>]: The number of local associated tenants with active billing management.
+      [LocalAssociatedTenantCount <Decimal?>]: The total number of local associated tenants.
+      [LocalAssociatedTenantIds <String[]>]: The list of local associated tenant IDs.
+      [LocalAssociatedTenantProvisioningActiveCount <Decimal?>]: The number of local associated tenants with active provisioning.
+      [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
       [Id <String>]: The unique identifier for an entity.
 Read-only.
-      [UpdateDateTime <DateTime?>]: 
-  [CreatedDateTime <DateTime?>]: 
+      [UpdateDateTime <DateTime?>]: Timestamp that represents when billing metrics are aggregated and have sufficiently changed for the related tenant.
+  [CreatedDateTime <DateTime?>]: The date and time when the related tenant was discovered.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
   [MultiTenantApplicationMetrics <IMicrosoftGraphMultiTenantApplicationMetrics>]: multiTenantApplicationMetrics
     [(Any) <Object>]: This indicates any property can be added to this object.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
     [Initial <IMicrosoftGraphMultiTenantApplicationMetricsInitial>]: multiTenantApplicationMetricsInitial
       [(Any) <Object>]: This indicates any property can be added to this object.
-      [InboundMonthlyTotalApplications <Decimal?>]: 
-      [OutboundMonthlyTotalApplications <Decimal?>]: 
-      [WatermarkDateTime <DateTime?>]: 
+      [InboundMonthlyTotalApplications <Decimal?>]: The total number of inbound multi-tenant applications in the last month.
+      [OutboundMonthlyTotalApplications <Decimal?>]: The total number of outbound multi-tenant applications in the last month.
+      [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
       [Id <String>]: The unique identifier for an entity.
 Read-only.
-      [CreatedDateTime <DateTime?>]: 
-    [InvestigationHints <IMicrosoftGraphInvestigationActionStep[]>]: 
+      [CreatedDateTime <DateTime?>]: Timestamp that represents when multitenant application metrics are initially aggregated for the related tenant.
+    [InvestigationHints <IMicrosoftGraphInvestigationActionStep[]>]: Ordered drill-in guidance for investigating multitenant application counts.
+This collection is returned only when explicitly requested by using a nested $expand query parameter, for example $expand=multiTenantApplicationMetrics($expand=investigationHints).
     [Recent <IMicrosoftGraphMultiTenantApplicationMetricsRecent>]: multiTenantApplicationMetricsRecent
       [(Any) <Object>]: This indicates any property can be added to this object.
-      [InboundMonthlyTotalApplications <Decimal?>]: 
-      [OutboundMonthlyTotalApplications <Decimal?>]: 
-      [WatermarkDateTime <DateTime?>]: 
+      [InboundMonthlyTotalApplications <Decimal?>]: The total number of inbound multi-tenant applications in the last month.
+      [OutboundMonthlyTotalApplications <Decimal?>]: The total number of outbound multi-tenant applications in the last month.
+      [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
       [Id <String>]: The unique identifier for an entity.
 Read-only.
-      [UpdateDateTime <DateTime?>]: 
+      [UpdateDateTime <DateTime?>]: Timestamp that represents when multitenant application metrics are aggregated and have sufficiently changed for the related tenant.
 
 MULTITENANTAPPLICATIONMETRICS `<IMicrosoftGraphMultiTenantApplicationMetrics>`: multiTenantApplicationMetrics
   [(Any) <Object>]: This indicates any property can be added to this object.
@@ -738,27 +776,33 @@ MULTITENANTAPPLICATIONMETRICS `<IMicrosoftGraphMultiTenantApplicationMetrics>`: 
 Read-only.
   [Initial <IMicrosoftGraphMultiTenantApplicationMetricsInitial>]: multiTenantApplicationMetricsInitial
     [(Any) <Object>]: This indicates any property can be added to this object.
-    [InboundMonthlyTotalApplications <Decimal?>]: 
-    [OutboundMonthlyTotalApplications <Decimal?>]: 
-    [WatermarkDateTime <DateTime?>]: 
+    [InboundMonthlyTotalApplications <Decimal?>]: The total number of inbound multi-tenant applications in the last month.
+    [OutboundMonthlyTotalApplications <Decimal?>]: The total number of outbound multi-tenant applications in the last month.
+    [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [CreatedDateTime <DateTime?>]: 
-  [InvestigationHints <IMicrosoftGraphInvestigationActionStep[]>]: 
+    [CreatedDateTime <DateTime?>]: Timestamp that represents when multitenant application metrics are initially aggregated for the related tenant.
+  [InvestigationHints <IMicrosoftGraphInvestigationActionStep[]>]: Ordered drill-in guidance for investigating multitenant application counts.
+This collection is returned only when explicitly requested by using a nested $expand query parameter, for example $expand=multiTenantApplicationMetrics($expand=investigationHints).
     [ActionUrl <IMicrosoftGraphInvestigationActionUrl>]: investigationActionUrl
       [(Any) <Object>]: This indicates any property can be added to this object.
-      [DisplayName <String>]: 
-      [Url <String>]: 
-    [StepNumber <String>]: 
-    [Text <String>]: 
+      [DisplayName <String>]: A machine-readable directive that describes how a client should run the step, in the form metricPath§operation§input§output (for example, b2BRegistrationMetrics.recent.inboundTotalUsers§single§§$verifiedDomains).
+Clients use this value to chain steps together and to interpret the output of the associated url.
+      [Url <String>]: A Microsoft Graph or Azure Resource Manager (ARM) URL template that the client invokes to retrieve the drill-in data for the step.
+The template can include placeholders such as {@id}, {startDate}, {endDate}, or {sourceDomain} that the client resolves from the related tenant, the caller context, or the output of earlier steps.
+This value can be empty for steps that only transform data returned by a previous step.
+    [StepNumber <String>]: The one-based order, as a string, in which the step should be evaluated by a client.
+Steps are intended to be run in ascending stepNumber order because later steps can depend on the output of earlier steps.
+This value is the key of the resource.
+    [Text <String>]: Human-readable guidance that explains what the step does and why it's useful for investigating the related metric.
   [Recent <IMicrosoftGraphMultiTenantApplicationMetricsRecent>]: multiTenantApplicationMetricsRecent
     [(Any) <Object>]: This indicates any property can be added to this object.
-    [InboundMonthlyTotalApplications <Decimal?>]: 
-    [OutboundMonthlyTotalApplications <Decimal?>]: 
-    [WatermarkDateTime <DateTime?>]: 
+    [InboundMonthlyTotalApplications <Decimal?>]: The total number of inbound multi-tenant applications in the last month.
+    [OutboundMonthlyTotalApplications <Decimal?>]: The total number of outbound multi-tenant applications in the last month.
+    [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [UpdateDateTime <DateTime?>]:
+    [UpdateDateTime <DateTime?>]: Timestamp that represents when multitenant application metrics are aggregated and have sufficiently changed for the related tenant.
 
 
 ## RELATED LINKS

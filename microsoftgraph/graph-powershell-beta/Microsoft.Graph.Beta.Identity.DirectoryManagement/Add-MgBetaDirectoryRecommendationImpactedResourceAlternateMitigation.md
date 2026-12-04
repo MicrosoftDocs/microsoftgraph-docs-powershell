@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/add-mgbetadirectoryrecommendationimpactedresourcealternatemitigation
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Identity.DirectoryManagement
-ms.date: 09/22/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Add-MgBetaDirectoryRecommendationImpactedResourceAlternateMitigation
 ---
@@ -13,7 +13,7 @@ title: Add-MgBetaDirectoryRecommendationImpactedResourceAlternateMitigation
 
 ## SYNOPSIS
 
-Invoke action applyAlternateMitigation
+Apply an alternate mitigation for an impactedResource object and update its status to alternateMitigation.
 
 ## SYNTAX
 
@@ -43,7 +43,7 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Invoke action applyAlternateMitigation
+Apply an alternate mitigation for an impactedResource object and update its status to alternateMitigation.
 
 **Permissions**
 
@@ -434,6 +434,7 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 ## RELATED LINKS
 
 - [Add-MgBetaDirectoryRecommendationImpactedResourceAlternateMitigation](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/add-mgbetadirectoryrecommendationimpactedresourcealternatemitigation)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/impactedresource-applyalternatemitigation?view=graph-rest-beta)
 
 
 

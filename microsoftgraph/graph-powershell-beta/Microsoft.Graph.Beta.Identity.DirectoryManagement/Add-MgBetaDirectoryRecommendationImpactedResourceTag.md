@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/add-mgbetadirectoryrecommendationimpactedresourcetag
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Identity.DirectoryManagement
-ms.date: 09/22/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Add-MgBetaDirectoryRecommendationImpactedResourceTag
 ---
@@ -13,7 +13,8 @@ title: Add-MgBetaDirectoryRecommendationImpactedResourceTag
 
 ## SYNOPSIS
 
-Invoke action addTag
+Add a user-defined tag to an impactedResource object.
+To add the same tag to multiple impacted resources in a single request, use the addTag action on the impactedResources collection.
 
 ## SYNTAX
 
@@ -66,7 +67,8 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Invoke action addTag
+Add a user-defined tag to an impactedResource object.
+To add the same tag to multiple impacted resources in a single request, use the addTag action on the impactedResources collection.
 
 **Permissions**
 
@@ -565,6 +567,7 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 ## RELATED LINKS
 
 - [Add-MgBetaDirectoryRecommendationImpactedResourceTag](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/add-mgbetadirectoryrecommendationimpactedresourcetag)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/impactedresource-addtag?view=graph-rest-beta)
 
 
 

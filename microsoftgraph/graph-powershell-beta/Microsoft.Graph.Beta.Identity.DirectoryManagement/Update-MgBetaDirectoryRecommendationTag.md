@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/update-mgbetadirectoryrecommendationtag
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Identity.DirectoryManagement
-ms.date: 09/22/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaDirectoryRecommendationTag
 ---
@@ -168,7 +168,8 @@ HelpMessage: ''
 
 ### -DisplayName
 
-
+The free-form label text.
+All characters and Unicode (all languages) are supported.
 
 ```yaml
 Type: System.String
@@ -511,7 +512,8 @@ BODYPARAMETER `<IMicrosoftGraphRecommendationTag>`: recommendationTag
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
-  [DisplayName <String>]: 
+  [DisplayName <String>]: The free-form label text.
+All characters and Unicode (all languages) are supported.
 
 INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
   [AdministrativeUnitId <String>]: The unique identifier of administrativeUnit

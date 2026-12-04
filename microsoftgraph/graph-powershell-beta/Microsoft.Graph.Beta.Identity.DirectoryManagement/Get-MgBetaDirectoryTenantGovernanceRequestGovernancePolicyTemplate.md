@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/get-mgbetadirectorytenantgovernancerequestgovernancepolicytemplate
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Identity.DirectoryManagement
-ms.date: 09/22/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Get-MgBetaDirectoryTenantGovernanceRequestGovernancePolicyTemplate
 ---
@@ -13,7 +13,10 @@ title: Get-MgBetaDirectoryTenantGovernanceRequestGovernancePolicyTemplate
 
 ## SYNOPSIS
 
-Get governancePolicyTemplate from directory
+The governance policy template associated with this request.
+
+> [!NOTE]
+> To view the v1.0 release of this cmdlet, view [Get-MgDirectoryTenantGovernanceRequestGovernancePolicyTemplate](/powershell/module/Microsoft.Graph.Identity.DirectoryManagement/Get-MgDirectoryTenantGovernanceRequestGovernancePolicyTemplate?view=graph-powershell-1.0)
 
 ## SYNTAX
 
@@ -44,7 +47,7 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Get governancePolicyTemplate from directory
+The governance policy template associated with this request.
 
 ## PARAMETERS
 

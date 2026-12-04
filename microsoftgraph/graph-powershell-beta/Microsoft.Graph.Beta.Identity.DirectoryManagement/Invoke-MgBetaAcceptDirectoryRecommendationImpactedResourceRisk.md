@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/invoke-mgbetaacceptdirectoryrecommendationimpactedresourcerisk
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Identity.DirectoryManagement
-ms.date: 09/22/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Invoke-MgBetaAcceptDirectoryRecommendationImpactedResourceRisk
 ---
@@ -13,7 +13,7 @@ title: Invoke-MgBetaAcceptDirectoryRecommendationImpactedResourceRisk
 
 ## SYNOPSIS
 
-Invoke action acceptRisk
+Accept the risk for an impactedResource object and update its status to riskAccepted.
 
 ## SYNTAX
 
@@ -43,7 +43,7 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Invoke action acceptRisk
+Accept the risk for an impactedResource object and update its status to riskAccepted.
 
 **Permissions**
 
@@ -434,6 +434,7 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 ## RELATED LINKS
 
 - [Invoke-MgBetaAcceptDirectoryRecommendationImpactedResourceRisk](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/invoke-mgbetaacceptdirectoryrecommendationimpactedresourcerisk)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/impactedresource-acceptrisk?view=graph-rest-beta)
 
 
 
