@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Applications-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.applications/update-mgbetaserviceprincipalbyappid
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Applications
-ms.date: 09/30/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaServicePrincipalByAppId
 ---
@@ -15,9 +15,6 @@ title: Update-MgBetaServicePrincipalByAppId
 
 Create a new servicePrincipal object if it doesn't exist, or update the properties of an existing servicePrincipal object.
 This API can also create an agentIdentityBlueprintPrincipal object from an agentIdentityBlueprint if it doesn't exist, or update properties of an existing agentIdentityBlueprintPrincipal, when the @odata.type property is set to #microsoft.graph.agentIdentityBlueprintPrincipal.
-
-> [!NOTE]
-> To view the v1.0 release of this cmdlet, view [Update-MgServicePrincipalByAppId](/powershell/module/Microsoft.Graph.Applications/Update-MgServicePrincipalByAppId?view=graph-powershell-1.0)
 
 ## SYNTAX
 
@@ -41,8 +38,9 @@ Update-MgBetaServicePrincipalByAppId -AppId <string> [-ResponseHeadersVariable <
  [-HomeRealmDiscoveryPolicies <IMicrosoftGraphHomeRealmDiscoveryPolicy[]>] [-Homepage <string>]
  [-Id <string>] [-Info <IMicrosoftGraphInformationalUrl>] [-IsDisabled]
  [-KeyCredentials <IMicrosoftGraphKeyCredential[]>]
- [-LicenseDetails <IMicrosoftGraphLicenseDetails[]>] [-LoginUrl <string>] [-LogoutUrl <string>]
- [-MemberOf <IMicrosoftGraphDirectoryObject[]>] [-Notes <string>]
+ [-LicenseDetails <IMicrosoftGraphLicenseDetails[]>]
+ [-Lifecycle <IMicrosoftGraphIdentityGovernanceIdentityLifecycle>] [-LoginUrl <string>]
+ [-LogoutUrl <string>] [-MemberOf <IMicrosoftGraphDirectoryObject[]>] [-Notes <string>]
  [-NotificationEmailAddresses <string[]>]
  [-Oauth2PermissionGrants <IMicrosoftGraphOAuth2PermissionGrant[]>]
  [-OwnedObjects <IMicrosoftGraphDirectoryObject[]>] [-Owners <IMicrosoftGraphDirectoryObject[]>]
@@ -85,8 +83,9 @@ Update-MgBetaServicePrincipalByAppId -InputObject <IApplicationsIdentity> [-AppI
  [-HomeRealmDiscoveryPolicies <IMicrosoftGraphHomeRealmDiscoveryPolicy[]>] [-Homepage <string>]
  [-Id <string>] [-Info <IMicrosoftGraphInformationalUrl>] [-IsDisabled]
  [-KeyCredentials <IMicrosoftGraphKeyCredential[]>]
- [-LicenseDetails <IMicrosoftGraphLicenseDetails[]>] [-LoginUrl <string>] [-LogoutUrl <string>]
- [-MemberOf <IMicrosoftGraphDirectoryObject[]>] [-Notes <string>]
+ [-LicenseDetails <IMicrosoftGraphLicenseDetails[]>]
+ [-Lifecycle <IMicrosoftGraphIdentityGovernanceIdentityLifecycle>] [-LoginUrl <string>]
+ [-LogoutUrl <string>] [-MemberOf <IMicrosoftGraphDirectoryObject[]>] [-Notes <string>]
  [-NotificationEmailAddresses <string[]>]
  [-Oauth2PermissionGrants <IMicrosoftGraphOAuth2PermissionGrant[]>]
  [-OwnedObjects <IMicrosoftGraphDirectoryObject[]>] [-Owners <IMicrosoftGraphDirectoryObject[]>]
@@ -140,24 +139,8 @@ Create a new servicePrincipal object if it doesn't exist, or update the properti
 This API can also create an agentIdentityBlueprintPrincipal object from an agentIdentityBlueprint if it doesn't exist, or update properties of an existing agentIdentityBlueprintPrincipal, when the @odata.type property is set to #microsoft.graph.agentIdentityBlueprintPrincipal.
 
 ## EXAMPLES
-### Example 1: Create a new servicePrincipal if it doesn't exist
 
-```powershell
-
-Import-Module Microsoft.Graph.Beta.Applications
-
-$params = @{
-	displayName = "My app instance"
-}
-
-Update-MgBetaServicePrincipalByAppId -BodyParameter $params
-
-```
-This example will create a new serviceprincipal if it doesn't exist
-
-### Example 2: Update an existing servicePrincipal
-
-```powershell
+### EXAMPLE 1
 
 Import-Module Microsoft.Graph.Beta.Applications
 
@@ -167,9 +150,15 @@ $params = @{
 
 Update-MgBetaServicePrincipalByAppId -BodyParameter $params
 
-```
-This example will update an existing serviceprincipal
+### EXAMPLE 2
 
+Import-Module Microsoft.Graph.Beta.Applications
+
+$params = @{
+	displayName = "My app instance"
+}
+
+Update-MgBetaServicePrincipalByAppId -BodyParameter $params
 
 ## PARAMETERS
 
@@ -577,6 +566,10 @@ HelpMessage: ''
 The roles exposed by the application, which this service principal represents.
 For more information, see the appRoles property definition on the application entity.
 Not nullable.
+App roles and exposed delegated permission scopes (publishedPermissionScopes) share a default limit of 700 permission definitions per service principal, including definitions inherited from the application and definitions added directly to the service principal.
+Enabled and disabled definitions both count.
+This limit counts definitions, not app role assignments.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
 To construct, see NOTES section for APPROLES properties and create a hash table.
 
 ```yaml
@@ -1019,7 +1012,7 @@ HelpMessage: ''
 
 ### -FederatedIdentityCredentials
 
-
+.
 To construct, see NOTES section for FEDERATEDIDENTITYCREDENTIALS properties and create a hash table.
 
 ```yaml
@@ -1308,11 +1301,39 @@ HelpMessage: ''
 
 ### -LicenseDetails
 
-
+.
 To construct, see NOTES section for LICENSEDETAILS properties and create a hash table.
 
 ```yaml
 Type: Microsoft.Graph.Beta.PowerShell.Models.IMicrosoftGraphLicenseDetails[]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: UpdateViaIdentityExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+- Name: UpdateExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -Lifecycle
+
+identityLifecycle
+To construct, see NOTES section for LIFECYCLE properties and create a hash table.
+
+```yaml
+Type: Microsoft.Graph.Beta.PowerShell.Models.IMicrosoftGraphIdentityGovernanceIdentityLifecycle
 DefaultValue: ''
 SupportsWildcards: false
 Aliases: []
@@ -1628,7 +1649,7 @@ HelpMessage: ''
 
 ### -PermissionGrantPreApprovalPolicies
 
-
+.
 To construct, see NOTES section for PERMISSIONGRANTPREAPPROVALPOLICIES properties and create a hash table.
 
 ```yaml
@@ -1810,6 +1831,9 @@ The delegated permissions exposed by the application.
 For more information, see the oauth2PermissionScopes property on the application entity's api property.
 Not nullable.
 Note: This property is named oauth2PermissionScopes in v1.0.
+These scopes and appRoles share a default limit of 700 permission definitions per service principal.
+Enabled and disabled definitions both count.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
 To construct, see NOTES section for PUBLISHEDPERMISSIONSCOPES properties and create a hash table.
 
 ```yaml
@@ -2233,7 +2257,7 @@ HelpMessage: ''
 
 ### -TransitiveMemberOf
 
-
+.
 To construct, see NOTES section for TRANSITIVEMEMBEROF properties and create a hash table.
 
 ```yaml
@@ -2567,6 +2591,10 @@ Supports $filter (eq only).
 APPROLES <IMicrosoftGraphAppRole[]>: The roles exposed by the application, which this service principal represents.
 For more information, see the appRoles property definition on the application entity.
 Not nullable.
+App roles and exposed delegated permission scopes (publishedPermissionScopes) share a default limit of 700 permission definitions per service principal, including definitions inherited from the application and definitions added directly to the service principal.
+Enabled and disabled definitions both count.
+This limit counts definitions, not app role assignments.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
   [AllowedMemberTypes <String[]>]: Specifies whether this app role can be assigned to users and groups (by setting to ['User']), to other application's (by setting to ['Application'], or both (by setting to ['User', 'Application']).
 App roles supporting assignment to other applications' service principals are also known as application permissions.
 The 'Application' value is only supported for app roles defined on application entities.
@@ -2584,12 +2612,12 @@ Must not be included in any POST or PATCH requests.
 Read-only.
   [Value <String>]: Specifies the value to include in the roles claim in ID tokens and access tokens authenticating an assigned user or service principal.
 Must not exceed 120 characters in length.
-Allowed characters are : ! # $ % & ' ( ) * + , - . / : ;  =  ? @ \[ \] ^ + _  {  } ~, and characters in the ranges 
- @ [ ] ^ + _  {  } ~, and characters in the ranges 0-9, A-Z, and a-z.
+Allowed characters are : ! # $ % & ' ( ) * + , - .
+/ : ;  =  ? @ [ ] ^ + _  {  } ~, and characters in the ranges 0-9, A-Z, and a-z.
 Any other character, including the space character, aren't allowed.
 May not begin with ..
 
-BODYPARAMETER `<IMicrosoftGraphServicePrincipal>`: servicePrincipal
+BODYPARAMETER <IMicrosoftGraphServicePrincipal>: servicePrincipal
   [(Any) <Object>]: This indicates any property can be added to this object.
   [DeletedDateTime <DateTime?>]: Date and time when this object was deleted.
 Always null when the object hasn't been deleted.
@@ -2806,6 +2834,10 @@ Supports $expand.
   [AppRoles <IMicrosoftGraphAppRole[]>]: The roles exposed by the application, which this service principal represents.
 For more information, see the appRoles property definition on the application entity.
 Not nullable.
+App roles and exposed delegated permission scopes (publishedPermissionScopes) share a default limit of 700 permission definitions per service principal, including definitions inherited from the application and definitions added directly to the service principal.
+Enabled and disabled definitions both count.
+This limit counts definitions, not app role assignments.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
     [AllowedMemberTypes <String[]>]: Specifies whether this app role can be assigned to users and groups (by setting to ['User']), to other application's (by setting to ['Application'], or both (by setting to ['User', 'Application']).
 App roles supporting assignment to other applications' service principals are also known as application permissions.
 The 'Application' value is only supported for app roles defined on application entities.
@@ -2823,8 +2855,8 @@ Must not be included in any POST or PATCH requests.
 Read-only.
     [Value <String>]: Specifies the value to include in the roles claim in ID tokens and access tokens authenticating an assigned user or service principal.
 Must not exceed 120 characters in length.
-Allowed characters are : ! # $ % & ' ( ) * + , - . / : ;  =  ? @ \[ \] ^ + _  {  } ~, and characters in the ranges 
- @ [ ] ^ + _  {  } ~, and characters in the ranges 0-9, A-Z, and a-z.
+Allowed characters are : ! # $ % & ' ( ) * + , - .
+/ : ;  =  ? @ [ ] ^ + _  {  } ~, and characters in the ranges 0-9, A-Z, and a-z.
 Any other character, including the space character, aren't allowed.
 May not begin with ..
   [ApplicationTemplateId <String>]: Unique identifier of the applicationTemplate.
@@ -3034,6 +3066,104 @@ Read-only.
     [SkuPartNumber <String>]: Unique SKU display name.
 Equal to the skuPartNumber on the related subscribedSku object; for example, AAD_Premium.
 Read-only.
+  [Lifecycle <IMicrosoftGraphIdentityGovernanceIdentityLifecycle>]: identityLifecycle
+    [(Any) <Object>]: This indicates any property can be added to this object.
+    [Id <String>]: The unique identifier for an entity.
+Read-only.
+    [ComplianceIssues <IMicrosoftGraphIdentityGovernanceComplianceIssue[]>]: The collection of compliance issues that describe why the identity is currently non-compliant with its governing policy.
+      [Id <String>]: The unique identifier for an entity.
+Read-only.
+      [Description <String>]: A human-readable description of the compliance issue.
+      [GoverningPolicyReferenceId <String>]: The identifier of the lifecycle policy that generated the compliance issue.
+      [IssueCode <String>]: A code that identifies the type of compliance issue.
+      [RuleType <String>]: The type of rule that generated the compliance issue, so callers can identify which rule caused non-compliance.
+    [EffectiveGoverningPolicy <IMicrosoftGraphIdentityGovernanceLifecyclePolicy>]: lifecyclePolicy
+      [(Any) <Object>]: This indicates any property can be added to this object.
+      [Id <String>]: The unique identifier for an entity.
+Read-only.
+      [CreatedBy <IMicrosoftGraphDirectoryObject>]: directoryObject
+      [CreatedDateTime <DateTime?>]: The date and time when the policy was created.
+      [Description <String>]: The description of the policy.
+      [DisplayName <String>]: The display name of the policy.
+      [EnforcementAction <IMicrosoftGraphIdentityGovernanceLifecyclePolicyEnforcementAction>]: lifecyclePolicyEnforcementAction
+        [(Any) <Object>]: This indicates any property can be added to this object.
+      [GracePeriodInDays <Int32?>]: The number of days after an identity becomes non-compliant before the enforcement action is applied.
+      [IsEnabled <Boolean?>]: Indicates whether the policy is enabled and actively evaluated.
+      [LastModifiedBy <IMicrosoftGraphDirectoryObject>]: directoryObject
+      [LastModifiedDateTime <DateTime?>]: The date and time when the policy was last modified.
+      [NotificationSchedule <IMicrosoftGraphIdentityGovernanceLifecyclePolicyNotificationSettings>]: lifecyclePolicyNotificationSettings
+        [(Any) <Object>]: This indicates any property can be added to this object.
+        [AdditionalFallbackRecipients <String[]>]: The email addresses used when no targeted notification recipient has a valid email address.
+These addresses aren't copied on every notification or used alongside a valid targeted recipient.
+        [OffsetsAfterNonComplianceInDays <Int32[]>]: The offsets, in days after an identity becomes non-compliant, at which notifications are sent.
+      [PolicySource <String>]: lifecyclePolicySource
+      [Report <IMicrosoftGraphIdentityGovernanceLifecyclePolicyReport>]: lifecyclePolicyReport
+        [(Any) <Object>]: This indicates any property can be added to this object.
+        [Id <String>]: The unique identifier for an entity.
+Read-only.
+        [PolicyVersion <Int32?>]: The version of the lifecycle policy represented by the report.
+        [ScopeProcessing <IMicrosoftGraphIdentityGovernanceLifecyclePolicyScopeProcessing>]: lifecyclePolicyScopeProcessing
+          [(Any) <Object>]: This indicates any property can be added to this object.
+          [CurrentStartedDateTime <DateTime?>]: The date and time when the current scope-processing operation started.
+          [CurrentStatus <String>]: lifecyclePolicyScopeProcessingStatus
+          [LastSuccessfulProcessingDateTime <DateTime?>]: The date and time when scope processing last completed successfully.
+          [LatestAttempt <IMicrosoftGraphIdentityGovernanceLifecyclePolicyScopeProcessingAttempt>]: lifecyclePolicyScopeProcessingAttempt
+            [(Any) <Object>]: This indicates any property can be added to this object.
+            [CompletedDateTime <DateTime?>]: The date and time when the attempt completed.
+            [Error <IMicrosoftGraphPublicError>]: publicError
+              [(Any) <Object>]: This indicates any property can be added to this object.
+              [Code <String>]: Represents the error code.
+              [Details <IMicrosoftGraphPublicErrorDetail[]>]: Details of the error.
+                [Code <String>]: The error code.
+                [Message <String>]: The error message.
+                [Target <String>]: The target of the error.
+              [InnerError <IMicrosoftGraphPublicInnerError>]: publicInnerError
+                [(Any) <Object>]: This indicates any property can be added to this object.
+                [Code <String>]: The error code.
+                [Details <IMicrosoftGraphPublicErrorDetail[]>]: A collection of error details.
+                [Message <String>]: The error message.
+                [Target <String>]: The target of the error.
+              [Message <String>]: A non-localized message for the developer.
+              [Target <String>]: The target of the error.
+            [StartedDateTime <DateTime?>]: The date and time when the attempt started.
+            [Status <String>]: lifecyclePolicyScopeProcessingAttemptStatus
+        [Subjects <IMicrosoftGraphIdentityGovernanceLifecyclePolicySubjectReport[]>]: The processing results for subjects included in the report.
+          [Id <String>]: The unique identifier for an entity.
+Read-only.
+          [Compliance <IMicrosoftGraphIdentityGovernanceLifecyclePolicySubjectCompliance>]: lifecyclePolicySubjectCompliance
+            [(Any) <Object>]: This indicates any property can be added to this object.
+            [EvaluatedDateTime <DateTime?>]: The date and time when the subject's compliance was evaluated.
+            [Status <String>]: lifecyclePolicyComplianceStatus
+          [EffectivePolicy <IMicrosoftGraphIdentityGovernanceLifecyclePolicyReference>]: lifecyclePolicyReference
+            [(Any) <Object>]: This indicates any property can be added to this object.
+            [Id <String>]: The unique identifier of the referenced lifecycle policy.
+            [Version <Int32?>]: The version of the referenced lifecycle policy.
+          [Enforcement <IMicrosoftGraphIdentityGovernanceLifecyclePolicySubjectEnforcement>]: lifecyclePolicySubjectEnforcement
+            [(Any) <Object>]: This indicates any property can be added to this object.
+            [IsLocked <Boolean?>]: Indicates whether enforcement is locked.
+            [IsTerminal <Boolean?>]: Indicates whether enforcement reached a terminal state.
+            [LastAction <String>]: lifecyclePolicyEnforcementActionState
+            [LastActionDateTime <DateTime?>]: The date and time when the last enforcement action completed.
+            [NextAction <String>]: lifecyclePolicyNextEnforcementAction
+            [NextActionDateTime <DateTime?>]: The date and time when the next enforcement action is scheduled.
+            [Status <String>]: lifecyclePolicyEnforcementStatus
+          [Relationship <String>]: lifecyclePolicyRelationship
+          [Subject <IMicrosoftGraphIdentityGovernanceLifecyclePolicySubjectReference>]: lifecyclePolicySubjectReference
+            [(Any) <Object>]: This indicates any property can be added to this object.
+            [Id <String>]: The unique identifier of the subject.
+        [SubjectsInScopeCount <Int32?>]: The number of subjects currently in scope for the policy.
+      [Rules <IMicrosoftGraphIdentityGovernanceLifecyclePolicyRule[]>]: The collection of inline compliance rules evaluated for the policy.
+Rules are combined with AND logic.
+A maximum of 10 rules are allowed per policy.
+        [Id <String>]: The unique identifier for an entity.
+Read-only.
+        [IsEnabled <Boolean?>]: Indicates whether the rule is enabled and evaluated as part of its policy.
+      [Scope <IMicrosoftGraphSubjectSet>]: subjectSet
+        [(Any) <Object>]: This indicates any property can be added to this object.
+      [VersionNumber <Int32?>]: The version number of the policy, which increments each time the policy is updated.
+      [Versions <IMicrosoftGraphIdentityGovernanceLifecyclePolicy[]>]: The collection of previous versions of the policy.
+    [LastAttestationDateTime <DateTime?>]: The date and time when the identity was last attested.
+This value can be null if the identity hasn't yet been attested.
   [LoginUrl <String>]: Specifies the URL where the service provider redirects the user to Microsoft Entra ID to authenticate.
 Microsoft Entra ID uses the URL to launch the application from Microsoft 365 or the Microsoft Entra My Apps.
 When blank, Microsoft Entra ID performs IdP-initiated sign-on for applications configured with SAML-based single sign-on.
@@ -3139,6 +3269,9 @@ For applications that aren't SAML, don't write or otherwise rely on this propert
 For more information, see the oauth2PermissionScopes property on the application entity's api property.
 Not nullable.
 Note: This property is named oauth2PermissionScopes in v1.0.
+These scopes and appRoles share a default limit of 700 permission definitions per service principal.
+Enabled and disabled definitions both count.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
     [AdminConsentDescription <String>]: A description of the delegated permissions, intended to be read by an administrator granting the permission on behalf of all users.
 This text appears in tenant-wide admin consent experiences.
     [AdminConsentDisplayName <String>]: The permission's title, intended to be read by an administrator granting the permission on behalf of all users.
@@ -3157,8 +3290,8 @@ This text appears in consent experiences where the user is consenting only on be
 This text appears in consent experiences where the user is consenting only on behalf of themselves.
     [Value <String>]: Specifies the value to include in the scp (scope) claim in access tokens.
 Must not exceed 120 characters in length.
-Allowed characters are : ! # $ % & ' ( ) * + , - . / : ;  =  ? @ \[ \] ^ + _  {  } ~, and characters in the ranges 
- @ [ ] ^ + _  {  } ~, and characters in the ranges 0-9, A-Z and a-z.
+Allowed characters are : ! # $ % & ' ( ) * + , - .
+/ : ;  =  ? @ [ ] ^ + _  {  } ~, and characters in the ranges 0-9, A-Z and a-z.
 Any other character, including the space character, aren't allowed.
 May not begin with ..
   [PublisherName <String>]: The name of the Microsoft Entra tenant that published the application.
@@ -3515,7 +3648,7 @@ Always null when the object hasn't been deleted.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
 
-CLAIMSPOLICY `<IMicrosoftGraphCustomClaimsPolicy>`: customClaimsPolicy
+CLAIMSPOLICY <IMicrosoftGraphCustomClaimsPolicy>: customClaimsPolicy
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -3644,7 +3777,7 @@ Always null when the object hasn't been deleted.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
 
-INFO `<IMicrosoftGraphInformationalUrl>`: informationalUrl
+INFO <IMicrosoftGraphInformationalUrl>: informationalUrl
   [(Any) <Object>]: This indicates any property can be added to this object.
   [LogoUrl <String>]: CDN URL to the application's logo, Read-only.
   [MarketingUrl <String>]: Link to the application's marketing page.
@@ -3656,7 +3789,7 @@ For example, https://www.contoso.com/app/support
   [TermsOfServiceUrl <String>]: Link to the application's terms of service statement.
 For example, https://www.contoso.com/app/termsofservice
 
-INPUTOBJECT `<IApplicationsIdentity>`: Identity Parameter
+INPUTOBJECT <IApplicationsIdentity>: Identity Parameter
   [AppId <String>]: Alternate key of application
   [AppManagementPolicyId <String>]: The unique identifier of appManagementPolicy
   [AppRoleAssignmentId <String>]: The unique identifier of appRoleAssignment
@@ -3664,6 +3797,7 @@ INPUTOBJECT `<IApplicationsIdentity>`: Identity Parameter
   [ApplicationTemplateId <String>]: The unique identifier of applicationTemplate
   [ApprovedClientAppId <String>]: The unique identifier of approvedClientApp
   [ClaimsMappingPolicyId <String>]: The unique identifier of claimsMappingPolicy
+  [ComplianceIssueId <String>]: The unique identifier of complianceIssue
   [ConnectorGroupId <String>]: The unique identifier of connectorGroup
   [ConnectorId <String>]: The unique identifier of connector
   [DelegatedPermissionClassificationId <String>]: The unique identifier of delegatedPermissionClassification
@@ -3736,6 +3870,110 @@ Read-only.
   [SkuPartNumber <String>]: Unique SKU display name.
 Equal to the skuPartNumber on the related subscribedSku object; for example, AAD_Premium.
 Read-only.
+
+LIFECYCLE <IMicrosoftGraphIdentityGovernanceIdentityLifecycle>: identityLifecycle
+  [(Any) <Object>]: This indicates any property can be added to this object.
+  [Id <String>]: The unique identifier for an entity.
+Read-only.
+  [ComplianceIssues <IMicrosoftGraphIdentityGovernanceComplianceIssue[]>]: The collection of compliance issues that describe why the identity is currently non-compliant with its governing policy.
+    [Id <String>]: The unique identifier for an entity.
+Read-only.
+    [Description <String>]: A human-readable description of the compliance issue.
+    [GoverningPolicyReferenceId <String>]: The identifier of the lifecycle policy that generated the compliance issue.
+    [IssueCode <String>]: A code that identifies the type of compliance issue.
+    [RuleType <String>]: The type of rule that generated the compliance issue, so callers can identify which rule caused non-compliance.
+  [EffectiveGoverningPolicy <IMicrosoftGraphIdentityGovernanceLifecyclePolicy>]: lifecyclePolicy
+    [(Any) <Object>]: This indicates any property can be added to this object.
+    [Id <String>]: The unique identifier for an entity.
+Read-only.
+    [CreatedBy <IMicrosoftGraphDirectoryObject>]: directoryObject
+      [(Any) <Object>]: This indicates any property can be added to this object.
+      [Id <String>]: The unique identifier for an entity.
+Read-only.
+      [DeletedDateTime <DateTime?>]: Date and time when this object was deleted.
+Always null when the object hasn't been deleted.
+    [CreatedDateTime <DateTime?>]: The date and time when the policy was created.
+    [Description <String>]: The description of the policy.
+    [DisplayName <String>]: The display name of the policy.
+    [EnforcementAction <IMicrosoftGraphIdentityGovernanceLifecyclePolicyEnforcementAction>]: lifecyclePolicyEnforcementAction
+      [(Any) <Object>]: This indicates any property can be added to this object.
+    [GracePeriodInDays <Int32?>]: The number of days after an identity becomes non-compliant before the enforcement action is applied.
+    [IsEnabled <Boolean?>]: Indicates whether the policy is enabled and actively evaluated.
+    [LastModifiedBy <IMicrosoftGraphDirectoryObject>]: directoryObject
+    [LastModifiedDateTime <DateTime?>]: The date and time when the policy was last modified.
+    [NotificationSchedule <IMicrosoftGraphIdentityGovernanceLifecyclePolicyNotificationSettings>]: lifecyclePolicyNotificationSettings
+      [(Any) <Object>]: This indicates any property can be added to this object.
+      [AdditionalFallbackRecipients <String[]>]: The email addresses used when no targeted notification recipient has a valid email address.
+These addresses aren't copied on every notification or used alongside a valid targeted recipient.
+      [OffsetsAfterNonComplianceInDays <Int32[]>]: The offsets, in days after an identity becomes non-compliant, at which notifications are sent.
+    [PolicySource <String>]: lifecyclePolicySource
+    [Report <IMicrosoftGraphIdentityGovernanceLifecyclePolicyReport>]: lifecyclePolicyReport
+      [(Any) <Object>]: This indicates any property can be added to this object.
+      [Id <String>]: The unique identifier for an entity.
+Read-only.
+      [PolicyVersion <Int32?>]: The version of the lifecycle policy represented by the report.
+      [ScopeProcessing <IMicrosoftGraphIdentityGovernanceLifecyclePolicyScopeProcessing>]: lifecyclePolicyScopeProcessing
+        [(Any) <Object>]: This indicates any property can be added to this object.
+        [CurrentStartedDateTime <DateTime?>]: The date and time when the current scope-processing operation started.
+        [CurrentStatus <String>]: lifecyclePolicyScopeProcessingStatus
+        [LastSuccessfulProcessingDateTime <DateTime?>]: The date and time when scope processing last completed successfully.
+        [LatestAttempt <IMicrosoftGraphIdentityGovernanceLifecyclePolicyScopeProcessingAttempt>]: lifecyclePolicyScopeProcessingAttempt
+          [(Any) <Object>]: This indicates any property can be added to this object.
+          [CompletedDateTime <DateTime?>]: The date and time when the attempt completed.
+          [Error <IMicrosoftGraphPublicError>]: publicError
+            [(Any) <Object>]: This indicates any property can be added to this object.
+            [Code <String>]: Represents the error code.
+            [Details <IMicrosoftGraphPublicErrorDetail[]>]: Details of the error.
+              [Code <String>]: The error code.
+              [Message <String>]: The error message.
+              [Target <String>]: The target of the error.
+            [InnerError <IMicrosoftGraphPublicInnerError>]: publicInnerError
+              [(Any) <Object>]: This indicates any property can be added to this object.
+              [Code <String>]: The error code.
+              [Details <IMicrosoftGraphPublicErrorDetail[]>]: A collection of error details.
+              [Message <String>]: The error message.
+              [Target <String>]: The target of the error.
+            [Message <String>]: A non-localized message for the developer.
+            [Target <String>]: The target of the error.
+          [StartedDateTime <DateTime?>]: The date and time when the attempt started.
+          [Status <String>]: lifecyclePolicyScopeProcessingAttemptStatus
+      [Subjects <IMicrosoftGraphIdentityGovernanceLifecyclePolicySubjectReport[]>]: The processing results for subjects included in the report.
+        [Id <String>]: The unique identifier for an entity.
+Read-only.
+        [Compliance <IMicrosoftGraphIdentityGovernanceLifecyclePolicySubjectCompliance>]: lifecyclePolicySubjectCompliance
+          [(Any) <Object>]: This indicates any property can be added to this object.
+          [EvaluatedDateTime <DateTime?>]: The date and time when the subject's compliance was evaluated.
+          [Status <String>]: lifecyclePolicyComplianceStatus
+        [EffectivePolicy <IMicrosoftGraphIdentityGovernanceLifecyclePolicyReference>]: lifecyclePolicyReference
+          [(Any) <Object>]: This indicates any property can be added to this object.
+          [Id <String>]: The unique identifier of the referenced lifecycle policy.
+          [Version <Int32?>]: The version of the referenced lifecycle policy.
+        [Enforcement <IMicrosoftGraphIdentityGovernanceLifecyclePolicySubjectEnforcement>]: lifecyclePolicySubjectEnforcement
+          [(Any) <Object>]: This indicates any property can be added to this object.
+          [IsLocked <Boolean?>]: Indicates whether enforcement is locked.
+          [IsTerminal <Boolean?>]: Indicates whether enforcement reached a terminal state.
+          [LastAction <String>]: lifecyclePolicyEnforcementActionState
+          [LastActionDateTime <DateTime?>]: The date and time when the last enforcement action completed.
+          [NextAction <String>]: lifecyclePolicyNextEnforcementAction
+          [NextActionDateTime <DateTime?>]: The date and time when the next enforcement action is scheduled.
+          [Status <String>]: lifecyclePolicyEnforcementStatus
+        [Relationship <String>]: lifecyclePolicyRelationship
+        [Subject <IMicrosoftGraphIdentityGovernanceLifecyclePolicySubjectReference>]: lifecyclePolicySubjectReference
+          [(Any) <Object>]: This indicates any property can be added to this object.
+          [Id <String>]: The unique identifier of the subject.
+      [SubjectsInScopeCount <Int32?>]: The number of subjects currently in scope for the policy.
+    [Rules <IMicrosoftGraphIdentityGovernanceLifecyclePolicyRule[]>]: The collection of inline compliance rules evaluated for the policy.
+Rules are combined with AND logic.
+A maximum of 10 rules are allowed per policy.
+      [Id <String>]: The unique identifier for an entity.
+Read-only.
+      [IsEnabled <Boolean?>]: Indicates whether the rule is enabled and evaluated as part of its policy.
+    [Scope <IMicrosoftGraphSubjectSet>]: subjectSet
+      [(Any) <Object>]: This indicates any property can be added to this object.
+    [VersionNumber <Int32?>]: The version number of the policy, which increments each time the policy is updated.
+    [Versions <IMicrosoftGraphIdentityGovernanceLifecyclePolicy[]>]: The collection of previous versions of the policy.
+  [LastAttestationDateTime <DateTime?>]: The date and time when the identity was last attested.
+This value can be null if the identity hasn't yet been attested.
 
 MEMBEROF <IMicrosoftGraphDirectoryObject[]>: Roles that this service principal is a member of.
 HTTP Methods: GET Read-only.
@@ -3813,7 +4051,7 @@ The Timestamp type represents date and time information using ISO 8601 format an
 For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
 Optional.
 
-PASSWORDSINGLESIGNONSETTINGS `<IMicrosoftGraphPasswordSingleSignOnSettings>`: passwordSingleSignOnSettings
+PASSWORDSINGLESIGNONSETTINGS <IMicrosoftGraphPasswordSingleSignOnSettings>: passwordSingleSignOnSettings
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Fields <IMicrosoftGraphPasswordSingleSignOnField[]>]: The fields to capture to fill the user credentials for password-based single sign-on.
     [CustomizedLabel <String>]: Title/label override for customization.
@@ -3843,6 +4081,9 @@ PUBLISHEDPERMISSIONSCOPES <IMicrosoftGraphPermissionScope[]>: The delegated perm
 For more information, see the oauth2PermissionScopes property on the application entity's api property.
 Not nullable.
 Note: This property is named oauth2PermissionScopes in v1.0.
+These scopes and appRoles share a default limit of 700 permission definitions per service principal.
+Enabled and disabled definitions both count.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
   [AdminConsentDescription <String>]: A description of the delegated permissions, intended to be read by an administrator granting the permission on behalf of all users.
 This text appears in tenant-wide admin consent experiences.
   [AdminConsentDisplayName <String>]: The permission's title, intended to be read by an administrator granting the permission on behalf of all users.
@@ -3861,12 +4102,12 @@ This text appears in consent experiences where the user is consenting only on be
 This text appears in consent experiences where the user is consenting only on behalf of themselves.
   [Value <String>]: Specifies the value to include in the scp (scope) claim in access tokens.
 Must not exceed 120 characters in length.
-Allowed characters are : ! # $ % & ' ( ) * + , - . / : ;  =  ? @ \[ \] ^ + _  {  } ~, and characters in the ranges 
- @ [ ] ^ + _  {  } ~, and characters in the ranges 0-9, A-Z and a-z.
+Allowed characters are : ! # $ % & ' ( ) * + , - .
+/ : ;  =  ? @ [ ] ^ + _  {  } ~, and characters in the ranges 0-9, A-Z and a-z.
 Any other character, including the space character, aren't allowed.
 May not begin with ..
 
-REMOTEDESKTOPSECURITYCONFIGURATION `<IMicrosoftGraphRemoteDesktopSecurityConfiguration>`: remoteDesktopSecurityConfiguration
+REMOTEDESKTOPSECURITYCONFIGURATION <IMicrosoftGraphRemoteDesktopSecurityConfiguration>: remoteDesktopSecurityConfiguration
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -3881,11 +4122,11 @@ Read-only.
 Read-only.
     [DisplayName <String>]: Display name for the target device group.
 
-SAMLSINGLESIGNONSETTINGS `<IMicrosoftGraphSamlSingleSignOnSettings>`: samlSingleSignOnSettings
+SAMLSINGLESIGNONSETTINGS <IMicrosoftGraphSamlSingleSignOnSettings>: samlSingleSignOnSettings
   [(Any) <Object>]: This indicates any property can be added to this object.
   [RelayState <String>]: The relative URI the service provider would redirect to after completion of the single sign-on flow.
 
-SYNCHRONIZATION `<IMicrosoftGraphSynchronization>`: synchronization
+SYNCHRONIZATION <IMicrosoftGraphSynchronization>: synchronization
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -4186,7 +4427,7 @@ Read-only.
   [DeletedDateTime <DateTime?>]: Date and time when this object was deleted.
 Always null when the object hasn't been deleted.
 
-VERIFIEDPUBLISHER `<IMicrosoftGraphVerifiedPublisher>`: verifiedPublisher
+VERIFIEDPUBLISHER <IMicrosoftGraphVerifiedPublisher>: verifiedPublisher
   [(Any) <Object>]: This indicates any property can be added to this object.
   [AddedDateTime <DateTime?>]: The timestamp when the verified publisher was first added or most recently updated.
   [DisplayName <String>]: The verified publisher name from the app publisher's Microsoft Partner Network (MPN) account.
@@ -4195,27 +4436,5 @@ VERIFIEDPUBLISHER `<IMicrosoftGraphVerifiedPublisher>`: verifiedPublisher
 
 ## RELATED LINKS
 
-- [Update-MgBetaServicePrincipalByAppId](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.applications/update-mgbetaserviceprincipalbyappid)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/serviceprincipal-upsert?view=graph-rest-beta)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.applications/update-mgbetaserviceprincipalbyappid)
+- [](https://learn.microsoft.com/graph/api/serviceprincipal-upsert?view=graph-rest-beta)
