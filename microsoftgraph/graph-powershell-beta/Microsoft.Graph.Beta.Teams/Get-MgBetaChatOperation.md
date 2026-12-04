@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Teams-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/get-mgbetachatoperation
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Teams
-ms.date: 09/22/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Get-MgBetaChatOperation
 ---
@@ -56,26 +56,13 @@ This cmdlet has the following aliases,
 
 Get the specified Teams async operation that ran or is running on a specific resource.
 
-**Permissions**
-
-| Permission type | Permissions (from least to most privileged) |
-| --------------- | ------------------------------------------  |
-| Delegated (work or school account) | Chat.ReadBasic, Chat.Read, Chat.ReadWrite,  |
-| Delegated (personal Microsoft account) | Not supported |
-| Application | ChatSettings.Read.Chat, Chat.Manage.Chat, Chat.Read.All, Chat.ReadBasic.All, Chat.ReadWrite.All, ChatSettings.ReadWrite.Chat,  |
-
 ## EXAMPLES
-### Example 1: Code snippet
 
-```powershell
+### EXAMPLE 1
 
 Import-Module Microsoft.Graph.Beta.Teams
 
 Get-MgBetaChatOperation -ChatId $chatId
-
-```
-This example shows how to use the Get-MgBetaChatOperation Cmdlet.
-
 
 ## PARAMETERS
 
@@ -564,7 +551,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
+INPUTOBJECT <ITeamsIdentity>: Identity Parameter
   [AssociatedTeamInfoId <String>]: The unique identifier of associatedTeamInfo
   [ChannelId <String>]: The unique identifier of channel
   [ChatId <String>]: The unique identifier of chat
@@ -575,11 +562,13 @@ INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
   [DayNoteId <String>]: The unique identifier of dayNote
   [DeletedChatId <String>]: The unique identifier of deletedChat
   [DeletedTeamId <String>]: The unique identifier of deletedTeam
+  [DisplayName <String>]: Alternate key of teamworkCustomEmoji
   [GroupId <String>]: The unique identifier of group
   [OfferShiftRequestId <String>]: The unique identifier of offerShiftRequest
   [OpenShiftChangeRequestId <String>]: The unique identifier of openShiftChangeRequest
   [OpenShiftId <String>]: The unique identifier of openShift
   [PinnedChatMessageInfoId <String>]: The unique identifier of pinnedChatMessageInfo
+  [PlanId <String>]: The unique identifier of plan
   [PlannerBucketId <String>]: The unique identifier of plannerBucket
   [PlannerGoalId <String>]: The unique identifier of plannerGoal
   [PlannerHistoryItemId <String>]: The unique identifier of plannerHistoryItem
@@ -602,7 +591,7 @@ INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
   [TeamsAppInstallationId <String>]: The unique identifier of teamsAppInstallation
   [TeamsAsyncOperationId <String>]: The unique identifier of teamsAsyncOperation
   [TeamsTabId <String>]: The unique identifier of teamsTab
-  [TeamworkCustomEmojiDisplayName <String>]: The unique identifier of teamworkCustomEmoji
+  [TeamworkCustomEmojiId <String>]: The unique identifier of teamworkCustomEmoji
   [TeamworkDeviceId <String>]: The unique identifier of teamworkDevice
   [TeamworkDeviceOperationId <String>]: The unique identifier of teamworkDeviceOperation
   [TeamworkSectionId <String>]: The unique identifier of teamworkSection
@@ -621,28 +610,6 @@ INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [Get-MgBetaChatOperation](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/get-mgbetachatoperation)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/teamsasyncoperation-get?view=graph-rest-beta)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/chat-list-operations?view=graph-rest-beta)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/get-mgbetachatoperation)
+- [](https://learn.microsoft.com/graph/api/teamsasyncoperation-get?view=graph-rest-beta)
+- [](https://learn.microsoft.com/graph/api/chat-list-operations?view=graph-rest-beta)
