@@ -16,6 +16,9 @@ title: Get-MgBetaDirectoryTenantGovernanceRelatedTenantB2BRegistrationMetric
 B2B registration metrics for this related tenant.
 Expanded by default.
 
+> [!NOTE]
+> To view the v1.0 release of this cmdlet, view [Get-MgDirectoryTenantGovernanceRelatedTenantB2BRegistrationMetric](/powershell/module/Microsoft.Graph.Identity.DirectoryManagement/Get-MgDirectoryTenantGovernanceRelatedTenantB2BRegistrationMetric?view=graph-powershell-1.0)
+
 ## SYNTAX
 
 ### Get (Default)

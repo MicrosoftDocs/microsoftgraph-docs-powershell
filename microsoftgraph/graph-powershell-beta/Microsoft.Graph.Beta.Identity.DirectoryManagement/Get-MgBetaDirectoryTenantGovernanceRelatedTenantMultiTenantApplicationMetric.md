@@ -16,6 +16,9 @@ title: Get-MgBetaDirectoryTenantGovernanceRelatedTenantMultiTenantApplicationMet
 Multi-tenant application usage metrics for this related tenant.
 Expanded by default.
 
+> [!NOTE]
+> To view the v1.0 release of this cmdlet, view [Get-MgDirectoryTenantGovernanceRelatedTenantMultiTenantApplicationMetric](/powershell/module/Microsoft.Graph.Identity.DirectoryManagement/Get-MgDirectoryTenantGovernanceRelatedTenantMultiTenantApplicationMetric?view=graph-powershell-1.0)
+
 ## SYNTAX
 
 ### Get (Default)

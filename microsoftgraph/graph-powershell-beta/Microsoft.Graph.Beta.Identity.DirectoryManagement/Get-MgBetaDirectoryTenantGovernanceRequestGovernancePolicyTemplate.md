@@ -15,6 +15,9 @@ title: Get-MgBetaDirectoryTenantGovernanceRequestGovernancePolicyTemplate
 
 The governance policy template associated with this request.
 
+> [!NOTE]
+> To view the v1.0 release of this cmdlet, view [Get-MgDirectoryTenantGovernanceRequestGovernancePolicyTemplate](/powershell/module/Microsoft.Graph.Identity.DirectoryManagement/Get-MgDirectoryTenantGovernanceRequestGovernancePolicyTemplate?view=graph-powershell-1.0)
+
 ## SYNTAX
 
 ### Get (Default)

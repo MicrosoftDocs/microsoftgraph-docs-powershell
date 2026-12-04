@@ -16,6 +16,9 @@ title: Get-MgBetaDirectoryTenantGovernanceRelatedTenantB2BSignInActivityMetric
 B2B sign-in activity metrics for this related tenant.
 Expanded by default.
 
+> [!NOTE]
+> To view the v1.0 release of this cmdlet, view [Get-MgDirectoryTenantGovernanceRelatedTenantB2BSignInActivityMetric](/powershell/module/Microsoft.Graph.Identity.DirectoryManagement/Get-MgDirectoryTenantGovernanceRelatedTenantB2BSignInActivityMetric?view=graph-powershell-1.0)
+
 ## SYNTAX
 
 ### Get (Default)
