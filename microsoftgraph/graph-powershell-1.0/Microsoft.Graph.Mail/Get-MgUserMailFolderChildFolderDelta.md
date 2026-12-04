@@ -64,16 +64,6 @@ If a mailbox has reached its applicable storage quota, a mail folder delta reque
 Reduce mailbox usage below the quota and retry the delta request.
 Applications should handle this error and direct affected users or administrators to address mailbox storage usage.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -All
@@ -591,6 +581,7 @@ INPUTOBJECT `<IMailIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.mail/get-mgusermailfolderchildfolderdelta)
 - [](https://learn.microsoft.com/graph/api/mailfolder-delta?view=graph-rest-1.0)
+
 
 
 
