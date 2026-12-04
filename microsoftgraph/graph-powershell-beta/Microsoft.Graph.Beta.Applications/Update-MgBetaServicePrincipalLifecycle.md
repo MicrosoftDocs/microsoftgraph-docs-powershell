@@ -70,16 +70,6 @@ This cmdlet has the following aliases,
 
 Update the properties of an identityLifecycle object for a servicePrincipal.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -798,6 +788,7 @@ INPUTOBJECT `<IApplicationsIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.applications/update-mgbetaserviceprincipallifecycle)
 - [](https://learn.microsoft.com/graph/api/identitygovernance-identitylifecycle-update?view=graph-rest-beta)
+
 
 
 

@@ -46,16 +46,6 @@ This cmdlet has the following aliases,
 Attest an agent identity through its servicePrincipal to confirm it still meets the requirements of its governing lifecyclePolicy.
 Attestation updates the identity's lifecycle state and can clear attestation-related compliance issues.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -Break
@@ -408,6 +398,7 @@ INPUTOBJECT `<IApplicationsIdentity>`: Identity Parameter
 ## RELATED LINKS
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.applications/invoke-mgbetaattestserviceprincipal)
+
 
 
 
