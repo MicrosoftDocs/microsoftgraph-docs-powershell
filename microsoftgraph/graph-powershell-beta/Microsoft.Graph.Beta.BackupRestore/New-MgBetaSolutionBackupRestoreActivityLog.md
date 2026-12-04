@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.BackupRestore-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.backuprestore/new-mgbetasolutionbackuprestoreactivitylog
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.BackupRestore
-ms.date: 08/07/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgBetaSolutionBackupRestoreActivityLog
 ---
@@ -45,6 +45,16 @@ This cmdlet has the following aliases,
 ## DESCRIPTION
 
 Create new navigation property to activityLogs for solutions
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -179,7 +189,7 @@ HelpMessage: ''
 
 ### -EventDateTime
 
-
+Timestamp of activity completion.
 
 ```yaml
 Type: System.DateTime
@@ -285,7 +295,7 @@ HelpMessage: ''
 
 ### -PerformedBy
 
-
+The identity of the person who performed the activity.
 
 ```yaml
 Type: System.String
@@ -504,7 +514,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphActivityLogBase>`: activityLogBase
+BODYPARAMETER <IMicrosoftGraphActivityLogBase>: activityLogBase
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -524,13 +534,13 @@ Read-only.
       [Target <String>]: The target of the error.
     [Message <String>]: A non-localized message for the developer.
     [Target <String>]: The target of the error.
-  [EventDateTime <DateTime?>]: 
-  [PerformedBy <String>]: 
+  [EventDateTime <DateTime?>]: Timestamp of activity completion.
+  [PerformedBy <String>]: The identity of the person who performed the activity.
   [ResultStatus <String>]: activityLogResultStatus
   [ServiceType <String>]: serviceType
   [Severity <String>]: activityLogSeverity
 
-ERROR `<IMicrosoftGraphPublicError>`: publicError
+ERROR <IMicrosoftGraphPublicError>: publicError
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Code <String>]: Represents the error code.
   [Details <IMicrosoftGraphPublicErrorDetail[]>]: Details of the error.
@@ -549,27 +559,4 @@ ERROR `<IMicrosoftGraphPublicError>`: publicError
 
 ## RELATED LINKS
 
-- [New-MgBetaSolutionBackupRestoreActivityLog](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.backuprestore/new-mgbetasolutionbackuprestoreactivitylog)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.backuprestore/new-mgbetasolutionbackuprestoreactivitylog)
