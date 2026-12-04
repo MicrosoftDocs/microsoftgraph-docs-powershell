@@ -1355,7 +1355,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-ARCHIVALINFO <IMicrosoftGraphPlannerArchivalInfo>: plannerArchivalInfo
+ARCHIVALINFO `<IMicrosoftGraphPlannerArchivalInfo>`: plannerArchivalInfo
   [(Any) <Object>]: This indicates any property can be added to this object.
   [IsArchived <Boolean?>]: Read-only.
 Indicates whether the entity is archived.
@@ -1378,7 +1378,7 @@ Date and time at which the entity's archive status changed.
   [StatusChangedDateTime <DateTime?>]: Read-only.
 Date and time at which the entity's archive status changed.
 
-BODYPARAMETER <IMicrosoftGraphTask>: task
+BODYPARAMETER `<IMicrosoftGraphTask>`: task
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -1580,7 +1580,7 @@ Read-only.
       [Extensions <Boolean?>]: Indicates whether custom extension fields are enabled for the user assignment.
     [User <IMicrosoftGraphIdentity>]: identity
 
-CAPABILITIES <IMicrosoftGraphTaskCapability>: taskCapability
+CAPABILITIES `<IMicrosoftGraphTaskCapability>`: taskCapability
   [(Any) <Object>]: This indicates any property can be added to this object.
   [AssignedPriorityForTaskPersonalView <Boolean?>]: Indicates whether assigned priority is shown in the task's personal view.
   [Dependencies <Boolean?>]: Indicates whether dependencies are enabled for the task.
@@ -1616,7 +1616,7 @@ For example, in the access reviews decisions API, this property might record the
 The value is represented in ISO 8601 format and is always in UTC time.
 Read-only.
 
-COMPLETEDBY <IMicrosoftGraphIdentitySet>: identitySet
+COMPLETEDBY `<IMicrosoftGraphIdentitySet>`: identitySet
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Application <IMicrosoftGraphIdentity>]: identity
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -1628,7 +1628,7 @@ For example, in the access reviews decisions API, this property might record the
   [Device <IMicrosoftGraphIdentity>]: identity
   [User <IMicrosoftGraphIdentity>]: identity
 
-CREATIONINFO <IMicrosoftGraphCreationInfo>: creationInfo
+CREATIONINFO `<IMicrosoftGraphCreationInfo>`: creationInfo
   [(Any) <Object>]: This indicates any property can be added to this object.
   [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -1657,21 +1657,21 @@ Read-only.
 Immutable after creation.
   [Value <String>]: The value of the custom field, formatted according to the field's valueType.
 
-DUEDATETIME <IMicrosoftGraphDateWithOptionalTime>: dateWithOptionalTime
+DUEDATETIME `<IMicrosoftGraphDateWithOptionalTime>`: dateWithOptionalTime
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Date <DateTime?>]: The date component of the value.
   [IsTimeSpecified <Boolean?>]: Indicates whether a specific time (not just a date) was provided.
   [Time <String>]: The optional time-of-day component of the value.
   [TimeZone <String>]: Time zone the time value is expressed in, if time is set.
 
-FINISHDATETIME <IMicrosoftGraphDateWithOptionalTime>: dateWithOptionalTime
+FINISHDATETIME `<IMicrosoftGraphDateWithOptionalTime>`: dateWithOptionalTime
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Date <DateTime?>]: The date component of the value.
   [IsTimeSpecified <Boolean?>]: Indicates whether a specific time (not just a date) was provided.
   [Time <String>]: The optional time-of-day component of the value.
   [TimeZone <String>]: Time zone the time value is expressed in, if time is set.
 
-INPUTOBJECT <IPlannerIdentity>: Identity Parameter
+INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
   [BucketId <String>]: The unique identifier of bucket
   [ChecklistItemV4Id <String>]: The unique identifier of checklistItemV4
   [ContentLinkId <String>]: The unique identifier of contentLink
@@ -1697,7 +1697,7 @@ INPUTOBJECT <IPlannerIdentity>: Identity Parameter
   [UserAssignmentId <String>]: The unique identifier of userAssignment
   [UserId <String>]: The unique identifier of user
 
-LASTMODIFIEDBY <IMicrosoftGraphIdentitySet>: identitySet
+LASTMODIFIEDBY `<IMicrosoftGraphIdentitySet>`: identitySet
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Application <IMicrosoftGraphIdentity>]: identity
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -1774,20 +1774,20 @@ For example, in the access reviews decisions API, this property might record the
         [CreatedDateTime <DateTime?>]: Date and time the action occurred.
   [ThreadType <String>]: plannerChatThreadType
 
-NOTES <IMicrosoftGraphItemBody>: itemBody
+NOTES `<IMicrosoftGraphItemBody>`: itemBody
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Content <String>]: The content of the item.
   [ContentType <String>]: bodyType
 
-PERSONALVIEW <IMicrosoftGraphTaskPersonalView>: taskPersonalView
+PERSONALVIEW `<IMicrosoftGraphTaskPersonalView>`: taskPersonalView
   [(Any) <Object>]: This indicates any property can be added to this object.
   [IsOnMyDay <Boolean?>]: Indicates whether the task is included in the user's My Day view.
 
-PLANVIEW <IMicrosoftGraphTaskPlanView>: taskPlanView
+PLANVIEW `<IMicrosoftGraphTaskPlanView>`: taskPlanView
   [(Any) <Object>]: This indicates any property can be added to this object.
   [AppliedCategoryIds <String[]>]: IDs of the categories applied to the task within this plan.
 
-RECURRENCE <IMicrosoftGraphPlannerTaskRecurrence>: plannerTaskRecurrence
+RECURRENCE `<IMicrosoftGraphPlannerTaskRecurrence>`: plannerTaskRecurrence
   [(Any) <Object>]: This indicates any property can be added to this object.
   [NextInSeriesTaskId <String>]: The taskId of the next task in this series.
 This value is assigned at the time the next task in the series is created, and is null prior to that time.
@@ -1831,7 +1831,7 @@ Required.
   [SeriesId <String>]: The recurrence series this task belongs to.
 A GUID-based value that serves as the unique identifier for a series.
 
-STARTDATETIME <IMicrosoftGraphDateWithOptionalTime>: dateWithOptionalTime
+STARTDATETIME `<IMicrosoftGraphDateWithOptionalTime>`: dateWithOptionalTime
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Date <DateTime?>]: The date component of the value.
   [IsTimeSpecified <Boolean?>]: Indicates whether a specific time (not just a date) was provided.
@@ -1865,3 +1865,25 @@ For example, in the access reviews decisions API, this property might record the
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/update-mgbetaplannertaskv2)
 - [](https://learn.microsoft.com/graph/api/task-update?view=graph-rest-beta)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

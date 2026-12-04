@@ -836,7 +836,7 @@ ALL <IMicrosoftGraphPlannerDelta[]>: .
   [Id <String>]: The unique identifier for an entity.
 Read-only.
 
-BODYPARAMETER <IMicrosoftGraphPlannerUser>: plannerUser
+BODYPARAMETER `<IMicrosoftGraphPlannerUser>`: plannerUser
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -1900,7 +1900,7 @@ Nullable.
   [Title <String>]: Required.
 Title of the plan.
 
-INPUTOBJECT <IPlannerIdentity>: Identity Parameter
+INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
   [BucketId <String>]: The unique identifier of bucket
   [ChecklistItemV4Id <String>]: The unique identifier of checklistItemV4
   [ContentLinkId <String>]: The unique identifier of contentLink
@@ -4090,3 +4090,25 @@ Read-only.
 ## RELATED LINKS
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/update-mgbetauserplanner)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

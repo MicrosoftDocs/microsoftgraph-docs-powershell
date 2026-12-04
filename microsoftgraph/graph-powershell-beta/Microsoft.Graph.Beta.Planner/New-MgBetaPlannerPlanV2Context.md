@@ -707,7 +707,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER <IMicrosoftGraphPlanContextLink>: planContextLink
+BODYPARAMETER `<IMicrosoftGraphPlanContextLink>`: planContextLink
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -721,7 +721,7 @@ Read-only.
   [OwnerAppId <String>]: Application ID of the app that owns the surface the plan is linked from.
   [WebUrl <String>]: URL of the surface where the plan is displayed.
 
-INPUTOBJECT <IPlannerIdentity>: Identity Parameter
+INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
   [BucketId <String>]: The unique identifier of bucket
   [ChecklistItemV4Id <String>]: The unique identifier of checklistItemV4
   [ContentLinkId <String>]: The unique identifier of contentLink
@@ -751,3 +751,25 @@ INPUTOBJECT <IPlannerIdentity>: Identity Parameter
 ## RELATED LINKS
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/new-mgbetaplannerplanv2context)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
