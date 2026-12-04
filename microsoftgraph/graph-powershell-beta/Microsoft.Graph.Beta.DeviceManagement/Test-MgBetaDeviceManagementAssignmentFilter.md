@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.DeviceManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.devicemanagement/test-mgbetadevicemanagementassignmentfilter
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.DeviceManagement
-ms.date: 08/07/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Test-MgBetaDeviceManagementAssignmentFilter
 ---
@@ -378,6 +378,7 @@ The timestamp type represents date and time information using ISO 8601 format an
 For example, midnight UTC on Jan 1, 2014 would look like this: '2014-01-01T00:00:00Z'.
     [Description <String>]: Optional description of the Assignment Filter.
     [DisplayName <String>]: The name of the Assignment Filter.
+    [EvaluationMode <AssignmentFilterEvaluationMode?>]: Represents the mode used by the service to evaluate an assignment filter.
     [LastModifiedDateTime <DateTime?>]: Last modified time of the Assignment Filter.
 The timestamp type represents date and time information using ISO 8601 format and is always in UTC time.
 For example, midnight UTC on Jan 1, 2014 would look like this: '2014-01-01T00:00:00Z'
@@ -401,6 +402,7 @@ The timestamp type represents date and time information using ISO 8601 format an
 For example, midnight UTC on Jan 1, 2014 would look like this: '2014-01-01T00:00:00Z'.
   [Description <String>]: Optional description of the Assignment Filter.
   [DisplayName <String>]: The name of the Assignment Filter.
+  [EvaluationMode <AssignmentFilterEvaluationMode?>]: Represents the mode used by the service to evaluate an assignment filter.
   [LastModifiedDateTime <DateTime?>]: Last modified time of the Assignment Filter.
 The timestamp type represents date and time information using ISO 8601 format and is always in UTC time.
 For example, midnight UTC on Jan 1, 2014 would look like this: '2014-01-01T00:00:00Z'
