@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Identity.Governance-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/invoke-mgbetabatchidentitygovernanceaccessreviewinstanceapplycustomdataprovidedresourcedecision
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Identity.Governance
-ms.date: 10/02/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Invoke-MgBetaBatchIdentityGovernanceAccessReviewInstanceApplyCustomDataProvidedResourceDecision
 ---
@@ -15,6 +15,8 @@ title: Invoke-MgBetaBatchIdentityGovernanceAccessReviewInstanceApplyCustomDataPr
 
 Enables reviewers to set the applyResult and applyDescription on all accessReviewInstanceDecisionItem objects in a specific accessReviewInstance in batches by using customDataProvidedResourceId.
 NOTE: The access review instance must be in an Applying state.
+This action is part of the unified access reviews surface and is available only through the /identityGovernance/accessReviews/unified route.
+For more information, see unifiedRoot.
 
 ## SYNTAX
 
@@ -71,6 +73,8 @@ This cmdlet has the following aliases,
 
 Enables reviewers to set the applyResult and applyDescription on all accessReviewInstanceDecisionItem objects in a specific accessReviewInstance in batches by using customDataProvidedResourceId.
 NOTE: The access review instance must be in an Applying state.
+This action is part of the unified access reviews surface and is available only through the /identityGovernance/accessReviews/unified route.
+For more information, see unifiedRoot.
 
 ## PARAMETERS
 
@@ -598,6 +602,11 @@ INPUTOBJECT `<IIdentityGovernanceIdentity>`: Identity Parameter
   [GovernanceRoleSettingId <String>]: The unique identifier of governanceRoleSetting
   [GroupResourceId <String>]: The unique identifier of groupResource
   [IncompatibleAccessPackageId <String>]: Usage: incompatibleAccessPackageId='{incompatibleAccessPackageId}'
+  [LifecyclePolicyId <String>]: The unique identifier of lifecyclePolicy
+  [LifecyclePolicyId1 <String>]: The unique identifier of lifecyclePolicy
+  [LifecyclePolicyPriorityConfigurationId <String>]: The unique identifier of lifecyclePolicyPriorityConfiguration
+  [LifecyclePolicyRuleId <String>]: The unique identifier of lifecyclePolicyRule
+  [LifecyclePolicySubjectReportId <String>]: The unique identifier of lifecyclePolicySubjectReport
   [LongRunningOperationId <String>]: The unique identifier of longRunningOperation
   [ObjectId <String>]: Alternate key of accessPackageSubject
   [On <String>]: Usage: on='{on}'
