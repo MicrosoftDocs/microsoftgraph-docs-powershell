@@ -1217,7 +1217,7 @@ This property provides additional context beyond the predefined relationship val
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.people/update-mgbetauserprofileproject)
+- [Update-MgBetaUserProfileProject](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.people/update-mgbetauserprofileproject)
 
 
 
