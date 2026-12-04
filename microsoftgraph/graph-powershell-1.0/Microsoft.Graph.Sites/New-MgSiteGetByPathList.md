@@ -85,16 +85,6 @@ This cmdlet has the following aliases,
 
 Create new navigation property to lists for sites
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -28742,6 +28732,7 @@ For more information, see RFC 8291 Section 3.
 ## RELATED LINKS
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.sites/new-mgsitegetbypathlist)
+
 
 
 
