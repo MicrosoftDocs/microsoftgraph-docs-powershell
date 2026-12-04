@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/update-mgdirectorytenantgovernancesetting
 Locale: en-US
 Module Name: Microsoft.Graph.Identity.DirectoryManagement
-ms.date: 10/02/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgDirectoryTenantGovernanceSetting
 ---
@@ -13,10 +13,8 @@ title: Update-MgDirectoryTenantGovernanceSetting
 
 ## SYNOPSIS
 
-Update the navigation property settings in directory
-
-> [!NOTE]
-> To view the beta release of this cmdlet, view [Update-MgBetaDirectoryTenantGovernanceSetting](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/Update-MgBetaDirectoryTenantGovernanceSetting?view=graph-powershell-beta)
+Update the canReceiveInvitations property of the tenantGovernanceSetting singleton.
+This property controls whether the tenant can receive governance invitations.
 
 ## SYNTAX
 
@@ -46,7 +44,18 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Update the navigation property settings in directory
+Update the canReceiveInvitations property of the tenantGovernanceSetting singleton.
+This property controls whether the tenant can receive governance invitations.
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -116,7 +125,10 @@ HelpMessage: ''
 
 ### -CanReceiveInvitations
 
-
+Indicates whether the tenant can receive governance invitations.
+When set to false, the tenant cannot receive new governance invitations.
+When set to true, other tenants can send your tenant invitations by providing your tenant id or domain name.
+Default value is false.
 
 ```yaml
 Type: System.Management.Automation.SwitchParameter
@@ -244,7 +256,10 @@ HelpMessage: ''
 
 ### -IsRelatedTenantsEnabled
 
-
+Indicates whether the related tenants feature is enabled for tenant discovery.
+When set to false, related tenant APIs don't work.
+This property can be enabled by calling the enableRelatedTenants action.
+Default value is false.
 
 ```yaml
 Type: System.Management.Automation.SwitchParameter
@@ -400,37 +415,21 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphTenantGovernanceSetting>`: tenantGovernanceSetting
+BODYPARAMETER <IMicrosoftGraphTenantGovernanceSetting>: tenantGovernanceSetting
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
-  [CanReceiveInvitations <Boolean?>]: 
-  [IsRelatedTenantsEnabled <Boolean?>]:
+  [CanReceiveInvitations <Boolean?>]: Indicates whether the tenant can receive governance invitations.
+When set to false, the tenant cannot receive new governance invitations.
+When set to true, other tenants can send your tenant invitations by providing your tenant id or domain name.
+Default value is false.
+  [IsRelatedTenantsEnabled <Boolean?>]: Indicates whether the related tenants feature is enabled for tenant discovery.
+When set to false, related tenant APIs don't work.
+This property can be enabled by calling the enableRelatedTenants action.
+Default value is false.
 
 
 ## RELATED LINKS
 
-- [Update-MgDirectoryTenantGovernanceSetting](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/update-mgdirectorytenantgovernancesetting)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/update-mgdirectorytenantgovernancesetting)
+- [](https://learn.microsoft.com/graph/api/tenantgovernanceservices-tenantgovernancesetting-update?view=graph-rest-1.0)
