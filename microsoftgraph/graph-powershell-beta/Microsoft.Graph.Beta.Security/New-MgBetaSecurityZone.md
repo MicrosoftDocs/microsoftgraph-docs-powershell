@@ -537,7 +537,7 @@ For example, $filter=aggregations/any(a: a/kind eq 'azureSubscription').
   [Count <Int32?>]: Number of environments of this type.
   [Kind <String>]: Environment type.
 
-BODYPARAMETER <IMicrosoftGraphSecurityZone>: A security zone grouping cloud environments under a common posture boundary.
+BODYPARAMETER `<IMicrosoftGraphSecurityZone>`: A security zone grouping cloud environments under a common posture boundary.
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -568,7 +568,7 @@ Read-only.
     [Kind <EnvironmentKind?>]: The kind of cloud environment onboarded to security posture management.
   [Modified <IMicrosoftGraphSecurityAuditInfo>]: Captures who performed an action and when.
 
-CREATED <IMicrosoftGraphSecurityAuditInfo>: Captures who performed an action and when.
+CREATED `<IMicrosoftGraphSecurityAuditInfo>`: Captures who performed an action and when.
   [(Any) <Object>]: This indicates any property can be added to this object.
   [By <String>]: Display name of the user or application that performed the action.
   [DateTime <DateTime?>]: Timestamp of the action.
@@ -581,7 +581,7 @@ Supports $expand.
 Read-only.
   [Kind <EnvironmentKind?>]: The kind of cloud environment onboarded to security posture management.
 
-MODIFIED <IMicrosoftGraphSecurityAuditInfo>: Captures who performed an action and when.
+MODIFIED `<IMicrosoftGraphSecurityAuditInfo>`: Captures who performed an action and when.
   [(Any) <Object>]: This indicates any property can be added to this object.
   [By <String>]: Display name of the user or application that performed the action.
   [DateTime <DateTime?>]: Timestamp of the action.
@@ -593,3 +593,25 @@ For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecurityzone)
 - [](https://learn.microsoft.com/graph/api/security-security-post-zones?view=graph-rest-beta)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
