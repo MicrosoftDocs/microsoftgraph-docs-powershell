@@ -1791,7 +1791,7 @@ Link to the message in Microsoft Teams.
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/new-mgbetachatmessagereply)
+- [New-MgBetaChatMessageReply](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/new-mgbetachatmessagereply)
 
 
 

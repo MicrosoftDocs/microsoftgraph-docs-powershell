@@ -635,8 +635,8 @@ INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/get-mgbetateamchannelplannerplanv2)
-- [](https://learn.microsoft.com/graph/api/teamschannelplanner-list-plans_v2?view=graph-rest-beta)
+- [Get-MgBetaTeamChannelPlannerPlanV2](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/get-mgbetateamchannelplannerplanv2)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/teamschannelplanner-list-plans_v2?view=graph-rest-beta)
 
 
 

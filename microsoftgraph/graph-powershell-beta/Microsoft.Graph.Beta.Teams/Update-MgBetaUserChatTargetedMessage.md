@@ -1900,7 +1900,7 @@ Link to the message in Microsoft Teams.
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/update-mgbetauserchattargetedmessage)
+- [Update-MgBetaUserChatTargetedMessage](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/update-mgbetauserchattargetedmessage)
 
 
 
