@@ -28731,7 +28731,7 @@ For more information, see RFC 8291 Section 3.
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.sites/update-mgsitelist)
+- [Update-MgSiteList](https://learn.microsoft.com/powershell/module/microsoft.graph.sites/update-mgsitelist)
 
 
 
