@@ -44,16 +44,6 @@ This cmdlet has the following aliases,
 
 Delete a workbook by its ID.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -Break
@@ -508,6 +498,7 @@ INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/remove-mgbetasecurityworkbook)
 - [](https://learn.microsoft.com/graph/api/security-delete-workbooks?view=graph-rest-beta)
+
 
 
 
