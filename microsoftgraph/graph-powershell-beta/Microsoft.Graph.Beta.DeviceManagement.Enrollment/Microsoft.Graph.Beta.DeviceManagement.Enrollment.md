@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Beta.DeviceManagement.Enrollment
-Module Guid: 80c5f6e1-8859-458f-8da4-4ccddcb1e64f
+Module Guid: d5918350-c095-4ee3-b25b-847a8895c23b
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.beta.devicemanagement.enrollment/?view=graph-powershell-beta
 Help Version: 1.0.0.0
 Locale: en-US
@@ -457,6 +457,12 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Remove-MgBetaRoleManagementExchangeTransitiveRoleAssignmentAppScope](Remove-MgBetaRoleManagementExchangeTransitiveRoleAssignmentAppScope.md)
 
+### [Restore-MgBetaRoleManagementCloudPcRoleDefinition](Restore-MgBetaRoleManagementCloudPcRoleDefinition.md)
+
+### [Restore-MgBetaRoleManagementDeviceManagementRoleDefinition](Restore-MgBetaRoleManagementDeviceManagementRoleDefinition.md)
+
+### [Restore-MgBetaRoleManagementExchangeRoleDefinition](Restore-MgBetaRoleManagementExchangeRoleDefinition.md)
+
 ### [Revoke-MgBetaDeviceManagementAndroidDeviceOwnerEnrollmentProfileToken](Revoke-MgBetaDeviceManagementAndroidDeviceOwnerEnrollmentProfileToken.md)
 
 ### [Revoke-MgBetaDeviceManagementAndroidForWorkEnrollmentProfileToken](Revoke-MgBetaDeviceManagementAndroidForWorkEnrollmentProfileToken.md)
@@ -588,23 +594,4 @@ Microsoft Graph PowerShell Cmdlets
 ### [Update-MgBetaRoleManagementExchangeTransitiveRoleAssignment](Update-MgBetaRoleManagementExchangeTransitiveRoleAssignment.md)
 
 ### [Update-MgBetaRoleManagementExchangeTransitiveRoleAssignmentAppScope](Update-MgBetaRoleManagementExchangeTransitiveRoleAssignmentAppScope.md)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
