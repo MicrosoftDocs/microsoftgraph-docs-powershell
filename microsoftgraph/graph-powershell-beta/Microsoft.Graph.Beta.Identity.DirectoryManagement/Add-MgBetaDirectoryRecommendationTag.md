@@ -75,16 +75,6 @@ Tags help you organize, group, and filter recommendations in the Microsoft Entra
 | Delegated (personal Microsoft account) | Not supported |
 | Application | DirectoryRecommendations.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -548,6 +538,7 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/add-mgbetadirectoryrecommendationtag)
 - [](https://learn.microsoft.com/graph/api/recommendation-addtag?view=graph-rest-beta)
+
 
 
 

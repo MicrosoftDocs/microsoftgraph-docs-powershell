@@ -68,16 +68,6 @@ This cmdlet has the following aliases,
 Add a user-defined tag to an impactedResource object.
 To add the same tag to multiple impacted resources in a single request, use the addTag action on the impactedResources collection.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -541,6 +531,7 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/add-mgbetadirectoryimpactedresourcetag)
 - [](https://learn.microsoft.com/graph/api/impactedresource-addtag?view=graph-rest-beta)
+
 
 
 

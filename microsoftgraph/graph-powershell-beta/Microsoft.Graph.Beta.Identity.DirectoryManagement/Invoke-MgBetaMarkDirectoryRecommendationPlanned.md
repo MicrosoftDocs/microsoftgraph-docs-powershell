@@ -52,16 +52,6 @@ Mark a recommendation object as planned and update its status to planned.
 | Delegated (personal Microsoft account) | Not supported |
 | Application | DirectoryRecommendations.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -Break
@@ -423,6 +413,7 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/invoke-mgbetamarkdirectoryrecommendationplanned)
 - [](https://learn.microsoft.com/graph/api/recommendation-markplanned?view=graph-rest-beta)
+
 
 
 

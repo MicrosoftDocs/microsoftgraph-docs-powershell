@@ -45,16 +45,6 @@ This cmdlet has the following aliases,
 
 Apply an alternate mitigation for an impactedResource object and update its status to alternateMitigation.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -Break
@@ -416,6 +406,7 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/add-mgbetadirectoryimpactedresourcealternatemitigation)
 - [](https://learn.microsoft.com/graph/api/impactedresource-applyalternatemitigation?view=graph-rest-beta)
+
 
 
 

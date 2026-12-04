@@ -78,16 +78,6 @@ To add the same tag to multiple impacted resources in a single request, use the 
 | Delegated (personal Microsoft account) | Not supported |
 | Application | DirectoryRecommendations.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -578,6 +568,7 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/add-mgbetadirectoryrecommendationimpactedresourcetag)
 - [](https://learn.microsoft.com/graph/api/impactedresource-addtag?view=graph-rest-beta)
+
 
 
 

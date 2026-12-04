@@ -53,16 +53,6 @@ Apply an alternate mitigation for a recommendation object and update its status 
 | Delegated (personal Microsoft account) | Not supported |
 | Application | DirectoryRecommendations.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -Break
@@ -424,6 +414,7 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/add-mgbetadirectoryrecommendationalternatemitigation)
 - [](https://learn.microsoft.com/graph/api/recommendation-applyalternatemitigation?view=graph-rest-beta)
+
 
 
 
