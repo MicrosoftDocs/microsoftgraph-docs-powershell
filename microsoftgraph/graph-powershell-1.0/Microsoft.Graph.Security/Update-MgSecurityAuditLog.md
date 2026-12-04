@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Security-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.security/update-mgsecurityauditlog
 Locale: en-US
 Module Name: Microsoft.Graph.Security
-ms.date: 09/22/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgSecurityAuditLog
 ---
@@ -14,9 +14,6 @@ title: Update-MgSecurityAuditLog
 ## SYNOPSIS
 
 Update the navigation property auditLog in security
-
-> [!NOTE]
-> To view the beta release of this cmdlet, view [Update-MgBetaSecurityAuditLog](/powershell/module/Microsoft.Graph.Beta.Security/Update-MgBetaSecurityAuditLog?view=graph-powershell-beta)
 
 ## SYNTAX
 
@@ -47,6 +44,16 @@ This cmdlet has the following aliases,
 ## DESCRIPTION
 
 Update the navigation property auditLog in security
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -380,7 +387,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphSecurityAuditCoreRoot>`: Root entity for the audit log API.
+BODYPARAMETER <IMicrosoftGraphSecurityAuditCoreRoot>: Root entity for the audit log API.
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -392,7 +399,8 @@ Read-only.
     [FilterEndDateTime <DateTime?>]: The end date and time of the audit log query filter.
     [FilterStartDateTime <DateTime?>]: The start date and time of the audit log query filter.
     [IPAddressFilters <String[]>]: The collection of IP addresses to filter on.
-    [KeywordFilter <String>]: The keyword to filter on.
+    [KeywordFilter <String>]: Free text to match against the non-indexed content of each record: the workload-specific properties inside auditData, including its AppAccessContext object.
+The indexed common-schema properties, such as the operation name, aren't matched by keyword; use their own filters, such as operationFilters, for those.
     [ObjectIdFilters <String[]>]: The collection of object IDs to filter on.
     [OperationFilters <String[]>]: The collection of operations to filter on.
     [RecordTypeFilters <String[]>]: The collection of record types to filter on.
@@ -426,7 +434,8 @@ Read-only.
   [FilterEndDateTime <DateTime?>]: The end date and time of the audit log query filter.
   [FilterStartDateTime <DateTime?>]: The start date and time of the audit log query filter.
   [IPAddressFilters <String[]>]: The collection of IP addresses to filter on.
-  [KeywordFilter <String>]: The keyword to filter on.
+  [KeywordFilter <String>]: Free text to match against the non-indexed content of each record: the workload-specific properties inside auditData, including its AppAccessContext object.
+The indexed common-schema properties, such as the operation name, aren't matched by keyword; use their own filters, such as operationFilters, for those.
   [ObjectIdFilters <String[]>]: The collection of object IDs to filter on.
   [OperationFilters <String[]>]: The collection of operations to filter on.
   [RecordTypeFilters <String[]>]: The collection of record types to filter on.
@@ -455,27 +464,4 @@ Read-only.
 
 ## RELATED LINKS
 
-- [Update-MgSecurityAuditLog](https://learn.microsoft.com/powershell/module/microsoft.graph.security/update-mgsecurityauditlog)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.security/update-mgsecurityauditlog)

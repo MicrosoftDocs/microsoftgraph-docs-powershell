@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Security-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.security/invoke-mgremediatesecuritycollaborationanalyzedemail
 Locale: en-US
 Module Name: Microsoft.Graph.Security
-ms.date: 09/22/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Invoke-MgRemediateSecurityCollaborationAnalyzedEmail
 ---
@@ -19,9 +19,6 @@ This API can trigger email purge actions like move to junk, move to deleted item
 This API enables scenarios and use cases such as SOAR integration, playbooks, and automations.
 For more information read email remediation, trigger action and track actions.
 If there is false positives admins can take move to inbox action.
-
-> [!NOTE]
-> To view the beta release of this cmdlet, view [Invoke-MgBetaRemediateSecurityCollaborationAnalyzedEmail](/powershell/module/Microsoft.Graph.Beta.Security/Invoke-MgBetaRemediateSecurityCollaborationAnalyzedEmail?view=graph-powershell-beta)
 
 ## SYNTAX
 
@@ -60,6 +57,32 @@ This API can trigger email purge actions like move to junk, move to deleted item
 This API enables scenarios and use cases such as SOAR integration, playbooks, and automations.
 For more information read email remediation, trigger action and track actions.
 If there is false positives admins can take move to inbox action.
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+Import-Module Microsoft.Graph.Security
+
+$params = @{
+	displayName = "Clean up Phish email"
+	description = "Delete email"
+	severity = "medium"
+	action = "softDelete"
+	remediateSendersCopy = "false"
+	analyzedEmails = @(
+		@{
+			networkMessageId = "73ca4154-58d8-43d0-a890-08dc18c52e6d"
+			recipientEmailAddress = "hannah.jarvis@contoso.com"
+		}
+		@{
+			networkMessageId = "73ca4154-58d8-43d0-a890-08dc18c52e6d"
+			recipientEmailAddress = "preston.morales@contoso.com"
+		}
+	)
+}
+
+Invoke-MgRemediateSecurityCollaborationAnalyzedEmail -BodyParameter $params
 
 ## PARAMETERS
 
@@ -107,7 +130,7 @@ HelpMessage: ''
 
 ### -AnalyzedEmails
 
-
+.
 To construct, see NOTES section for ANALYZEDEMAILS properties and create a hash table.
 
 ```yaml
@@ -129,7 +152,7 @@ HelpMessage: ''
 
 ### -Body
 
-
+.
 To construct, see NOTES section for BODY properties and create a hash table.
 
 ```yaml
@@ -194,7 +217,7 @@ HelpMessage: ''
 
 ### -Description
 
-
+.
 
 ```yaml
 Type: System.String
@@ -215,7 +238,7 @@ HelpMessage: ''
 
 ### -DisplayName
 
-
+.
 
 ```yaml
 Type: System.String
@@ -383,7 +406,7 @@ HelpMessage: ''
 
 ### -RemediateSendersCopy
 
-
+.
 
 ```yaml
 Type: System.Management.Automation.SwitchParameter
@@ -631,7 +654,7 @@ The possible values are: unknown, spam, malware, phish, none, unknownFutureValue
     [Url <String>]: The URL that is found in the email.
 This is full URL string, including query parameters.
 
-BODY `<IPaths12L9AgpSecurityCollaborationAnalyzedemailsMicrosoftGraphSecurityRemediatePostRequestbodyContentApplicationJsonSchema>`: .
+BODY <IPaths12L9AgpSecurityCollaborationAnalyzedemailsMicrosoftGraphSecurityRemediatePostRequestbodyContentApplicationJsonSchema>: .
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Action <String>]: remediationAction
   [AnalyzedEmails <IMicrosoftGraphSecurityAnalyzedEmail[]>]: 
@@ -775,28 +798,5 @@ This is full URL string, including query parameters.
 
 ## RELATED LINKS
 
-- [Invoke-MgRemediateSecurityCollaborationAnalyzedEmail](https://learn.microsoft.com/powershell/module/microsoft.graph.security/invoke-mgremediatesecuritycollaborationanalyzedemail)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/security-analyzedemail-remediate?view=graph-rest-1.0)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.security/invoke-mgremediatesecuritycollaborationanalyzedemail)
+- [](https://learn.microsoft.com/graph/api/security-analyzedemail-remediate?view=graph-rest-1.0)

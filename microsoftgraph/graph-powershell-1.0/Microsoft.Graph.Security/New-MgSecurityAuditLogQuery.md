@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Security-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.security/new-mgsecurityauditlogquery
 Locale: en-US
 Module Name: Microsoft.Graph.Security
-ms.date: 09/22/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgSecurityAuditLogQuery
 ---
@@ -14,9 +14,6 @@ title: New-MgSecurityAuditLogQuery
 ## SYNOPSIS
 
 Create a new auditLogQuery object.
-
-> [!NOTE]
-> To view the beta release of this cmdlet, view [New-MgBetaSecurityAuditLogQuery](/powershell/module/Microsoft.Graph.Beta.Security/New-MgBetaSecurityAuditLogQuery?view=graph-powershell-beta)
 
 ## SYNTAX
 
@@ -52,13 +49,41 @@ This cmdlet has the following aliases,
 
 Create a new auditLogQuery object.
 
-**Permissions**
+## EXAMPLES
 
-| Permission type | Permissions (from least to most privileged) |
-| --------------- | ------------------------------------------  |
-| Delegated (work or school account) | AuditLogsQuery-Entra.Read.All, AuditLogsQuery-CRM.Read.All, AuditLogsQuery-Endpoint.Read.All, AuditLogsQuery-Exchange.Read.All, AuditLogsQuery-OneDrive.Read.All, AuditLogsQuery-SharePoint.Read.All, AuditLogsQuery.Read.All,  |
-| Delegated (personal Microsoft account) | Not supported |
-| Application | AuditLogsQuery-Entra.Read.All, AuditLogsQuery-CRM.Read.All, AuditLogsQuery-Endpoint.Read.All, AuditLogsQuery-Exchange.Read.All, AuditLogsQuery-OneDrive.Read.All, AuditLogsQuery-SharePoint.Read.All, AuditLogsQuery.Read.All,  |
+### EXAMPLE 1
+
+Import-Module Microsoft.Graph.Security
+
+$params = @{
+	"@odata.type" = "#microsoft.graph.security.auditLogQuery"
+	displayName = "String"
+	filterStartDateTime = [System.DateTime]::Parse("String (timestamp)")
+	filterEndDateTime = [System.DateTime]::Parse("String (timestamp)")
+	recordTypeFilters = @(
+	"String"
+)
+keywordFilter = "String"
+serviceFilter = "String"
+operationFilters = @(
+"String"
+)
+userPrincipalNameFilters = @(
+"String"
+)
+ipAddressFilters = @(
+"String"
+)
+objectIdFilters = @(
+"String"
+)
+administrativeUnitIdFilters = @(
+"String"
+)
+status = "String"
+}
+
+New-MgSecurityAuditLogQuery -BodyParameter $params
 
 ## PARAMETERS
 
@@ -340,7 +365,8 @@ HelpMessage: ''
 
 ### -KeywordFilter
 
-The keyword to filter on.
+Free text to match against the non-indexed content of each record: the workload-specific properties inside auditData, including its AppAccessContext object.
+The indexed common-schema properties, such as the operation name, aren't matched by keyword; use their own filters, such as operationFilters, for those.
 
 ```yaml
 Type: System.String
@@ -644,7 +670,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphSecurityAuditLogQuery>`: Represents a query against the unified audit log.
+BODYPARAMETER <IMicrosoftGraphSecurityAuditLogQuery>: Represents a query against the unified audit log.
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -653,7 +679,8 @@ Read-only.
   [FilterEndDateTime <DateTime?>]: The end date and time of the audit log query filter.
   [FilterStartDateTime <DateTime?>]: The start date and time of the audit log query filter.
   [IPAddressFilters <String[]>]: The collection of IP addresses to filter on.
-  [KeywordFilter <String>]: The keyword to filter on.
+  [KeywordFilter <String>]: Free text to match against the non-indexed content of each record: the workload-specific properties inside auditData, including its AppAccessContext object.
+The indexed common-schema properties, such as the operation name, aren't matched by keyword; use their own filters, such as operationFilters, for those.
   [ObjectIdFilters <String[]>]: The collection of object IDs to filter on.
   [OperationFilters <String[]>]: The collection of operations to filter on.
   [RecordTypeFilters <String[]>]: The collection of record types to filter on.
@@ -701,28 +728,5 @@ Read-only.
 
 ## RELATED LINKS
 
-- [New-MgSecurityAuditLogQuery](https://learn.microsoft.com/powershell/module/microsoft.graph.security/new-mgsecurityauditlogquery)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/security-auditcoreroot-post-auditlogqueries?view=graph-rest-1.0)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.security/new-mgsecurityauditlogquery)
+- [](https://learn.microsoft.com/graph/api/security-auditcoreroot-post-auditlogqueries?view=graph-rest-1.0)
