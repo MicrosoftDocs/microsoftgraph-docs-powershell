@@ -58,16 +58,6 @@ The created device is stamped with a system label that identifies the approved V
 Only VDI applications on Microsoft's approved list of VDI providers can successfully call this action.
 Calls from other applications are blocked even when the application is granted the required permission.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -386,6 +376,7 @@ BODYPARAMETER `<IPaths1Yuu517DevicesMicrosoftGraphProvisionPostRequestbodyConten
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/invoke-mgprovisiondevice)
 - [](https://learn.microsoft.com/graph/api/device-provision?view=graph-rest-1.0)
+
 
 
 

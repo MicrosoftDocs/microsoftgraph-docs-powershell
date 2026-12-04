@@ -50,16 +50,6 @@ This cmdlet has the following aliases,
 Update the canReceiveInvitations property of the tenantGovernanceSetting singleton.
 This property controls whether the tenant can receive governance invitations.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -436,6 +426,7 @@ Default value is false.
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/update-mgdirectorytenantgovernancesetting)
 - [](https://learn.microsoft.com/graph/api/tenantgovernanceservices-tenantgovernancesetting-update?view=graph-rest-1.0)
+
 
 
 

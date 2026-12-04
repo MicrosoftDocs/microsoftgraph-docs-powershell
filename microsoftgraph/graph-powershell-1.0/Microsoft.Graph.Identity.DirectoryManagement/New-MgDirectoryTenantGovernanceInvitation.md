@@ -51,16 +51,6 @@ This cmdlet has the following aliases,
 Create a new governanceInvitation to establish a governance relationship with a governed tenant.
 Invitations provide an alternative mechanism to governance requests for initiating relationships.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -529,6 +519,7 @@ Supports $filter (eq, ne) and $orderBy.
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/new-mgdirectorytenantgovernanceinvitation)
 - [](https://learn.microsoft.com/graph/api/tenantgovernanceservices-post-governanceinvitations?view=graph-rest-1.0)
+
 
 
 

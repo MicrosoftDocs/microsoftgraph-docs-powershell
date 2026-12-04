@@ -54,16 +54,6 @@ This cmdlet has the following aliases,
 Create a new governanceRequest to establish a governance relationship with a governed tenant.
 The governed tenant can then accept or reject the request.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -11457,6 +11447,7 @@ Read-only.
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/new-mgdirectorytenantgovernancerequest)
 - [](https://learn.microsoft.com/graph/api/tenantgovernanceservices-post-governancerequests?view=graph-rest-1.0)
+
 
 
 

@@ -81,16 +81,6 @@ This cmdlet has the following aliases,
 Update the status property of a governanceRequest to accept or reject the governance request.
 Only the governed tenant can update the request status.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -11660,6 +11650,7 @@ Read-only.
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/update-mgdirectorytenantgovernancerequest)
 - [](https://learn.microsoft.com/graph/api/tenantgovernanceservices-governancerequest-update?view=graph-rest-1.0)
+
 
 
 
