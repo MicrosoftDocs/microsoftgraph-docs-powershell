@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.DeviceManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.devicemanagement/update-mgbetadevicemanagementassignmentfilter
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.DeviceManagement
-ms.date: 08/07/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaDeviceManagementAssignmentFilter
 ---
@@ -23,11 +23,12 @@ Update the navigation property assignmentFilters in deviceManagement
 Update-MgBetaDeviceManagementAssignmentFilter -DeviceAndAppManagementAssignmentFilterId <string>
  [-ResponseHeadersVariable <string>] [-AdditionalProperties <hashtable>]
  [-AssignmentFilterManagementType <AssignmentFilterManagementType>] [-CreatedDateTime <datetime>]
- [-Description <string>] [-DisplayName <string>] [-Id <string>] [-LastModifiedDateTime <datetime>]
- [-Payloads <IMicrosoftGraphPayloadByFilter[]>] [-Platform <DevicePlatformType>]
- [-RoleScopeTags <string[]>] [-Rule <string>] [-Break] [-Headers <IDictionary>]
- [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
- [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-Description <string>] [-DisplayName <string>] [-EvaluationMode <AssignmentFilterEvaluationMode>]
+ [-Id <string>] [-LastModifiedDateTime <datetime>] [-Payloads <IMicrosoftGraphPayloadByFilter[]>]
+ [-Platform <DevicePlatformType>] [-RoleScopeTags <string[]>] [-Rule <string>] [-Break]
+ [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
+ [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
 ```
 
 ### Update
@@ -46,11 +47,12 @@ Update-MgBetaDeviceManagementAssignmentFilter -DeviceAndAppManagementAssignmentF
 Update-MgBetaDeviceManagementAssignmentFilter -InputObject <IDeviceManagementIdentity>
  [-ResponseHeadersVariable <string>] [-AdditionalProperties <hashtable>]
  [-AssignmentFilterManagementType <AssignmentFilterManagementType>] [-CreatedDateTime <datetime>]
- [-Description <string>] [-DisplayName <string>] [-Id <string>] [-LastModifiedDateTime <datetime>]
- [-Payloads <IMicrosoftGraphPayloadByFilter[]>] [-Platform <DevicePlatformType>]
- [-RoleScopeTags <string[]>] [-Rule <string>] [-Break] [-Headers <IDictionary>]
- [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
- [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-Description <string>] [-DisplayName <string>] [-EvaluationMode <AssignmentFilterEvaluationMode>]
+ [-Id <string>] [-LastModifiedDateTime <datetime>] [-Payloads <IMicrosoftGraphPayloadByFilter[]>]
+ [-Platform <DevicePlatformType>] [-RoleScopeTags <string[]>] [-Rule <string>] [-Break]
+ [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
+ [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
 ```
 
 ### UpdateViaIdentity
@@ -72,13 +74,15 @@ This cmdlet has the following aliases,
 
 Update the navigation property assignmentFilters in deviceManagement
 
-**Permissions**
+## EXAMPLES
 
-| Permission type | Permissions (from least to most privileged) |
-| --------------- | ------------------------------------------  |
-| Delegated (work or school account) | DeviceManagementConfiguration.ReadWrite.All,  |
-| Delegated (personal Microsoft account) | Not supported |
-| Application | DeviceManagementConfiguration.ReadWrite.All,  |
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -297,6 +301,33 @@ The name of the Assignment Filter.
 
 ```yaml
 Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: UpdateViaIdentityExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+- Name: UpdateExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -EvaluationMode
+
+Represents the mode used by the service to evaluate an assignment filter.
+
+```yaml
+Type: Microsoft.Graph.Beta.PowerShell.Support.AssignmentFilterEvaluationMode
 DefaultValue: ''
 SupportsWildcards: false
 Aliases: []
@@ -716,7 +747,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphDeviceAndAppManagementAssignmentFilter>`: A class containing the properties used for Assignment Filter.
+BODYPARAMETER <IMicrosoftGraphDeviceAndAppManagementAssignmentFilter>: A class containing the properties used for Assignment Filter.
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -727,6 +758,7 @@ The timestamp type represents date and time information using ISO 8601 format an
 For example, midnight UTC on Jan 1, 2014 would look like this: '2014-01-01T00:00:00Z'.
   [Description <String>]: Optional description of the Assignment Filter.
   [DisplayName <String>]: The name of the Assignment Filter.
+  [EvaluationMode <AssignmentFilterEvaluationMode?>]: Represents the mode used by the service to evaluate an assignment filter.
   [LastModifiedDateTime <DateTime?>]: Last modified time of the Assignment Filter.
 The timestamp type represents date and time information using ISO 8601 format and is always in UTC time.
 For example, midnight UTC on Jan 1, 2014 would look like this: '2014-01-01T00:00:00Z'
@@ -739,7 +771,7 @@ For example, midnight UTC on Jan 1, 2014 would look like this: '2014-01-01T00:00
   [RoleScopeTags <String[]>]: Indicates role scope tags assigned for the assignment filter.
   [Rule <String>]: Rule definition of the assignment filter.
 
-INPUTOBJECT `<IDeviceManagementIdentity>`: Identity Parameter
+INPUTOBJECT <IDeviceManagementIdentity>: Identity Parameter
   [AdvancedThreatProtectionOnboardingDeviceSettingStateId <String>]: The unique identifier of advancedThreatProtectionOnboardingDeviceSettingState
   [AlertRecordId <String>]: The unique identifier of alertRecord
   [AlertRuleId <String>]: The unique identifier of alertRule
@@ -857,27 +889,4 @@ PAYLOADS <IMicrosoftGraphPayloadByFilter[]>: Indicates associated assignments fo
 
 ## RELATED LINKS
 
-- [Update-MgBetaDeviceManagementAssignmentFilter](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.devicemanagement/update-mgbetadevicemanagementassignmentfilter)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.devicemanagement/update-mgbetadevicemanagementassignmentfilter)
