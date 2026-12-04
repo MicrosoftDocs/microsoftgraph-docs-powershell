@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/new-mgbetadirectorytenantgovernancerelationship
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Identity.DirectoryManagement
-ms.date: 09/22/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgBetaDirectoryTenantGovernanceRelationship
 ---
@@ -48,6 +48,16 @@ This cmdlet has the following aliases,
 ## DESCRIPTION
 
 Create new navigation property to governanceRelationships for directory
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -160,7 +170,10 @@ HelpMessage: ''
 
 ### -CreationDateTime
 
-
+The date and time when the relationship was created.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
+For example, midnight UTC on Jan 1, 2026 is 2026-01-01T00:00:00Z.
+Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.
 
 ```yaml
 Type: System.DateTime
@@ -181,7 +194,8 @@ HelpMessage: ''
 
 ### -GovernedTenantId
 
-
+The Microsoft Entra tenant ID of the governed tenant.
+Supports $filter (eq, ne) and $orderBy.
 
 ```yaml
 Type: System.String
@@ -202,7 +216,8 @@ HelpMessage: ''
 
 ### -GovernedTenantName
 
-
+The display name of the governed tenant.
+Supports $filter (eq, ne) and $orderBy.
 
 ```yaml
 Type: System.String
@@ -223,7 +238,8 @@ HelpMessage: ''
 
 ### -GoverningTenantId
 
-
+The Microsoft Entra tenant ID of the governing tenant.
+Supports $filter (eq, ne) and $orderBy.
 
 ```yaml
 Type: System.String
@@ -244,7 +260,8 @@ HelpMessage: ''
 
 ### -GoverningTenantName
 
-
+The display name of the governing tenant.
+Supports $filter (eq, ne) and $orderBy.
 
 ```yaml
 Type: System.String
@@ -528,83 +545,69 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphGovernanceRelationship>`: governanceRelationship
+BODYPARAMETER <IMicrosoftGraphGovernanceRelationship>: governanceRelationship
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
   [CreatedType <RelationshipCreationType?>]: relationshipCreationType
-  [CreationDateTime <DateTime?>]: 
-  [GovernedTenantId <String>]: 
-  [GovernedTenantName <String>]: 
-  [GoverningTenantId <String>]: 
-  [GoverningTenantName <String>]: 
+  [CreationDateTime <DateTime?>]: The date and time when the relationship was created.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
+For example, midnight UTC on Jan 1, 2026 is 2026-01-01T00:00:00Z.
+Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.
+  [GovernedTenantId <String>]: The Microsoft Entra tenant ID of the governed tenant.
+Supports $filter (eq, ne) and $orderBy.
+  [GovernedTenantName <String>]: The display name of the governed tenant.
+Supports $filter (eq, ne) and $orderBy.
+  [GoverningTenantId <String>]: The Microsoft Entra tenant ID of the governing tenant.
+Supports $filter (eq, ne) and $orderBy.
+  [GoverningTenantName <String>]: The display name of the governing tenant.
+Supports $filter (eq, ne) and $orderBy.
   [PolicySnapshot <IMicrosoftGraphRelationshipPolicy>]: relationshipPolicy
     [(Any) <Object>]: This indicates any property can be added to this object.
-    [DelegatedAdministrationRoleAssignments <IMicrosoftGraphDelegatedAdministrationRoleAssignmentSnapshot[]>]: 
-      [GroupDisplayName <String>]: 
-      [GroupId <String>]: 
-      [RoleTemplates <IMicrosoftGraphRoleTemplate[]>]: 
-        [Id <String>]: 
-        [Name <String>]: 
-    [GovernedTenantCanTerminate <Boolean?>]: 
-    [MultiTenantApplicationsToProvision <IMicrosoftGraphMultiTenantApplicationsToProvisionSnapshot[]>]: 
-      [AppId <String>]: 
-      [DisplayName <String>]: 
-      [ObjectId <String>]: 
-      [RequiredResourceAccesses <IMicrosoftGraphApplicationsRequiredResourceAccess[]>]: 
-        [Permissions <IMicrosoftGraphApplicationResourcePermission[]>]: 
-          [Id <String>]: 
-          [Name <String>]: 
+    [DelegatedAdministrationRoleAssignments <IMicrosoftGraphDelegatedAdministrationRoleAssignmentSnapshot[]>]: A snapshot of the delegated administration role assignments configured in this policy.
+      [GroupDisplayName <String>]: The display name of the security group identified by groupId at the time the snapshot was created.
+Read-only.
+      [GroupId <String>]: The object ID of the role-assignable security group in the governing tenant that will be assigned the specified roles.
+      [RoleTemplates <IMicrosoftGraphRoleTemplate[]>]: The collection of role templates that define the Microsoft Entra roles to be assigned.
+        [Id <String>]: The template ID of the Microsoft Entra role (e.g., 62e90394-69f5-4237-9190-012177145e10 for Global Administrator).
+        [Name <String>]: The display name of the role (e.g., 'Global Administrator', 'Helpdesk Administrator').
+    [GovernedTenantCanTerminate <Boolean?>]: Indicates whether the governed tenant can terminate the relationship.
+    [MultiTenantApplicationsToProvision <IMicrosoftGraphMultiTenantApplicationsToProvisionSnapshot[]>]: A snapshot of the multi-tenant applications to be provisioned in the governed tenant.
+      [AppId <String>]: The appId (client ID) of the multi-tenant application.
+      [DisplayName <String>]: The display name of the application.
+      [ObjectId <String>]: The object ID of the service principal in the governing tenant.
+      [RequiredResourceAccesses <IMicrosoftGraphApplicationsRequiredResourceAccess[]>]: The collection of resource accesses (permissions) required by the application.
+        [Permissions <IMicrosoftGraphApplicationResourcePermission[]>]: The collection of resource permissions required by the application.
+          [Id <String>]: The unique identifier of the permission.
+          [Name <String>]: The name of the permission.
           [Type <ApplicationPermissionType?>]: applicationPermissionType
-        [ResourceAppId <String>]: 
-    [PolicyId <String>]: 
+        [ResourceAppId <String>]: The appId (client ID) of the resource that the application needs to access.
+    [PolicyId <String>]: The identifier of the source policy template from which this snapshot was created.
   [Status <RelationshipStatus?>]: relationshipStatus
 
-POLICYSNAPSHOT `<IMicrosoftGraphRelationshipPolicy>`: relationshipPolicy
+POLICYSNAPSHOT <IMicrosoftGraphRelationshipPolicy>: relationshipPolicy
   [(Any) <Object>]: This indicates any property can be added to this object.
-  [DelegatedAdministrationRoleAssignments <IMicrosoftGraphDelegatedAdministrationRoleAssignmentSnapshot[]>]: 
-    [GroupDisplayName <String>]: 
-    [GroupId <String>]: 
-    [RoleTemplates <IMicrosoftGraphRoleTemplate[]>]: 
-      [Id <String>]: 
-      [Name <String>]: 
-  [GovernedTenantCanTerminate <Boolean?>]: 
-  [MultiTenantApplicationsToProvision <IMicrosoftGraphMultiTenantApplicationsToProvisionSnapshot[]>]: 
-    [AppId <String>]: 
-    [DisplayName <String>]: 
-    [ObjectId <String>]: 
-    [RequiredResourceAccesses <IMicrosoftGraphApplicationsRequiredResourceAccess[]>]: 
-      [Permissions <IMicrosoftGraphApplicationResourcePermission[]>]: 
-        [Id <String>]: 
-        [Name <String>]: 
+  [DelegatedAdministrationRoleAssignments <IMicrosoftGraphDelegatedAdministrationRoleAssignmentSnapshot[]>]: A snapshot of the delegated administration role assignments configured in this policy.
+    [GroupDisplayName <String>]: The display name of the security group identified by groupId at the time the snapshot was created.
+Read-only.
+    [GroupId <String>]: The object ID of the role-assignable security group in the governing tenant that will be assigned the specified roles.
+    [RoleTemplates <IMicrosoftGraphRoleTemplate[]>]: The collection of role templates that define the Microsoft Entra roles to be assigned.
+      [Id <String>]: The template ID of the Microsoft Entra role (e.g., 62e90394-69f5-4237-9190-012177145e10 for Global Administrator).
+      [Name <String>]: The display name of the role (e.g., 'Global Administrator', 'Helpdesk Administrator').
+  [GovernedTenantCanTerminate <Boolean?>]: Indicates whether the governed tenant can terminate the relationship.
+  [MultiTenantApplicationsToProvision <IMicrosoftGraphMultiTenantApplicationsToProvisionSnapshot[]>]: A snapshot of the multi-tenant applications to be provisioned in the governed tenant.
+    [AppId <String>]: The appId (client ID) of the multi-tenant application.
+    [DisplayName <String>]: The display name of the application.
+    [ObjectId <String>]: The object ID of the service principal in the governing tenant.
+    [RequiredResourceAccesses <IMicrosoftGraphApplicationsRequiredResourceAccess[]>]: The collection of resource accesses (permissions) required by the application.
+      [Permissions <IMicrosoftGraphApplicationResourcePermission[]>]: The collection of resource permissions required by the application.
+        [Id <String>]: The unique identifier of the permission.
+        [Name <String>]: The name of the permission.
         [Type <ApplicationPermissionType?>]: applicationPermissionType
-      [ResourceAppId <String>]: 
-  [PolicyId <String>]:
+      [ResourceAppId <String>]: The appId (client ID) of the resource that the application needs to access.
+  [PolicyId <String>]: The identifier of the source policy template from which this snapshot was created.
 
 
 ## RELATED LINKS
 
-- [New-MgBetaDirectoryTenantGovernanceRelationship](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/new-mgbetadirectorytenantgovernancerelationship)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/new-mgbetadirectorytenantgovernancerelationship)

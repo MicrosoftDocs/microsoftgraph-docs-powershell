@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/update-mgbetadirectoryrecommendation
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Identity.DirectoryManagement
-ms.date: 09/22/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaDirectoryRecommendation
 ---
@@ -87,6 +87,16 @@ This cmdlet has the following aliases,
 ## DESCRIPTION
 
 Update the navigation property recommendations in directory
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -277,7 +287,9 @@ HelpMessage: ''
 
 ### -CompletedBySystemDateTime
 
-
+The date and time when the recommendations service verified that the recommendation was fully remediated and set its status to completedBySystem.
+Is null if the recommendation wasn't completed by the system.
+Supports $filter.
 
 ```yaml
 Type: System.DateTime
@@ -304,7 +316,9 @@ HelpMessage: ''
 
 ### -CompletedByUserDateTime
 
-
+The date and time when the recommendation was marked as completed by the user for the current review cycle, including when the value is rolled up from all impacted resources being marked as completed by the user.
+Is null if the recommendation wasn't completed by a user in the current cycle.
+Supports $filter.
 
 ```yaml
 Type: System.DateTime
@@ -435,7 +449,10 @@ HelpMessage: ''
 
 ### -FailedReviewDateTime
 
-
+The date and time when the recommendations service most recently verified that one or more impacted resources the user marked as completed are still impacted, moving them to needsMoreAction.
+Is cleared when the reviewed resources are remediated, so it's mutually exclusive with remediatedDateTime.
+Is null when no user-reviewed resource is currently failing verification.
+Supports $filter.
 
 ```yaml
 Type: System.DateTime
@@ -829,7 +846,9 @@ HelpMessage: ''
 
 ### -NeedsMoreActionResourceCount
 
-
+The number of impacted resources that the user marked as completed and that the recommendations service subsequently verified are still impacted (moved to needsMoreAction).
+This value is greater than zero exactly when failedReviewDateTime is set.
+Is null when the recommendation doesn't participate in the review lifecycle.
 
 ```yaml
 Type: System.Int32
@@ -856,7 +875,8 @@ HelpMessage: ''
 
 ### -NistClassifications
 
-
+The NIST Cybersecurity Framework (CSF) 2.0 categories that the recommendation maps to.
+Read-only.
 To construct, see NOTES section for NISTCLASSIFICATIONS properties and create a hash table.
 
 ```yaml
@@ -1083,7 +1103,10 @@ HelpMessage: ''
 
 ### -RemediatedDateTime
 
-
+The date and time when the recommendations service verified that the impacted resources the user marked as completed were remediated, meaning the user-reviewed resources reached completedBySystem.
+Is superseded by failedReviewDateTime if a reviewed resource subsequently fails verification.
+Is null if the system hasn't verified a user-driven remediation in the current cycle.
+Supports $filter.
 
 ```yaml
 Type: System.DateTime
@@ -1214,7 +1237,10 @@ HelpMessage: ''
 
 ### -StatusModifiedDateTime
 
-
+The date and time when the recommendation's status last changed, for example from active to completedByUser, dismissed, postponed, or needsMoreAction.
+Unlike lastModifiedDateTime, this value isn't updated when only the recommendation's insight data changes while the status stays the same.
+Is null until the recommendation's status changes for the first time.
+Supports $filter.
 
 ```yaml
 Type: System.DateTime
@@ -1241,7 +1267,8 @@ HelpMessage: ''
 
 ### -Tags
 
-
+The user-defined free-form labels applied to the recommendation.
+The collection isn't directly writable; tags are created and removed through the addTag and removeTag actions.
 To construct, see NOTES section for TAGS properties and create a hash table.
 
 ```yaml
@@ -1353,12 +1380,14 @@ Examples include user, application.
   [Status <String>]: recommendationStatus
   [SubjectId <String>]: The related unique identifier, depending on the resourceType.
 For example, this property is set to the applicationId if the resourceType is an application.
-  [Tags <IMicrosoftGraphRecommendationTag[]>]: 
+  [Tags <IMicrosoftGraphRecommendationTag[]>]: The user-defined free-form labels applied to the impactedResource.
+The collection isn't directly writable; tags are created and removed through the addTag and removeTag actions.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [DisplayName <String>]: 
+    [DisplayName <String>]: The free-form label text.
+All characters and Unicode (all languages) are supported.
 
-INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
+INPUTOBJECT <IIdentityDirectoryManagementIdentity>: Identity Parameter
   [AdministrativeUnitId <String>]: The unique identifier of administrativeUnit
   [AllowedValueId <String>]: The unique identifier of allowedValue
   [AttributeSetId <String>]: The unique identifier of attributeSet
@@ -1426,41 +1455,21 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
   [UsageRightId <String>]: The unique identifier of usageRight
   [UserId <String>]: The unique identifier of user
 
-NISTCLASSIFICATIONS <IMicrosoftGraphNistClassification[]>: .
-  [Category <String>]: 
-  [Description <String>]: 
-  [Function <String>]: 
-  [Name <String>]: 
+NISTCLASSIFICATIONS <IMicrosoftGraphNistClassification[]>: The NIST Cybersecurity Framework (CSF) 2.0 categories that the recommendation maps to.
+Read-only.
+  [Category <String>]: The NIST CSF 2.0 category name, for example Adverse Event Analysis.
+  [Description <String>]: A description of the NIST CSF 2.0 category.
+  [Function <String>]: The NIST CSF 2.0 function, for example Detect (DE).
+  [Name <String>]: The NIST CSF 2.0 category identifier, for example DE.AE.
 
-TAGS <IMicrosoftGraphRecommendationTag[]>: .
+TAGS <IMicrosoftGraphRecommendationTag[]>: The user-defined free-form labels applied to the recommendation.
+The collection isn't directly writable; tags are created and removed through the addTag and removeTag actions.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
-  [DisplayName <String>]:
+  [DisplayName <String>]: The free-form label text.
+All characters and Unicode (all languages) are supported.
 
 
 ## RELATED LINKS
 
-- [Update-MgBetaDirectoryRecommendation](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/update-mgbetadirectoryrecommendation)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/update-mgbetadirectoryrecommendation)

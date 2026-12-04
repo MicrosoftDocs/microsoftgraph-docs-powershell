@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/update-mgbetadirectoryimpactedresource
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Identity.DirectoryManagement
-ms.date: 09/22/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaDirectoryImpactedResource
 ---
@@ -75,6 +75,16 @@ This cmdlet has the following aliases,
 ## DESCRIPTION
 
 Update the navigation property impactedResources in directory
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -791,7 +801,8 @@ HelpMessage: ''
 
 ### -Tags
 
-
+The user-defined free-form labels applied to the impactedResource.
+The collection isn't directly writable; tags are created and removed through the addTag and removeTag actions.
 To construct, see NOTES section for TAGS properties and create a hash table.
 
 ```yaml
@@ -877,7 +888,7 @@ ADDITIONALDETAILS <IMicrosoftGraphKeyValue[]>: Additional information unique to 
   [Key <String>]: Key.
   [Value <String>]: Value.
 
-BODYPARAMETER `<IMicrosoftGraphImpactedResource>`: impactedResource
+BODYPARAMETER <IMicrosoftGraphImpactedResource>: impactedResource
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -900,12 +911,14 @@ Examples include user, application.
   [Status <String>]: recommendationStatus
   [SubjectId <String>]: The related unique identifier, depending on the resourceType.
 For example, this property is set to the applicationId if the resourceType is an application.
-  [Tags <IMicrosoftGraphRecommendationTag[]>]: 
+  [Tags <IMicrosoftGraphRecommendationTag[]>]: The user-defined free-form labels applied to the impactedResource.
+The collection isn't directly writable; tags are created and removed through the addTag and removeTag actions.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [DisplayName <String>]: 
+    [DisplayName <String>]: The free-form label text.
+All characters and Unicode (all languages) are supported.
 
-INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
+INPUTOBJECT <IIdentityDirectoryManagementIdentity>: Identity Parameter
   [AdministrativeUnitId <String>]: The unique identifier of administrativeUnit
   [AllowedValueId <String>]: The unique identifier of allowedValue
   [AttributeSetId <String>]: The unique identifier of attributeSet
@@ -973,35 +986,14 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
   [UsageRightId <String>]: The unique identifier of usageRight
   [UserId <String>]: The unique identifier of user
 
-TAGS <IMicrosoftGraphRecommendationTag[]>: .
+TAGS <IMicrosoftGraphRecommendationTag[]>: The user-defined free-form labels applied to the impactedResource.
+The collection isn't directly writable; tags are created and removed through the addTag and removeTag actions.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
-  [DisplayName <String>]:
+  [DisplayName <String>]: The free-form label text.
+All characters and Unicode (all languages) are supported.
 
 
 ## RELATED LINKS
 
-- [Update-MgBetaDirectoryImpactedResource](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/update-mgbetadirectoryimpactedresource)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/update-mgbetadirectoryimpactedresource)
