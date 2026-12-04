@@ -15,6 +15,9 @@ title: Get-MgUserAuthenticationResourceAccountKeyAuthenticationMethod
 
 Read the properties and relationships of a resourceAccountKeyAuthenticationMethod object.
 
+> [!NOTE]
+> To view the beta release of this cmdlet, view [Get-MgBetaUserAuthenticationResourceAccountKeyAuthenticationMethod](/powershell/module/Microsoft.Graph.Beta.Identity.SignIns/Get-MgBetaUserAuthenticationResourceAccountKeyAuthenticationMethod?view=graph-powershell-beta)
+
 ## SYNTAX
 
 ### List (Default)
