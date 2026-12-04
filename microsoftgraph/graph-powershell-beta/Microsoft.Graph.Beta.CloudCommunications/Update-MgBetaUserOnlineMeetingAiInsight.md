@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.CloudCommunications-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.cloudcommunications/update-mgbetauseronlinemeetingaiinsight
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.CloudCommunications
-ms.date: 08/07/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaUserOnlineMeetingAiInsight
 ---
@@ -24,10 +24,10 @@ Update-MgBetaUserOnlineMeetingAiInsight -CallAiInsightId <string> -OnlineMeeting
  -UserId <string> [-ResponseHeadersVariable <string>] [-ActionItems <IMicrosoftGraphActionItem[]>]
  [-AdditionalProperties <hashtable>] [-CallId <string>] [-ContentCorrelationId <string>]
  [-CreatedDateTime <datetime>] [-EndDateTime <datetime>] [-Id <string>]
- [-MeetingNotes <IMicrosoftGraphMeetingNote[]>] [-Viewpoint <IMicrosoftGraphCallAiInsightViewPoint>]
- [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
- [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-MeetingNotes <IMicrosoftGraphMeetingNote[]>] [-RecapUrl <string>]
+ [-Viewpoint <IMicrosoftGraphCallAiInsightViewPoint>] [-Break] [-Headers <IDictionary>]
+ [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
+ [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
 ```
 
 ### Update
@@ -47,10 +47,10 @@ Update-MgBetaUserOnlineMeetingAiInsight -InputObject <ICloudCommunicationsIdenti
  [-ResponseHeadersVariable <string>] [-ActionItems <IMicrosoftGraphActionItem[]>]
  [-AdditionalProperties <hashtable>] [-CallId <string>] [-ContentCorrelationId <string>]
  [-CreatedDateTime <datetime>] [-EndDateTime <datetime>] [-Id <string>]
- [-MeetingNotes <IMicrosoftGraphMeetingNote[]>] [-Viewpoint <IMicrosoftGraphCallAiInsightViewPoint>]
- [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
- [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-MeetingNotes <IMicrosoftGraphMeetingNote[]>] [-RecapUrl <string>]
+ [-Viewpoint <IMicrosoftGraphCallAiInsightViewPoint>] [-Break] [-Headers <IDictionary>]
+ [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
+ [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
 ```
 
 ### UpdateViaIdentity
@@ -72,11 +72,21 @@ This cmdlet has the following aliases,
 
 Update the navigation property aiInsights in users
 
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
+
 ## PARAMETERS
 
 ### -ActionItems
 
-
+.
 To construct, see NOTES section for ACTIONITEMS properties and create a hash table.
 
 ```yaml
@@ -207,7 +217,7 @@ HelpMessage: ''
 
 ### -CallId
 
-
+.
 
 ```yaml
 Type: System.String
@@ -256,7 +266,7 @@ HelpMessage: ''
 
 ### -ContentCorrelationId
 
-
+.
 
 ```yaml
 Type: System.String
@@ -283,7 +293,7 @@ HelpMessage: ''
 
 ### -CreatedDateTime
 
-
+.
 
 ```yaml
 Type: System.DateTime
@@ -310,7 +320,7 @@ HelpMessage: ''
 
 ### -EndDateTime
 
-
+.
 
 ```yaml
 Type: System.DateTime
@@ -456,7 +466,7 @@ HelpMessage: ''
 
 ### -MeetingNotes
 
-
+.
 To construct, see NOTES section for MEETINGNOTES properties and create a hash table.
 
 ```yaml
@@ -562,6 +572,33 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -RecapUrl
+
+.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: UpdateViaIdentityExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+- Name: UpdateExpanded
   Position: Named
   IsRequired: false
   ValueFromPipeline: false
@@ -710,7 +747,7 @@ ACTIONITEMS <IMicrosoftGraphActionItem[]>: .
   [Text <String>]: 
   [Title <String>]: 
 
-BODYPARAMETER `<IMicrosoftGraphCallAiInsight>`: callAiInsight
+BODYPARAMETER <IMicrosoftGraphCallAiInsight>: callAiInsight
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -728,6 +765,7 @@ Read-only.
       [Title <String>]: 
     [Text <String>]: 
     [Title <String>]: 
+  [RecapUrl <String>]: 
   [Viewpoint <IMicrosoftGraphCallAiInsightViewPoint>]: callAiInsightViewPoint
     [(Any) <Object>]: This indicates any property can be added to this object.
     [MentionEvents <IMicrosoftGraphMentionEvent[]>]: 
@@ -745,7 +783,7 @@ For example, in the access reviews decisions API, this property might record the
         [User <IMicrosoftGraphIdentity>]: identity
       [TranscriptUtterance <String>]: 
 
-INPUTOBJECT `<ICloudCommunicationsIdentity>`: Identity Parameter
+INPUTOBJECT <ICloudCommunicationsIdentity>: Identity Parameter
   [AdhocCallId <String>]: The unique identifier of adhocCall
   [AttendanceRecordId <String>]: The unique identifier of attendanceRecord
   [AudioRoutingGroupId <String>]: The unique identifier of audioRoutingGroup
@@ -779,7 +817,7 @@ MEETINGNOTES <IMicrosoftGraphMeetingNote[]>: .
   [Text <String>]: 
   [Title <String>]: 
 
-VIEWPOINT `<IMicrosoftGraphCallAiInsightViewPoint>`: callAiInsightViewPoint
+VIEWPOINT <IMicrosoftGraphCallAiInsightViewPoint>: callAiInsightViewPoint
   [(Any) <Object>]: This indicates any property can be added to this object.
   [MentionEvents <IMicrosoftGraphMentionEvent[]>]: 
     [EventDateTime <DateTime?>]: 
@@ -799,27 +837,4 @@ For example, in the access reviews decisions API, this property might record the
 
 ## RELATED LINKS
 
-- [Update-MgBetaUserOnlineMeetingAiInsight](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.cloudcommunications/update-mgbetauseronlinemeetingaiinsight)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.cloudcommunications/update-mgbetauseronlinemeetingaiinsight)
