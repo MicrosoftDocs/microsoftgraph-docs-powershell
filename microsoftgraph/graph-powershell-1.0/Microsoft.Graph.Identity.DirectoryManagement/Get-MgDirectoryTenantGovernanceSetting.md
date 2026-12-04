@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/get-mgdirectorytenantgovernancesetting
 Locale: en-US
 Module Name: Microsoft.Graph.Identity.DirectoryManagement
-ms.date: 10/02/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Get-MgDirectoryTenantGovernanceSetting
 ---
@@ -13,7 +13,7 @@ title: Get-MgDirectoryTenantGovernanceSetting
 
 ## SYNOPSIS
 
-Get settings from directory
+Read the properties of the tenantGovernanceSetting singleton, which controls related tenant discovery and invitation capabilities.
 
 > [!NOTE]
 > To view the beta release of this cmdlet, view [Get-MgBetaDirectoryTenantGovernanceSetting](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/Get-MgBetaDirectoryTenantGovernanceSetting?view=graph-powershell-beta)
@@ -36,7 +36,7 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Get settings from directory
+Read the properties of the tenantGovernanceSetting singleton, which controls related tenant discovery and invitation capabilities.
 
 **Permissions**
 
@@ -285,6 +285,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## RELATED LINKS
 
 - [Get-MgDirectoryTenantGovernanceSetting](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/get-mgdirectorytenantgovernancesetting)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/tenantgovernanceservices-tenantgovernancesetting-get?view=graph-rest-1.0)
 
 
 

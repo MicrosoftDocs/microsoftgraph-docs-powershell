@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Identity.DirectoryManagement
-Module Guid: ee43a67e-ceea-4535-b85d-7341de88ae01
+Module Guid: dfa01338-5eb1-42ec-bbd7-8d323abe2d22
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.identity.directorymanagement/?view=graph-powershell-1.0
 Help Version: 1.0.0.0
 Locale: en-US
@@ -539,6 +539,8 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Invoke-MgPromoteDomain](Invoke-MgPromoteDomain.md)
 
+### [Invoke-MgProvisionDevice](Invoke-MgProvisionDevice.md)
+
 ### [Invoke-MgRetryContactServiceProvisioning](Invoke-MgRetryContactServiceProvisioning.md)
 
 ### [Invoke-MgUploadDirectoryPublicKeyInfrastructureCertificateBasedAuthConfiguration](Invoke-MgUploadDirectoryPublicKeyInfrastructureCertificateBasedAuthConfiguration.md)
@@ -892,6 +894,8 @@ Microsoft Graph PowerShell Cmdlets
 ### [Update-MgDirectoryTenantGovernancePolicyTemplate](Update-MgDirectoryTenantGovernancePolicyTemplate.md)
 
 ### [Update-MgDirectoryTenantGovernanceRelatedTenant](Update-MgDirectoryTenantGovernanceRelatedTenant.md)
+
+### [Update-MgDirectoryTenantGovernanceRelatedTenantStatus](Update-MgDirectoryTenantGovernanceRelatedTenantStatus.md)
 
 ### [Update-MgDirectoryTenantGovernanceRelationship](Update-MgDirectoryTenantGovernanceRelationship.md)
 

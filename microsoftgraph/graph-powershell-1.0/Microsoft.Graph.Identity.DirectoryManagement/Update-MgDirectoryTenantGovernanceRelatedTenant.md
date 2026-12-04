@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/update-mgdirectorytenantgovernancerelatedtenant
 Locale: en-US
 Module Name: Microsoft.Graph.Identity.DirectoryManagement
-ms.date: 10/02/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgDirectoryTenantGovernanceRelatedTenant
 ---
@@ -13,7 +13,8 @@ title: Update-MgDirectoryTenantGovernanceRelatedTenant
 
 ## SYNOPSIS
 
-Invoke action refresh
+Refresh the list of related tenants.
+The list is also automatically refreshed daily.
 
 > [!NOTE]
 > To view the beta release of this cmdlet, view [Update-MgBetaDirectoryTenantGovernanceRelatedTenant](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/Update-MgBetaDirectoryTenantGovernanceRelatedTenant?view=graph-powershell-beta)
@@ -86,7 +87,8 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Invoke action refresh
+Refresh the list of related tenants.
+The list is also automatically refreshed daily.
 
 ## PARAMETERS
 
@@ -302,7 +304,8 @@ HelpMessage: ''
 
 ### -CreatedDateTime
 
-
+The date and time when the related tenant was discovered.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
 
 ```yaml
 Type: System.DateTime
@@ -673,24 +676,24 @@ APPB2BSIGNINACTIVITYMETRICS `<IMicrosoftGraphB2BSignInActivityMetrics>`: b2BSign
 Read-only.
   [Initial <IMicrosoftGraphB2BSignInActivityMetricsInitial>]: b2BSignInActivityMetricsInitial
     [(Any) <Object>]: This indicates any property can be added to this object.
-    [InboundMonthlyTotalApplications <Decimal?>]: 
-    [InboundMonthlyTotalUsers <Decimal?>]: 
-    [OutboundMonthlyTotalApplications <Decimal?>]: 
-    [OutboundMonthlyTotalUsers <Decimal?>]: 
-    [WatermarkDateTime <DateTime?>]: 
+    [InboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by inbound users in the last month.
+    [InboundMonthlyTotalUsers <Decimal?>]: The total number of unique inbound users with sign-in activity in the last month.
+    [OutboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by outbound users in the last month.
+    [OutboundMonthlyTotalUsers <Decimal?>]: The total number of unique outbound users with sign-in activity in the last month.
+    [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [CreatedDateTime <DateTime?>]: 
+    [CreatedDateTime <DateTime?>]: Timestamp that represents when the time B2B sign-in activity content was initially aggregated for the related tenant.
   [Recent <IMicrosoftGraphB2BSignInActivityMetricsRecent>]: b2BSignInActivityMetricsRecent
     [(Any) <Object>]: This indicates any property can be added to this object.
-    [InboundMonthlyTotalApplications <Decimal?>]: 
-    [InboundMonthlyTotalUsers <Decimal?>]: 
-    [OutboundMonthlyTotalApplications <Decimal?>]: 
-    [OutboundMonthlyTotalUsers <Decimal?>]: 
-    [WatermarkDateTime <DateTime?>]: 
+    [InboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by inbound users in the last month.
+    [InboundMonthlyTotalUsers <Decimal?>]: The total number of unique inbound users with sign-in activity in the last month.
+    [OutboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by outbound users in the last month.
+    [OutboundMonthlyTotalUsers <Decimal?>]: The total number of unique outbound users with sign-in activity in the last month.
+    [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [UpdateDateTime <DateTime?>]: 
+    [UpdateDateTime <DateTime?>]: Timestamp that represents the most recent time B2B registration data was aggregated and have sufficiently changed for the related tenant.
 
 B2BREGISTRATIONMETRICS `<IMicrosoftGraphB2BRegistrationMetrics>`: b2bRegistrationMetrics
   [(Any) <Object>]: This indicates any property can be added to this object.
@@ -698,20 +701,20 @@ B2BREGISTRATIONMETRICS `<IMicrosoftGraphB2BRegistrationMetrics>`: b2bRegistratio
 Read-only.
   [Initial <IMicrosoftGraphB2BRegistrationMetricsInitial>]: b2BRegistrationMetricsInitial
     [(Any) <Object>]: This indicates any property can be added to this object.
-    [InboundTotalUsers <Decimal?>]: 
-    [OutboundTotalUsers <Decimal?>]: 
-    [WatermarkDateTime <DateTime?>]: 
+    [InboundTotalUsers <Decimal?>]: The total number of inbound B2B guest users registered.
+    [OutboundTotalUsers <Decimal?>]: The total number of outbound B2B users from this tenant registered in other tenants.
+    [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [CreatedDateTime <DateTime?>]: 
+    [CreatedDateTime <DateTime?>]: Timestamp that represents the date time that B2B registration data was initially aggregated.
   [Recent <IMicrosoftGraphB2BRegistrationMetricsRecent>]: b2BRegistrationMetricsRecent
     [(Any) <Object>]: This indicates any property can be added to this object.
-    [InboundTotalUsers <Decimal?>]: 
-    [OutboundTotalUsers <Decimal?>]: 
-    [WatermarkDateTime <DateTime?>]: 
+    [InboundTotalUsers <Decimal?>]: The total number of inbound B2B guest users registered.
+    [OutboundTotalUsers <Decimal?>]: The total number of outbound B2B users from this tenant registered in other tenants.
+    [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [UpdateDateTime <DateTime?>]: 
+    [UpdateDateTime <DateTime?>]: Timestamp that represents the most recent time B2B registration data was aggregated and have sufficiently changed for the related tenant.
 
 B2BSIGNINACTIVITYMETRICS `<IMicrosoftGraphB2BSignInActivityMetrics>`: b2BSignInActivityMetrics
   [(Any) <Object>]: This indicates any property can be added to this object.
@@ -719,24 +722,24 @@ B2BSIGNINACTIVITYMETRICS `<IMicrosoftGraphB2BSignInActivityMetrics>`: b2BSignInA
 Read-only.
   [Initial <IMicrosoftGraphB2BSignInActivityMetricsInitial>]: b2BSignInActivityMetricsInitial
     [(Any) <Object>]: This indicates any property can be added to this object.
-    [InboundMonthlyTotalApplications <Decimal?>]: 
-    [InboundMonthlyTotalUsers <Decimal?>]: 
-    [OutboundMonthlyTotalApplications <Decimal?>]: 
-    [OutboundMonthlyTotalUsers <Decimal?>]: 
-    [WatermarkDateTime <DateTime?>]: 
+    [InboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by inbound users in the last month.
+    [InboundMonthlyTotalUsers <Decimal?>]: The total number of unique inbound users with sign-in activity in the last month.
+    [OutboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by outbound users in the last month.
+    [OutboundMonthlyTotalUsers <Decimal?>]: The total number of unique outbound users with sign-in activity in the last month.
+    [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [CreatedDateTime <DateTime?>]: 
+    [CreatedDateTime <DateTime?>]: Timestamp that represents when the time B2B sign-in activity content was initially aggregated for the related tenant.
   [Recent <IMicrosoftGraphB2BSignInActivityMetricsRecent>]: b2BSignInActivityMetricsRecent
     [(Any) <Object>]: This indicates any property can be added to this object.
-    [InboundMonthlyTotalApplications <Decimal?>]: 
-    [InboundMonthlyTotalUsers <Decimal?>]: 
-    [OutboundMonthlyTotalApplications <Decimal?>]: 
-    [OutboundMonthlyTotalUsers <Decimal?>]: 
-    [WatermarkDateTime <DateTime?>]: 
+    [InboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by inbound users in the last month.
+    [InboundMonthlyTotalUsers <Decimal?>]: The total number of unique inbound users with sign-in activity in the last month.
+    [OutboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by outbound users in the last month.
+    [OutboundMonthlyTotalUsers <Decimal?>]: The total number of unique outbound users with sign-in activity in the last month.
+    [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [UpdateDateTime <DateTime?>]: 
+    [UpdateDateTime <DateTime?>]: Timestamp that represents the most recent time B2B registration data was aggregated and have sufficiently changed for the related tenant.
 
 BILLINGMETRICS `<IMicrosoftGraphBillingMetrics>`: billingMetrics
   [(Any) <Object>]: This indicates any property can be added to this object.
@@ -744,30 +747,30 @@ BILLINGMETRICS `<IMicrosoftGraphBillingMetrics>`: billingMetrics
 Read-only.
   [Initial <IMicrosoftGraphBillingMetricsInitial>]: billingMetricsInitial
     [(Any) <Object>]: This indicates any property can be added to this object.
-    [ForeignAssociatedTenantBillingManagementActiveCount <Decimal?>]: 
-    [ForeignAssociatedTenantCount <Decimal?>]: 
-    [ForeignAssociatedTenantProvisioningActiveCount <Decimal?>]: 
-    [LocalAssociatedTenantBillingManagementActiveCount <Decimal?>]: 
-    [LocalAssociatedTenantCount <Decimal?>]: 
-    [LocalAssociatedTenantIds <String[]>]: 
-    [LocalAssociatedTenantProvisioningActiveCount <Decimal?>]: 
-    [WatermarkDateTime <DateTime?>]: 
+    [ForeignAssociatedTenantBillingManagementActiveCount <Decimal?>]: The number of foreign associated tenants with active billing management.
+    [ForeignAssociatedTenantCount <Decimal?>]: The total number of foreign associated tenants.
+    [ForeignAssociatedTenantProvisioningActiveCount <Decimal?>]: The number of foreign associated tenants with active provisioning.
+    [LocalAssociatedTenantBillingManagementActiveCount <Decimal?>]: The number of local associated tenants with active billing management.
+    [LocalAssociatedTenantCount <Decimal?>]: The total number of local associated tenants.
+    [LocalAssociatedTenantIds <String[]>]: The list of local associated tenant IDs.
+    [LocalAssociatedTenantProvisioningActiveCount <Decimal?>]: The number of local associated tenants with active provisioning.
+    [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [CreatedDateTime <DateTime?>]: 
+    [CreatedDateTime <DateTime?>]: Timestamp that represents when billing metrics are initially aggregated for the related tenant.
   [Recent <IMicrosoftGraphBillingMetricsRecent>]: billingMetricsRecent
     [(Any) <Object>]: This indicates any property can be added to this object.
-    [ForeignAssociatedTenantBillingManagementActiveCount <Decimal?>]: 
-    [ForeignAssociatedTenantCount <Decimal?>]: 
-    [ForeignAssociatedTenantProvisioningActiveCount <Decimal?>]: 
-    [LocalAssociatedTenantBillingManagementActiveCount <Decimal?>]: 
-    [LocalAssociatedTenantCount <Decimal?>]: 
-    [LocalAssociatedTenantIds <String[]>]: 
-    [LocalAssociatedTenantProvisioningActiveCount <Decimal?>]: 
-    [WatermarkDateTime <DateTime?>]: 
+    [ForeignAssociatedTenantBillingManagementActiveCount <Decimal?>]: The number of foreign associated tenants with active billing management.
+    [ForeignAssociatedTenantCount <Decimal?>]: The total number of foreign associated tenants.
+    [ForeignAssociatedTenantProvisioningActiveCount <Decimal?>]: The number of foreign associated tenants with active provisioning.
+    [LocalAssociatedTenantBillingManagementActiveCount <Decimal?>]: The number of local associated tenants with active billing management.
+    [LocalAssociatedTenantCount <Decimal?>]: The total number of local associated tenants.
+    [LocalAssociatedTenantIds <String[]>]: The list of local associated tenant IDs.
+    [LocalAssociatedTenantProvisioningActiveCount <Decimal?>]: The number of local associated tenants with active provisioning.
+    [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [UpdateDateTime <DateTime?>]: 
+    [UpdateDateTime <DateTime?>]: Timestamp that represents when billing metrics are aggregated and have sufficiently changed for the related tenant.
 
 BODYPARAMETER `<IMicrosoftGraphRelatedTenant>`: relatedTenant
   [(Any) <Object>]: This indicates any property can be added to this object.
@@ -779,44 +782,44 @@ Read-only.
 Read-only.
     [Initial <IMicrosoftGraphB2BSignInActivityMetricsInitial>]: b2BSignInActivityMetricsInitial
       [(Any) <Object>]: This indicates any property can be added to this object.
-      [InboundMonthlyTotalApplications <Decimal?>]: 
-      [InboundMonthlyTotalUsers <Decimal?>]: 
-      [OutboundMonthlyTotalApplications <Decimal?>]: 
-      [OutboundMonthlyTotalUsers <Decimal?>]: 
-      [WatermarkDateTime <DateTime?>]: 
+      [InboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by inbound users in the last month.
+      [InboundMonthlyTotalUsers <Decimal?>]: The total number of unique inbound users with sign-in activity in the last month.
+      [OutboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by outbound users in the last month.
+      [OutboundMonthlyTotalUsers <Decimal?>]: The total number of unique outbound users with sign-in activity in the last month.
+      [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
       [Id <String>]: The unique identifier for an entity.
 Read-only.
-      [CreatedDateTime <DateTime?>]: 
+      [CreatedDateTime <DateTime?>]: Timestamp that represents when the time B2B sign-in activity content was initially aggregated for the related tenant.
     [Recent <IMicrosoftGraphB2BSignInActivityMetricsRecent>]: b2BSignInActivityMetricsRecent
       [(Any) <Object>]: This indicates any property can be added to this object.
-      [InboundMonthlyTotalApplications <Decimal?>]: 
-      [InboundMonthlyTotalUsers <Decimal?>]: 
-      [OutboundMonthlyTotalApplications <Decimal?>]: 
-      [OutboundMonthlyTotalUsers <Decimal?>]: 
-      [WatermarkDateTime <DateTime?>]: 
+      [InboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by inbound users in the last month.
+      [InboundMonthlyTotalUsers <Decimal?>]: The total number of unique inbound users with sign-in activity in the last month.
+      [OutboundMonthlyTotalApplications <Decimal?>]: The total number of applications accessed by outbound users in the last month.
+      [OutboundMonthlyTotalUsers <Decimal?>]: The total number of unique outbound users with sign-in activity in the last month.
+      [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
       [Id <String>]: The unique identifier for an entity.
 Read-only.
-      [UpdateDateTime <DateTime?>]: 
+      [UpdateDateTime <DateTime?>]: Timestamp that represents the most recent time B2B registration data was aggregated and have sufficiently changed for the related tenant.
   [B2BRegistrationMetrics <IMicrosoftGraphB2BRegistrationMetrics>]: b2bRegistrationMetrics
     [(Any) <Object>]: This indicates any property can be added to this object.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
     [Initial <IMicrosoftGraphB2BRegistrationMetricsInitial>]: b2BRegistrationMetricsInitial
       [(Any) <Object>]: This indicates any property can be added to this object.
-      [InboundTotalUsers <Decimal?>]: 
-      [OutboundTotalUsers <Decimal?>]: 
-      [WatermarkDateTime <DateTime?>]: 
+      [InboundTotalUsers <Decimal?>]: The total number of inbound B2B guest users registered.
+      [OutboundTotalUsers <Decimal?>]: The total number of outbound B2B users from this tenant registered in other tenants.
+      [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
       [Id <String>]: The unique identifier for an entity.
 Read-only.
-      [CreatedDateTime <DateTime?>]: 
+      [CreatedDateTime <DateTime?>]: Timestamp that represents the date time that B2B registration data was initially aggregated.
     [Recent <IMicrosoftGraphB2BRegistrationMetricsRecent>]: b2BRegistrationMetricsRecent
       [(Any) <Object>]: This indicates any property can be added to this object.
-      [InboundTotalUsers <Decimal?>]: 
-      [OutboundTotalUsers <Decimal?>]: 
-      [WatermarkDateTime <DateTime?>]: 
+      [InboundTotalUsers <Decimal?>]: The total number of inbound B2B guest users registered.
+      [OutboundTotalUsers <Decimal?>]: The total number of outbound B2B users from this tenant registered in other tenants.
+      [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
       [Id <String>]: The unique identifier for an entity.
 Read-only.
-      [UpdateDateTime <DateTime?>]: 
+      [UpdateDateTime <DateTime?>]: Timestamp that represents the most recent time B2B registration data was aggregated and have sufficiently changed for the related tenant.
   [B2BSignInActivityMetrics <IMicrosoftGraphB2BSignInActivityMetrics>]: b2BSignInActivityMetrics
   [BillingMetrics <IMicrosoftGraphBillingMetrics>]: billingMetrics
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -824,51 +827,52 @@ Read-only.
 Read-only.
     [Initial <IMicrosoftGraphBillingMetricsInitial>]: billingMetricsInitial
       [(Any) <Object>]: This indicates any property can be added to this object.
-      [ForeignAssociatedTenantBillingManagementActiveCount <Decimal?>]: 
-      [ForeignAssociatedTenantCount <Decimal?>]: 
-      [ForeignAssociatedTenantProvisioningActiveCount <Decimal?>]: 
-      [LocalAssociatedTenantBillingManagementActiveCount <Decimal?>]: 
-      [LocalAssociatedTenantCount <Decimal?>]: 
-      [LocalAssociatedTenantIds <String[]>]: 
-      [LocalAssociatedTenantProvisioningActiveCount <Decimal?>]: 
-      [WatermarkDateTime <DateTime?>]: 
+      [ForeignAssociatedTenantBillingManagementActiveCount <Decimal?>]: The number of foreign associated tenants with active billing management.
+      [ForeignAssociatedTenantCount <Decimal?>]: The total number of foreign associated tenants.
+      [ForeignAssociatedTenantProvisioningActiveCount <Decimal?>]: The number of foreign associated tenants with active provisioning.
+      [LocalAssociatedTenantBillingManagementActiveCount <Decimal?>]: The number of local associated tenants with active billing management.
+      [LocalAssociatedTenantCount <Decimal?>]: The total number of local associated tenants.
+      [LocalAssociatedTenantIds <String[]>]: The list of local associated tenant IDs.
+      [LocalAssociatedTenantProvisioningActiveCount <Decimal?>]: The number of local associated tenants with active provisioning.
+      [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
       [Id <String>]: The unique identifier for an entity.
 Read-only.
-      [CreatedDateTime <DateTime?>]: 
+      [CreatedDateTime <DateTime?>]: Timestamp that represents when billing metrics are initially aggregated for the related tenant.
     [Recent <IMicrosoftGraphBillingMetricsRecent>]: billingMetricsRecent
       [(Any) <Object>]: This indicates any property can be added to this object.
-      [ForeignAssociatedTenantBillingManagementActiveCount <Decimal?>]: 
-      [ForeignAssociatedTenantCount <Decimal?>]: 
-      [ForeignAssociatedTenantProvisioningActiveCount <Decimal?>]: 
-      [LocalAssociatedTenantBillingManagementActiveCount <Decimal?>]: 
-      [LocalAssociatedTenantCount <Decimal?>]: 
-      [LocalAssociatedTenantIds <String[]>]: 
-      [LocalAssociatedTenantProvisioningActiveCount <Decimal?>]: 
-      [WatermarkDateTime <DateTime?>]: 
+      [ForeignAssociatedTenantBillingManagementActiveCount <Decimal?>]: The number of foreign associated tenants with active billing management.
+      [ForeignAssociatedTenantCount <Decimal?>]: The total number of foreign associated tenants.
+      [ForeignAssociatedTenantProvisioningActiveCount <Decimal?>]: The number of foreign associated tenants with active provisioning.
+      [LocalAssociatedTenantBillingManagementActiveCount <Decimal?>]: The number of local associated tenants with active billing management.
+      [LocalAssociatedTenantCount <Decimal?>]: The total number of local associated tenants.
+      [LocalAssociatedTenantIds <String[]>]: The list of local associated tenant IDs.
+      [LocalAssociatedTenantProvisioningActiveCount <Decimal?>]: The number of local associated tenants with active provisioning.
+      [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
       [Id <String>]: The unique identifier for an entity.
 Read-only.
-      [UpdateDateTime <DateTime?>]: 
-  [CreatedDateTime <DateTime?>]: 
+      [UpdateDateTime <DateTime?>]: Timestamp that represents when billing metrics are aggregated and have sufficiently changed for the related tenant.
+  [CreatedDateTime <DateTime?>]: The date and time when the related tenant was discovered.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
   [MultiTenantApplicationMetrics <IMicrosoftGraphMultiTenantApplicationMetrics>]: multiTenantApplicationMetrics
     [(Any) <Object>]: This indicates any property can be added to this object.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
     [Initial <IMicrosoftGraphMultiTenantApplicationMetricsInitial>]: multiTenantApplicationMetricsInitial
       [(Any) <Object>]: This indicates any property can be added to this object.
-      [InboundMonthlyTotalApplications <Decimal?>]: 
-      [OutboundMonthlyTotalApplications <Decimal?>]: 
-      [WatermarkDateTime <DateTime?>]: 
+      [InboundMonthlyTotalApplications <Decimal?>]: The total number of inbound multi-tenant applications in the last month.
+      [OutboundMonthlyTotalApplications <Decimal?>]: The total number of outbound multi-tenant applications in the last month.
+      [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
       [Id <String>]: The unique identifier for an entity.
 Read-only.
-      [CreatedDateTime <DateTime?>]: 
+      [CreatedDateTime <DateTime?>]: Timestamp that represents when multitenant application metrics are initially aggregated for the related tenant.
     [Recent <IMicrosoftGraphMultiTenantApplicationMetricsRecent>]: multiTenantApplicationMetricsRecent
       [(Any) <Object>]: This indicates any property can be added to this object.
-      [InboundMonthlyTotalApplications <Decimal?>]: 
-      [OutboundMonthlyTotalApplications <Decimal?>]: 
-      [WatermarkDateTime <DateTime?>]: 
+      [InboundMonthlyTotalApplications <Decimal?>]: The total number of inbound multi-tenant applications in the last month.
+      [OutboundMonthlyTotalApplications <Decimal?>]: The total number of outbound multi-tenant applications in the last month.
+      [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
       [Id <String>]: The unique identifier for an entity.
 Read-only.
-      [UpdateDateTime <DateTime?>]: 
+      [UpdateDateTime <DateTime?>]: Timestamp that represents when multitenant application metrics are aggregated and have sufficiently changed for the related tenant.
 
 INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
   [AdministrativeUnitId <String>]: The unique identifier of administrativeUnit
@@ -921,25 +925,26 @@ MULTITENANTAPPLICATIONMETRICS `<IMicrosoftGraphMultiTenantApplicationMetrics>`: 
 Read-only.
   [Initial <IMicrosoftGraphMultiTenantApplicationMetricsInitial>]: multiTenantApplicationMetricsInitial
     [(Any) <Object>]: This indicates any property can be added to this object.
-    [InboundMonthlyTotalApplications <Decimal?>]: 
-    [OutboundMonthlyTotalApplications <Decimal?>]: 
-    [WatermarkDateTime <DateTime?>]: 
+    [InboundMonthlyTotalApplications <Decimal?>]: The total number of inbound multi-tenant applications in the last month.
+    [OutboundMonthlyTotalApplications <Decimal?>]: The total number of outbound multi-tenant applications in the last month.
+    [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [CreatedDateTime <DateTime?>]: 
+    [CreatedDateTime <DateTime?>]: Timestamp that represents when multitenant application metrics are initially aggregated for the related tenant.
   [Recent <IMicrosoftGraphMultiTenantApplicationMetricsRecent>]: multiTenantApplicationMetricsRecent
     [(Any) <Object>]: This indicates any property can be added to this object.
-    [InboundMonthlyTotalApplications <Decimal?>]: 
-    [OutboundMonthlyTotalApplications <Decimal?>]: 
-    [WatermarkDateTime <DateTime?>]: 
+    [InboundMonthlyTotalApplications <Decimal?>]: The total number of inbound multi-tenant applications in the last month.
+    [OutboundMonthlyTotalApplications <Decimal?>]: The total number of outbound multi-tenant applications in the last month.
+    [WatermarkDateTime <DateTime?>]: The date and time when the metrics snapshot was taken.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [UpdateDateTime <DateTime?>]:
+    [UpdateDateTime <DateTime?>]: Timestamp that represents when multitenant application metrics are aggregated and have sufficiently changed for the related tenant.
 
 
 ## RELATED LINKS
 
 - [Update-MgDirectoryTenantGovernanceRelatedTenant](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/update-mgdirectorytenantgovernancerelatedtenant)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/tenantgovernanceservices-relatedtenant-refresh?view=graph-rest-1.0)
 
 
 

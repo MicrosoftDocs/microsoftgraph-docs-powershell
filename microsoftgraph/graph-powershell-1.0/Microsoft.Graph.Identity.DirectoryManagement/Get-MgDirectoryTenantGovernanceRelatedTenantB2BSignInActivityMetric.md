@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/get-mgdirectorytenantgovernancerelatedtenantb2bsigninactivitymetric
 Locale: en-US
 Module Name: Microsoft.Graph.Identity.DirectoryManagement
-ms.date: 10/02/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Get-MgDirectoryTenantGovernanceRelatedTenantB2BSignInActivityMetric
 ---
@@ -13,7 +13,8 @@ title: Get-MgDirectoryTenantGovernanceRelatedTenantB2BSignInActivityMetric
 
 ## SYNOPSIS
 
-Get b2BSignInActivityMetrics from directory
+B2B sign-in activity metrics for this related tenant.
+Expanded by default.
 
 > [!NOTE]
 > To view the beta release of this cmdlet, view [Get-MgBetaDirectoryTenantGovernanceRelatedTenantB2BSignInActivityMetric](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/Get-MgBetaDirectoryTenantGovernanceRelatedTenantB2BSignInActivityMetric?view=graph-powershell-beta)
@@ -47,7 +48,8 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Get b2BSignInActivityMetrics from directory
+B2B sign-in activity metrics for this related tenant.
+Expanded by default.
 
 ## PARAMETERS
 
