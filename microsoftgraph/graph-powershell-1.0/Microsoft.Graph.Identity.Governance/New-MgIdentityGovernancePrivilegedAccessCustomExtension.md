@@ -538,7 +538,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER <IMicrosoftGraphRoleManagementCustomCalloutExtension>: roleManagementCustomCalloutExtension
+BODYPARAMETER `<IMicrosoftGraphRoleManagementCustomCalloutExtension>`: roleManagementCustomCalloutExtension
   [(Any) <Object>]: This indicates any property can be added to this object.
   [AuthenticationConfiguration <IMicrosoftGraphCustomExtensionAuthenticationConfiguration>]: customExtensionAuthenticationConfiguration
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -561,7 +561,7 @@ Read-only.
   [ResourceType <String>]: customExtensionResourceType
   [Type <String>]: customCalloutExtensionType
 
-CLIENTCONFIGURATION <IMicrosoftGraphCustomExtensionClientConfiguration>: customExtensionClientConfiguration
+CLIENTCONFIGURATION `<IMicrosoftGraphCustomExtensionClientConfiguration>`: customExtensionClientConfiguration
   [(Any) <Object>]: This indicates any property can be added to this object.
   [MaximumRetries <Int32?>]: The max number of retries that Microsoft Entra ID makes to the external API.
 For a roleManagementCustomCalloutExtension, the valid range is from 0 through 5.
@@ -576,3 +576,25 @@ For other custom extensions, the valid range is from 200 through 2000 millisecon
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.governance/new-mgidentitygovernanceprivilegedaccesscustomextension)
 - [](https://learn.microsoft.com/graph/api/privilegedaccessroot-post-customextensions?view=graph-rest-1.0)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
