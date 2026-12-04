@@ -403,8 +403,8 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/invoke-mgbetaacceptdirectoryimpactedresourcerisk)
-- [](https://learn.microsoft.com/graph/api/impactedresource-acceptrisk?view=graph-rest-beta)
+- [Invoke-MgBetaAcceptDirectoryImpactedResourceRisk](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/invoke-mgbetaacceptdirectoryimpactedresourcerisk)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/impactedresource-acceptrisk?view=graph-rest-beta)
 
 
 

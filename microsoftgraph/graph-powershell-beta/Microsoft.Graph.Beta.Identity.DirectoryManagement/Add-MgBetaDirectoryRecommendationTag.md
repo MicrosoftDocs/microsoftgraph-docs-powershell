@@ -536,8 +536,8 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/add-mgbetadirectoryrecommendationtag)
-- [](https://learn.microsoft.com/graph/api/recommendation-addtag?view=graph-rest-beta)
+- [Add-MgBetaDirectoryRecommendationTag](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/add-mgbetadirectoryrecommendationtag)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/recommendation-addtag?view=graph-rest-beta)
 
 
 

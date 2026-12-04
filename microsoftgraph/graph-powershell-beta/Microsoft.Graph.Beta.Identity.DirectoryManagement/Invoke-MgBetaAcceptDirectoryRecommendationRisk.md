@@ -411,8 +411,8 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/invoke-mgbetaacceptdirectoryrecommendationrisk)
-- [](https://learn.microsoft.com/graph/api/recommendation-acceptrisk?view=graph-rest-beta)
+- [Invoke-MgBetaAcceptDirectoryRecommendationRisk](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/invoke-mgbetaacceptdirectoryrecommendationrisk)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/recommendation-acceptrisk?view=graph-rest-beta)
 
 
 

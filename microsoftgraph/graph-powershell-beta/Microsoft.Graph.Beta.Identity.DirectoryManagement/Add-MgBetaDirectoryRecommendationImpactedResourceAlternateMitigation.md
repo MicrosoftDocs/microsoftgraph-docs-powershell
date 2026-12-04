@@ -433,8 +433,8 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/add-mgbetadirectoryrecommendationimpactedresourcealternatemitigation)
-- [](https://learn.microsoft.com/graph/api/impactedresource-applyalternatemitigation?view=graph-rest-beta)
+- [Add-MgBetaDirectoryRecommendationImpactedResourceAlternateMitigation](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/add-mgbetadirectoryrecommendationimpactedresourcealternatemitigation)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/impactedresource-applyalternatemitigation?view=graph-rest-beta)
 
 
 

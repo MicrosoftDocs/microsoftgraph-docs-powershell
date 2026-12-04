@@ -384,8 +384,8 @@ BODYPARAMETER `<IPaths1T0TwwpDirectoryImpactedresourcesMicrosoftGraphRemovetagPo
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/remove-mgbetabulkdirectoryimpactedresourcetag)
-- [](https://learn.microsoft.com/graph/api/impactedresource-removetag-collection?view=graph-rest-beta)
+- [Remove-MgBetaBulkDirectoryImpactedResourceTag](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/remove-mgbetabulkdirectoryimpactedresourcetag)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/impactedresource-removetag-collection?view=graph-rest-beta)
 
 
 

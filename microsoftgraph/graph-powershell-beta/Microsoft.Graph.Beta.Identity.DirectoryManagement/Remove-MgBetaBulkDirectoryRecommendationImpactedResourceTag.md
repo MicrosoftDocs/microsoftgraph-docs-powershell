@@ -565,8 +565,8 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/remove-mgbetabulkdirectoryrecommendationimpactedresourcetag)
-- [](https://learn.microsoft.com/graph/api/impactedresource-removetag-collection?view=graph-rest-beta)
+- [Remove-MgBetaBulkDirectoryRecommendationImpactedResourceTag](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/remove-mgbetabulkdirectoryrecommendationimpactedresourcetag)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/impactedresource-removetag-collection?view=graph-rest-beta)
 
 
 

@@ -371,8 +371,8 @@ BODYPARAMETER `<IPaths1Yuu517DevicesMicrosoftGraphProvisionPostRequestbodyConten
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/invoke-mgbetaprovisiondevice)
-- [](https://learn.microsoft.com/graph/api/device-provision?view=graph-rest-beta)
+- [Invoke-MgBetaProvisionDevice](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/invoke-mgbetaprovisiondevice)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/device-provision?view=graph-rest-beta)
 
 
 

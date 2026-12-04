@@ -404,8 +404,8 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/invoke-mgbetamarkdirectoryimpactedresourceplanned)
-- [](https://learn.microsoft.com/graph/api/impactedresource-markplanned?view=graph-rest-beta)
+- [Invoke-MgBetaMarkDirectoryImpactedResourcePlanned](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/invoke-mgbetamarkdirectoryimpactedresourceplanned)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/impactedresource-markplanned?view=graph-rest-beta)
 
 
 

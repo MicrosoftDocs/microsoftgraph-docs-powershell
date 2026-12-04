@@ -384,8 +384,8 @@ BODYPARAMETER `<IPathsCdcc6IDirectoryImpactedresourcesMicrosoftGraphAddtagPostRe
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/add-mgbetabulkdirectoryimpactedresourcetag)
-- [](https://learn.microsoft.com/graph/api/impactedresource-addtag-collection?view=graph-rest-beta)
+- [Add-MgBetaBulkDirectoryImpactedResourceTag](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/add-mgbetabulkdirectoryimpactedresourcetag)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/impactedresource-addtag-collection?view=graph-rest-beta)
 
 
 
