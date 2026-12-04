@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.BackupRestore
-Module Guid: 63f5610b-8310-43e3-9cbe-0f9ba7ece681
+Module Guid: 71b7d99f-4a4e-4e6e-aaea-cafe1339ddb5
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.backuprestore/?view=graph-powershell-1.0
 Help Version: 1.0.0.0
 Locale: en-US
