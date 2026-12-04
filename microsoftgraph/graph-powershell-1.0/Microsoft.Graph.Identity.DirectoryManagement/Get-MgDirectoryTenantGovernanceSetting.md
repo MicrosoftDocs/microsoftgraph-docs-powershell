@@ -15,6 +15,9 @@ title: Get-MgDirectoryTenantGovernanceSetting
 
 Read the properties of the tenantGovernanceSetting singleton, which controls related tenant discovery and invitation capabilities.
 
+> [!NOTE]
+> To view the beta release of this cmdlet, view [Get-MgBetaDirectoryTenantGovernanceSetting](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/Get-MgBetaDirectoryTenantGovernanceSetting?view=graph-powershell-beta)
+
 ## SYNTAX
 
 ### Get (Default)

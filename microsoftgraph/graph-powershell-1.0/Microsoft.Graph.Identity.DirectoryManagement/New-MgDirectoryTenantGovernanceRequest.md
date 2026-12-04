@@ -16,6 +16,9 @@ title: New-MgDirectoryTenantGovernanceRequest
 Create a new governanceRequest to establish a governance relationship with a governed tenant.
 The governed tenant can then accept or reject the request.
 
+> [!NOTE]
+> To view the beta release of this cmdlet, view [New-MgBetaDirectoryTenantGovernanceRequest](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/New-MgBetaDirectoryTenantGovernanceRequest?view=graph-powershell-beta)
+
 ## SYNTAX
 
 ### CreateExpanded (Default)

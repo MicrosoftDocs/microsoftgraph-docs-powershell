@@ -15,6 +15,9 @@ title: Get-MgDirectoryTenantGovernanceRequest
 
 Read the properties of a governanceRequest object.
 
+> [!NOTE]
+> To view the beta release of this cmdlet, view [Get-MgBetaDirectoryTenantGovernanceRequest](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/Get-MgBetaDirectoryTenantGovernanceRequest?view=graph-powershell-beta)
+
 ## SYNTAX
 
 ### List (Default)

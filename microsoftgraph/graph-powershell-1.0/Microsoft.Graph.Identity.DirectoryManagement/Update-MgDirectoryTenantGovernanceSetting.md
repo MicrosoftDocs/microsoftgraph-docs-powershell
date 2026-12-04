@@ -16,6 +16,9 @@ title: Update-MgDirectoryTenantGovernanceSetting
 Update the canReceiveInvitations property of the tenantGovernanceSetting singleton.
 This property controls whether the tenant can receive governance invitations.
 
+> [!NOTE]
+> To view the beta release of this cmdlet, view [Update-MgBetaDirectoryTenantGovernanceSetting](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/Update-MgBetaDirectoryTenantGovernanceSetting?view=graph-powershell-beta)
+
 ## SYNTAX
 
 ### UpdateExpanded (Default)

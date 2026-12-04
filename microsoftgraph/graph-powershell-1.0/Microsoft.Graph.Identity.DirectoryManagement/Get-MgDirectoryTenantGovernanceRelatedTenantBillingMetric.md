@@ -16,6 +16,9 @@ title: Get-MgDirectoryTenantGovernanceRelatedTenantBillingMetric
 Billing metrics for this related tenant.
 Expanded by default.
 
+> [!NOTE]
+> To view the beta release of this cmdlet, view [Get-MgBetaDirectoryTenantGovernanceRelatedTenantBillingMetric](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/Get-MgBetaDirectoryTenantGovernanceRelatedTenantBillingMetric?view=graph-powershell-beta)
+
 ## SYNTAX
 
 ### Get (Default)

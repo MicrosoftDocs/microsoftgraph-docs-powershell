@@ -16,6 +16,9 @@ title: Update-MgDirectoryTenantGovernanceRequest
 Update the status property of a governanceRequest to accept or reject the governance request.
 Only the governed tenant can update the request status.
 
+> [!NOTE]
+> To view the beta release of this cmdlet, view [Update-MgBetaDirectoryTenantGovernanceRequest](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/Update-MgBetaDirectoryTenantGovernanceRequest?view=graph-powershell-beta)
+
 ## SYNTAX
 
 ### UpdateExpanded (Default)
