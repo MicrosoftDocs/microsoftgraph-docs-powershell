@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Security-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecuritycasemanagementcasetask
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Security
-ms.date: 09/22/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgBetaSecurityCaseManagementCaseTask
 ---
@@ -72,13 +72,25 @@ This cmdlet has the following aliases,
 
 Create a task for a case.
 
-**Permissions**
+## EXAMPLES
 
-| Permission type | Permissions (from least to most privileged) |
-| --------------- | ------------------------------------------  |
-| Delegated (work or school account) | CaseManagement.ReadWrite.All,  |
-| Delegated (personal Microsoft account) | Not supported |
-| Application | CaseManagement.ReadWrite.All,  |
+### EXAMPLE 1
+
+Import-Module Microsoft.Graph.Beta.Security
+
+$params = @{
+	"@odata.type" = "#microsoft.graph.security.caseManagement.task"
+	displayName = "Validate affected devices"
+	status = "new"
+	description = "Review affected devices and collect evidence"
+	assignedTo = "user@contoso.com"
+	closingNotes = "Investigation completed and documented"
+	dueDateTime = [System.DateTime]::Parse("2026-06-29T17:54:43Z")
+	priority = "high"
+	category = "investigate"
+}
+
+New-MgBetaSecurityCaseManagementCaseTask -CaseId $caseId -BodyParameter $params
 
 ## PARAMETERS
 
@@ -796,7 +808,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphSecurityCaseManagementTask>`: task
+BODYPARAMETER <IMicrosoftGraphSecurityCaseManagementTask>: task
   [(Any) <Object>]: This indicates any property can be added to this object.
   [CreatedBy <String>]: The user or service that created the resource.
   [CreatedDateTime <DateTime?>]: The date and time when the resource was created.
@@ -818,7 +830,7 @@ Supports $filter.
   [Priority <String>]: caseTaskPriority
   [Status <String>]: taskStatus
 
-INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
+INPUTOBJECT <ISecurityIdentity>: Identity Parameter
   [ActivityId <String>]: The unique identifier of activity
   [AggregatedEnvironmentKind <String>]: The unique identifier of aggregatedEnvironment
   [AlertId <String>]: The unique identifier of alert
@@ -933,34 +945,12 @@ INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
   [VulnerabilityId <String>]: The unique identifier of vulnerability
   [WhoisHistoryRecordId <String>]: The unique identifier of whoisHistoryRecord
   [WhoisRecordId <String>]: The unique identifier of whoisRecord
+  [WorkbookId <String>]: The unique identifier of workbook
   [WorkspaceId <String>]: The unique identifier of workspace
   [ZoneId <String>]: The unique identifier of zone
 
 
 ## RELATED LINKS
 
-- [New-MgBetaSecurityCaseManagementCaseTask](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecuritycasemanagementcasetask)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/security-casemanagement-case-post-tasks?view=graph-rest-beta)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecuritycasemanagementcasetask)
+- [](https://learn.microsoft.com/graph/api/security-casemanagement-case-post-tasks?view=graph-rest-beta)
