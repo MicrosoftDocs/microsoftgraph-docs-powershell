@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Beta.Users.Actions
-Module Guid: fe9783a0-4f10-4e0f-ad09-c64b317cea81
+Module Guid: 37de7bb2-d6a3-404a-8763-f8b4636c1f98
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.beta.users.actions/?view=graph-powershell-beta
 Help Version: 1.0.0.0
 Locale: en-US
@@ -11,6 +11,8 @@ Locale: en-US
 Microsoft Graph PowerShell Cmdlets
 
 ## Microsoft.Graph.Beta.Users.Actions Cmdlets
+### [Add-MgBetaUserSelfAsSponsor](Add-MgBetaUserSelfAsSponsor.md)
+
 ### [Clear-MgBetaUserAndBlockManagedApp](Clear-MgBetaUserAndBlockManagedApp.md)
 
 ### [Clear-MgBetaUserManagedAppRegistrationByAzureAdDeviceId](Clear-MgBetaUserManagedAppRegistrationByAzureAdDeviceId.md)
@@ -41,6 +43,8 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Get-MgBetaUserPasswordSingleSignOnCredential](Get-MgBetaUserPasswordSingleSignOnCredential.md)
 
+### [Invoke-MgBetaAttestUser](Invoke-MgBetaAttestUser.md)
+
 ### [Invoke-MgBetaInvalidateAllUserRefreshToken](Invoke-MgBetaInvalidateAllUserRefreshToken.md)
 
 ### [Invoke-MgBetaLicenseUser](Invoke-MgBetaLicenseUser.md)
@@ -52,6 +56,8 @@ Microsoft Graph PowerShell Cmdlets
 ### [Remove-MgBetaAllUserDeviceFromManagement](Remove-MgBetaAllUserDeviceFromManagement.md)
 
 ### [Remove-MgBetaUserPasswordSingleSignOnCredential](Remove-MgBetaUserPasswordSingleSignOnCredential.md)
+
+### [Remove-MgBetaUserSelfAsSponsor](Remove-MgBetaUserSelfAsSponsor.md)
 
 ### [Revoke-MgBetaUserSignInSession](Revoke-MgBetaUserSignInSession.md)
 
@@ -66,23 +72,4 @@ Microsoft Graph PowerShell Cmdlets
 ### [Unblock-MgBetaUserManagedApp](Unblock-MgBetaUserManagedApp.md)
 
 ### [Update-MgBetaUserPassword](Update-MgBetaUserPassword.md)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
