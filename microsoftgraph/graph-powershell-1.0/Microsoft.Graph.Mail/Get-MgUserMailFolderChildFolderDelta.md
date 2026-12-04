@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Mail-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.mail/get-mgusermailfolderchildfolderdelta
 Locale: en-US
 Module Name: Microsoft.Graph.Mail
-ms.date: 08/07/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Get-MgUserMailFolderChildFolderDelta
 ---
@@ -16,6 +16,11 @@ title: Get-MgUserMailFolderChildFolderDelta
 Get a set of mail folders that have been added, deleted, or removed from the user's mailbox.
 A delta function call for mail folders in a mailbox is similar to a GET request, except that by appropriately\rapplying state tokens in one or more of these calls,\ryou can query for incremental changes in the mail folders.
 This allows you to maintain and synchronize\ra local store of a user's mail folders without having to fetch all the mail folders of that mailbox from the server every time.
+Delta processing may create or update synchronization state stored in the mailbox.
+These writes are subject to mailbox storage quota enforcement.
+If a mailbox has reached its applicable storage quota, a mail folder delta request can return 403 ErrorQuotaExceeded, even when ordinary folder read requests continue to succeed.
+Reduce mailbox usage below the quota and retry the delta request.
+Applications should handle this error and direct affected users or administrators to address mailbox storage usage.
 
 > [!NOTE]
 > To view the beta release of this cmdlet, view [Get-MgBetaUserMailFolderChildFolderDelta](/powershell/module/Microsoft.Graph.Beta.Mail/Get-MgBetaUserMailFolderChildFolderDelta?view=graph-powershell-beta)
@@ -53,6 +58,11 @@ This cmdlet has the following aliases,
 Get a set of mail folders that have been added, deleted, or removed from the user's mailbox.
 A delta function call for mail folders in a mailbox is similar to a GET request, except that by appropriately\rapplying state tokens in one or more of these calls,\ryou can query for incremental changes in the mail folders.
 This allows you to maintain and synchronize\ra local store of a user's mail folders without having to fetch all the mail folders of that mailbox from the server every time.
+Delta processing may create or update synchronization state stored in the mailbox.
+These writes are subject to mailbox storage quota enforcement.
+If a mailbox has reached its applicable storage quota, a mail folder delta request can return 403 ErrorQuotaExceeded, even when ordinary folder read requests continue to succeed.
+Reduce mailbox usage below the quota and retry the delta request.
+Applications should handle this error and direct affected users or administrators to address mailbox storage usage.
 
 ## PARAMETERS
 
