@@ -44,16 +44,6 @@ This cmdlet has the following aliases,
 
 Delete a teamsChannelPlanner object.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -Break
@@ -466,6 +456,7 @@ INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/remove-mgbetateamchannelplanner)
 - [](https://learn.microsoft.com/graph/api/channel-delete-planner?view=graph-rest-beta)
+
 
 
 
