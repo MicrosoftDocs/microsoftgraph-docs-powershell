@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.CrossDeviceExperiences-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.crossdeviceexperiences/invoke-mgbetaprovisionuserdevice
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.CrossDeviceExperiences
-ms.date: 09/22/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Invoke-MgBetaProvisionUserDevice
 ---
@@ -13,7 +13,12 @@ title: Invoke-MgBetaProvisionUserDevice
 
 ## SYNOPSIS
 
-Invoke action provision
+Provision a device on behalf of an approved Virtual Desktop Infrastructure (VDI) provider.
+This action wraps the Zero Touch Deployment (ZTD) protocol to create a device in a pending state in the customer's directory.
+The device can't be used for authentication until it completes its registration.
+The created device is stamped with a system label that identifies the approved VDI provider.
+Only VDI applications on Microsoft's approved list of VDI providers can successfully call this action.
+Calls from other applications are blocked even when the application is granted the required permission.
 
 ## SYNTAX
 
@@ -63,7 +68,22 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Invoke action provision
+Provision a device on behalf of an approved Virtual Desktop Infrastructure (VDI) provider.
+This action wraps the Zero Touch Deployment (ZTD) protocol to create a device in a pending state in the customer's directory.
+The device can't be used for authentication until it completes its registration.
+The created device is stamped with a system label that identifies the approved VDI provider.
+Only VDI applications on Microsoft's approved list of VDI providers can successfully call this action.
+Calls from other applications are blocked even when the application is granted the required permission.
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -96,7 +116,7 @@ HelpMessage: ''
 
 ### -BodyParameter
 
-
+.
 To construct, see NOTES section for BODYPARAMETER properties and create a hash table.
 
 ```yaml
@@ -258,7 +278,7 @@ HelpMessage: ''
 
 ### -ProvisioningBlob
 
-
+.
 
 ```yaml
 Type: System.String
@@ -451,11 +471,11 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IPaths1Uo816KUsersUserIdDevicesMicrosoftGraphProvisionPostRequestbodyContentApplicationJsonSchema>`: .
+BODYPARAMETER <IPaths1Uo816KUsersUserIdDevicesMicrosoftGraphProvisionPostRequestbodyContentApplicationJsonSchema>: .
   [(Any) <Object>]: This indicates any property can be added to this object.
   [ProvisioningBlob <String>]: 
 
-INPUTOBJECT `<ICrossDeviceExperiencesIdentity>`: Identity Parameter
+INPUTOBJECT <ICrossDeviceExperiencesIdentity>: Identity Parameter
   [ActivityHistoryItemId <String>]: The unique identifier of activityHistoryItem
   [CommandId <String>]: The unique identifier of command
   [DeviceId <String>]: The unique identifier of device
@@ -469,27 +489,5 @@ INPUTOBJECT `<ICrossDeviceExperiencesIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [Invoke-MgBetaProvisionUserDevice](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.crossdeviceexperiences/invoke-mgbetaprovisionuserdevice)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.crossdeviceexperiences/invoke-mgbetaprovisionuserdevice)
+- [](https://learn.microsoft.com/graph/api/device-provision?view=graph-rest-beta)
