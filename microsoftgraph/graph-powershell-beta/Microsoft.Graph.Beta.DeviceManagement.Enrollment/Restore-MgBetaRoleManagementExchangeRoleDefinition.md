@@ -365,8 +365,8 @@ INPUTOBJECT `<IDeviceManagementEnrollmentIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.devicemanagement.enrollment/restore-mgbetarolemanagementexchangeroledefinition)
-- [](https://learn.microsoft.com/graph/api/unifiedroledefinition-restore?view=graph-rest-beta)
+- [Restore-MgBetaRoleManagementExchangeRoleDefinition](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.devicemanagement.enrollment/restore-mgbetarolemanagementexchangeroledefinition)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/unifiedroledefinition-restore?view=graph-rest-beta)
 
 
 
