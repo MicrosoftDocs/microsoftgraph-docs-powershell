@@ -71,14 +71,6 @@ Nullable.
 | Delegated (personal Microsoft account) | Not supported |
 | Application | Sites.Read.All, Sites.FullControl.All, Sites.Manage.All, Sites.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Sites
-
-Get-MgSiteListPermission -SiteId $siteId -ListId $listId
-
 ## PARAMETERS
 
 ### -All
@@ -643,6 +635,8 @@ INPUTOBJECT `<ISitesIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.sites/get-mgsitelistpermission)
 - [](https://learn.microsoft.com/graph/api/list-list-permissions?view=graph-rest-1.0)
+
+
 
 
 
