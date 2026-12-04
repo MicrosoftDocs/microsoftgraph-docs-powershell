@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Beta.Planner
-Module Guid: f51b89dd-ac0b-45dd-baef-a563969e4632
+Module Guid: 7f91c525-f1aa-411a-8e67-180c06f12a01
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.beta.planner/?view=graph-powershell-beta
 Help Version: 1.0.0.0
 Locale: en-US
@@ -36,6 +36,10 @@ Microsoft Graph PowerShell Cmdlets
 ### [Get-MgBetaGroupPlannerPlanTask](Get-MgBetaGroupPlannerPlanTask.md)
 
 ### [Get-MgBetaGroupPlannerPlanUsageRights](Get-MgBetaGroupPlannerPlanUsageRights.md)
+
+### [Get-MgBetaGroupPlannerPlanV2](Get-MgBetaGroupPlannerPlanV2.md)
+
+### [Get-MgBetaGroupPlannerPlanV2Count](Get-MgBetaGroupPlannerPlanV2Count.md)
 
 ### [Get-MgBetaPlanner](Get-MgBetaPlanner.md)
 
@@ -77,6 +81,42 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Get-MgBetaPlannerPlanUsageRights](Get-MgBetaPlannerPlanUsageRights.md)
 
+### [Get-MgBetaPlannerPlanV2](Get-MgBetaPlannerPlanV2.md)
+
+### [Get-MgBetaPlannerPlanV2Bucket](Get-MgBetaPlannerPlanV2Bucket.md)
+
+### [Get-MgBetaPlannerPlanV2BucketCount](Get-MgBetaPlannerPlanV2BucketCount.md)
+
+### [Get-MgBetaPlannerPlanV2Context](Get-MgBetaPlannerPlanV2Context.md)
+
+### [Get-MgBetaPlannerPlanV2ContextCount](Get-MgBetaPlannerPlanV2ContextCount.md)
+
+### [Get-MgBetaPlannerPlanV2Count](Get-MgBetaPlannerPlanV2Count.md)
+
+### [Get-MgBetaPlannerPlanV2CustomFieldDefinition](Get-MgBetaPlannerPlanV2CustomFieldDefinition.md)
+
+### [Get-MgBetaPlannerPlanV2CustomFieldDefinitionCount](Get-MgBetaPlannerPlanV2CustomFieldDefinitionCount.md)
+
+### [Get-MgBetaPlannerPlanV2Dependency](Get-MgBetaPlannerPlanV2Dependency.md)
+
+### [Get-MgBetaPlannerPlanV2DependencyCount](Get-MgBetaPlannerPlanV2DependencyCount.md)
+
+### [Get-MgBetaPlannerPlanV2Goal](Get-MgBetaPlannerPlanV2Goal.md)
+
+### [Get-MgBetaPlannerPlanV2GoalCount](Get-MgBetaPlannerPlanV2GoalCount.md)
+
+### [Get-MgBetaPlannerPlanV2HistoryItem](Get-MgBetaPlannerPlanV2HistoryItem.md)
+
+### [Get-MgBetaPlannerPlanV2HistoryItemCount](Get-MgBetaPlannerPlanV2HistoryItemCount.md)
+
+### [Get-MgBetaPlannerPlanV2Link](Get-MgBetaPlannerPlanV2Link.md)
+
+### [Get-MgBetaPlannerPlanV2LinkCount](Get-MgBetaPlannerPlanV2LinkCount.md)
+
+### [Get-MgBetaPlannerPlanV2Task](Get-MgBetaPlannerPlanV2Task.md)
+
+### [Get-MgBetaPlannerPlanV2TaskCount](Get-MgBetaPlannerPlanV2TaskCount.md)
+
 ### [Get-MgBetaPlannerRoster](Get-MgBetaPlannerRoster.md)
 
 ### [Get-MgBetaPlannerRosterCount](Get-MgBetaPlannerRosterCount.md)
@@ -106,6 +146,30 @@ Microsoft Graph PowerShell Cmdlets
 ### [Get-MgBetaPlannerTaskMessageCount](Get-MgBetaPlannerTaskMessageCount.md)
 
 ### [Get-MgBetaPlannerTaskProgressTaskBoardFormat](Get-MgBetaPlannerTaskProgressTaskBoardFormat.md)
+
+### [Get-MgBetaPlannerTaskV2](Get-MgBetaPlannerTaskV2.md)
+
+### [Get-MgBetaPlannerTaskV2Checklist](Get-MgBetaPlannerTaskV2Checklist.md)
+
+### [Get-MgBetaPlannerTaskV2ChecklistCount](Get-MgBetaPlannerTaskV2ChecklistCount.md)
+
+### [Get-MgBetaPlannerTaskV2Count](Get-MgBetaPlannerTaskV2Count.md)
+
+### [Get-MgBetaPlannerTaskV2CustomFieldValue](Get-MgBetaPlannerTaskV2CustomFieldValue.md)
+
+### [Get-MgBetaPlannerTaskV2CustomFieldValueCount](Get-MgBetaPlannerTaskV2CustomFieldValueCount.md)
+
+### [Get-MgBetaPlannerTaskV2Link](Get-MgBetaPlannerTaskV2Link.md)
+
+### [Get-MgBetaPlannerTaskV2LinkCount](Get-MgBetaPlannerTaskV2LinkCount.md)
+
+### [Get-MgBetaPlannerTaskV2Message](Get-MgBetaPlannerTaskV2Message.md)
+
+### [Get-MgBetaPlannerTaskV2MessageCount](Get-MgBetaPlannerTaskV2MessageCount.md)
+
+### [Get-MgBetaPlannerTaskV2UserAssignment](Get-MgBetaPlannerTaskV2UserAssignment.md)
+
+### [Get-MgBetaPlannerTaskV2UserAssignmentCount](Get-MgBetaPlannerTaskV2UserAssignmentCount.md)
 
 ### [Get-MgBetaUserPlanner](Get-MgBetaUserPlanner.md)
 
@@ -143,6 +207,12 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Invoke-MgBetaArchiveUserPlannerPlan](Invoke-MgBetaArchiveUserPlannerPlan.md)
 
+### [Invoke-MgBetaExtendGroupPlannerPlanExpiry](Invoke-MgBetaExtendGroupPlannerPlanExpiry.md)
+
+### [Invoke-MgBetaExtendPlannerPlanExpiry](Invoke-MgBetaExtendPlannerPlanExpiry.md)
+
+### [Invoke-MgBetaExtendUserPlannerPlanExpiry](Invoke-MgBetaExtendUserPlannerPlanExpiry.md)
+
 ### [Invoke-MgBetaUnarchiveGroupPlannerPlan](Invoke-MgBetaUnarchiveGroupPlannerPlan.md)
 
 ### [Invoke-MgBetaUnarchivePlannerPlan](Invoke-MgBetaUnarchivePlannerPlan.md)
@@ -163,6 +233,14 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [New-MgBetaPlannerPlanHistoryItem](New-MgBetaPlannerPlanHistoryItem.md)
 
+### [New-MgBetaPlannerPlanV2](New-MgBetaPlannerPlanV2.md)
+
+### [New-MgBetaPlannerPlanV2Bucket](New-MgBetaPlannerPlanV2Bucket.md)
+
+### [New-MgBetaPlannerPlanV2Context](New-MgBetaPlannerPlanV2Context.md)
+
+### [New-MgBetaPlannerPlanV2Link](New-MgBetaPlannerPlanV2Link.md)
+
 ### [New-MgBetaPlannerRoster](New-MgBetaPlannerRoster.md)
 
 ### [New-MgBetaPlannerRosterMember](New-MgBetaPlannerRosterMember.md)
@@ -170,6 +248,18 @@ Microsoft Graph PowerShell Cmdlets
 ### [New-MgBetaPlannerTask](New-MgBetaPlannerTask.md)
 
 ### [New-MgBetaPlannerTaskMessage](New-MgBetaPlannerTaskMessage.md)
+
+### [New-MgBetaPlannerTaskV2](New-MgBetaPlannerTaskV2.md)
+
+### [New-MgBetaPlannerTaskV2Checklist](New-MgBetaPlannerTaskV2Checklist.md)
+
+### [New-MgBetaPlannerTaskV2CustomFieldValue](New-MgBetaPlannerTaskV2CustomFieldValue.md)
+
+### [New-MgBetaPlannerTaskV2Link](New-MgBetaPlannerTaskV2Link.md)
+
+### [New-MgBetaPlannerTaskV2Message](New-MgBetaPlannerTaskV2Message.md)
+
+### [New-MgBetaPlannerTaskV2UserAssignment](New-MgBetaPlannerTaskV2UserAssignment.md)
 
 ### [Remove-MgBetaGroupPlannerPlanDetail](Remove-MgBetaGroupPlannerPlanDetail.md)
 
@@ -182,6 +272,14 @@ Microsoft Graph PowerShell Cmdlets
 ### [Remove-MgBetaPlannerPlan](Remove-MgBetaPlannerPlan.md)
 
 ### [Remove-MgBetaPlannerPlanHistoryItem](Remove-MgBetaPlannerPlanHistoryItem.md)
+
+### [Remove-MgBetaPlannerPlanV2](Remove-MgBetaPlannerPlanV2.md)
+
+### [Remove-MgBetaPlannerPlanV2Bucket](Remove-MgBetaPlannerPlanV2Bucket.md)
+
+### [Remove-MgBetaPlannerPlanV2Context](Remove-MgBetaPlannerPlanV2Context.md)
+
+### [Remove-MgBetaPlannerPlanV2Link](Remove-MgBetaPlannerPlanV2Link.md)
 
 ### [Remove-MgBetaPlannerRoster](Remove-MgBetaPlannerRoster.md)
 
@@ -196,6 +294,18 @@ Microsoft Graph PowerShell Cmdlets
 ### [Remove-MgBetaPlannerTaskMessage](Remove-MgBetaPlannerTaskMessage.md)
 
 ### [Remove-MgBetaPlannerTaskProgressTaskBoardFormat](Remove-MgBetaPlannerTaskProgressTaskBoardFormat.md)
+
+### [Remove-MgBetaPlannerTaskV2](Remove-MgBetaPlannerTaskV2.md)
+
+### [Remove-MgBetaPlannerTaskV2Checklist](Remove-MgBetaPlannerTaskV2Checklist.md)
+
+### [Remove-MgBetaPlannerTaskV2CustomFieldValue](Remove-MgBetaPlannerTaskV2CustomFieldValue.md)
+
+### [Remove-MgBetaPlannerTaskV2Link](Remove-MgBetaPlannerTaskV2Link.md)
+
+### [Remove-MgBetaPlannerTaskV2Message](Remove-MgBetaPlannerTaskV2Message.md)
+
+### [Remove-MgBetaPlannerTaskV2UserAssignment](Remove-MgBetaPlannerTaskV2UserAssignment.md)
 
 ### [Set-MgBetaPlannerRosterSensitivityLabel](Set-MgBetaPlannerRosterSensitivityLabel.md)
 
@@ -219,6 +329,14 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Update-MgBetaPlannerPlanHistoryItem](Update-MgBetaPlannerPlanHistoryItem.md)
 
+### [Update-MgBetaPlannerPlanV2](Update-MgBetaPlannerPlanV2.md)
+
+### [Update-MgBetaPlannerPlanV2Bucket](Update-MgBetaPlannerPlanV2Bucket.md)
+
+### [Update-MgBetaPlannerPlanV2Context](Update-MgBetaPlannerPlanV2Context.md)
+
+### [Update-MgBetaPlannerPlanV2Link](Update-MgBetaPlannerPlanV2Link.md)
+
 ### [Update-MgBetaPlannerRoster](Update-MgBetaPlannerRoster.md)
 
 ### [Update-MgBetaPlannerRosterMember](Update-MgBetaPlannerRosterMember.md)
@@ -234,6 +352,18 @@ Microsoft Graph PowerShell Cmdlets
 ### [Update-MgBetaPlannerTaskMessage](Update-MgBetaPlannerTaskMessage.md)
 
 ### [Update-MgBetaPlannerTaskProgressTaskBoardFormat](Update-MgBetaPlannerTaskProgressTaskBoardFormat.md)
+
+### [Update-MgBetaPlannerTaskV2](Update-MgBetaPlannerTaskV2.md)
+
+### [Update-MgBetaPlannerTaskV2Checklist](Update-MgBetaPlannerTaskV2Checklist.md)
+
+### [Update-MgBetaPlannerTaskV2CustomFieldValue](Update-MgBetaPlannerTaskV2CustomFieldValue.md)
+
+### [Update-MgBetaPlannerTaskV2Link](Update-MgBetaPlannerTaskV2Link.md)
+
+### [Update-MgBetaPlannerTaskV2Message](Update-MgBetaPlannerTaskV2Message.md)
+
+### [Update-MgBetaPlannerTaskV2UserAssignment](Update-MgBetaPlannerTaskV2UserAssignment.md)
 
 ### [Update-MgBetaUserPlanner](Update-MgBetaUserPlanner.md)
 
