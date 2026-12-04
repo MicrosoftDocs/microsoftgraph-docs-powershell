@@ -66,20 +66,6 @@ Read-only.
 Nullable.
 Supports $filter, $count, $select, $expand, $top, and $skip.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Users
-
-Get-MgUserSponsorOf -UserId $userId
-
-### EXAMPLE 2
-
-Import-Module Microsoft.Graph.Users
-
-Get-MgUserSponsorOf -UserId $userId -Filter "microsoft.graph.user/userType eq 'Guest'"
-
 ## PARAMETERS
 
 ### -All
@@ -599,6 +585,8 @@ INPUTOBJECT `<IUsersIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.users/get-mgusersponsorof)
 - [](https://learn.microsoft.com/graph/api/user-list-sponsorof?view=graph-rest-1.0)
+
+
 
 
 
