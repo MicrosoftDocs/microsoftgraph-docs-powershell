@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Planner-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/get-mgbetaplannertaskdetail
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Planner
-ms.date: 09/22/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Get-MgBetaPlannerTaskDetail
 ---
@@ -14,9 +14,6 @@ title: Get-MgBetaPlannerTaskDetail
 ## SYNOPSIS
 
 Retrieve the properties and relationships of a plannerTaskDetails object.
-
-> [!NOTE]
-> To view the v1.0 release of this cmdlet, view [Get-MgPlannerTaskDetail](/powershell/module/Microsoft.Graph.Planner/Get-MgPlannerTaskDetail?view=graph-powershell-1.0)
 
 ## SYNTAX
 
@@ -47,26 +44,13 @@ This cmdlet has the following aliases,
 
 Retrieve the properties and relationships of a plannerTaskDetails object.
 
-**Permissions**
-
-| Permission type | Permissions (from least to most privileged) |
-| --------------- | ------------------------------------------  |
-| Delegated (work or school account) | Tasks.Read, Group.Read.All, Group.ReadWrite.All, Tasks.ReadWrite,  |
-| Delegated (personal Microsoft account) | Not supported |
-| Application | Tasks.Read.All, Tasks.ReadWrite.All,  |
-
 ## EXAMPLES
-### Example 1: Code snippet
 
-```powershell
+### EXAMPLE 1
 
 Import-Module Microsoft.Graph.Beta.Planner
 
 Get-MgBetaPlannerTaskDetail -PlannerTaskId $plannerTaskId
-
-```
-This example shows how to use the Get-MgBetaPlannerTaskDetail Cmdlet.
-
 
 ## PARAMETERS
 
@@ -356,9 +340,20 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
+INPUTOBJECT <IPlannerIdentity>: Identity Parameter
+  [BucketId <String>]: The unique identifier of bucket
+  [ChecklistItemV4Id <String>]: The unique identifier of checklistItemV4
+  [ContentLinkId <String>]: The unique identifier of contentLink
+  [CustomFieldDefinitionId <String>]: The unique identifier of customFieldDefinition
+  [CustomFieldValueId <String>]: The unique identifier of customFieldValue
+  [DependencyId <String>]: The unique identifier of dependency
+  [GoalId <String>]: The unique identifier of goal
   [GroupId <String>]: The unique identifier of group
+  [HistoryItemId <String>]: The unique identifier of historyItem
+  [PlanContextLinkId <String>]: The unique identifier of planContextLink
+  [PlanId <String>]: The unique identifier of plan
   [PlannerBucketId <String>]: The unique identifier of plannerBucket
+  [PlannerChatMessageId <String>]: The unique identifier of plannerChatMessage
   [PlannerDeltaId <String>]: The unique identifier of plannerDelta
   [PlannerGoalId <String>]: The unique identifier of plannerGoal
   [PlannerHistoryItemId <String>]: The unique identifier of plannerHistoryItem
@@ -367,32 +362,12 @@ INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
   [PlannerRosterMemberId <String>]: The unique identifier of plannerRosterMember
   [PlannerTaskChatMessageId <String>]: The unique identifier of plannerTaskChatMessage
   [PlannerTaskId <String>]: The unique identifier of plannerTask
+  [TaskId <String>]: The unique identifier of task
+  [UserAssignmentId <String>]: The unique identifier of userAssignment
   [UserId <String>]: The unique identifier of user
 
 
 ## RELATED LINKS
 
-- [Get-MgBetaPlannerTaskDetail](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/get-mgbetaplannertaskdetail)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/plannertaskdetails-get?view=graph-rest-beta)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/get-mgbetaplannertaskdetail)
+- [](https://learn.microsoft.com/graph/api/plannertaskdetails-get?view=graph-rest-beta)

@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Planner-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/new-mgbetaplannerroster
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Planner
-ms.date: 09/22/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgBetaPlannerRoster
 ---
@@ -46,18 +46,9 @@ This cmdlet has the following aliases,
 
 Create a new plannerRoster object.
 
-**Permissions**
-
-| Permission type | Permissions (from least to most privileged) |
-| --------------- | ------------------------------------------  |
-| Delegated (work or school account) | Tasks.ReadWrite,  |
-| Delegated (personal Microsoft account) | Not supported |
-| Application | Tasks.ReadWrite.All,  |
-
 ## EXAMPLES
-### Example 1: Code snippet
 
-```powershell
+### EXAMPLE 1
 
 Import-Module Microsoft.Graph.Beta.Planner
 
@@ -66,10 +57,6 @@ $params = @{
 }
 
 New-MgBetaPlannerRoster -BodyParameter $params
-
-```
-This example shows how to use the New-MgBetaPlannerRoster Cmdlet.
-
 
 ## PARAMETERS
 
@@ -447,13 +434,13 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-ASSIGNEDSENSITIVITYLABEL `<IMicrosoftGraphSensitivityLabelAssignment>`: sensitivityLabelAssignment
+ASSIGNEDSENSITIVITYLABEL <IMicrosoftGraphSensitivityLabelAssignment>: sensitivityLabelAssignment
   [(Any) <Object>]: This indicates any property can be added to this object.
   [AssignmentMethod <String>]: sensitivityLabelAssignmentMethod
   [SensitivityLabelId <String>]: The unique identifier for the sensitivity label assigned to the file.
   [TenantId <String>]: The unique identifier for the tenant that hosts the file when this label is applied.
 
-BODYPARAMETER `<IMicrosoftGraphPlannerRoster>`: plannerRoster
+BODYPARAMETER <IMicrosoftGraphPlannerRoster>: plannerRoster
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -475,9 +462,11 @@ Currently only the users from the same tenant can be added to a plannerRoster.
 Read-only.
     [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
       [(Any) <Object>]: This indicates any property can be added to this object.
+      [IsArchived <Boolean?>]: Read-only.
+Indicates whether the entity is archived.
       [Justification <String>]: Read-only.
 Reason why the entity was archived or unarchived.
-      [StatusChangedBy <IMicrosoftGraphIdentitySet>]: identitySet
+      [ModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
         [(Any) <Object>]: This indicates any property can be added to this object.
         [Application <IMicrosoftGraphIdentity>]: identity
           [(Any) <Object>]: This indicates any property can be added to this object.
@@ -488,6 +477,9 @@ For example, if a user changes their display name the API might show the new val
 For example, in the access reviews decisions API, this property might record the id of the principal, that is, the group, user, or application that's subject to review.
         [Device <IMicrosoftGraphIdentity>]: identity
         [User <IMicrosoftGraphIdentity>]: identity
+      [ModifiedDateTime <DateTime?>]: Read-only.
+Date and time at which the entity's archive status changed.
+      [StatusChangedBy <IMicrosoftGraphIdentitySet>]: identitySet
       [StatusChangedDateTime <DateTime?>]: Read-only.
 Date and time at which the entity's archive status changed.
     [Buckets <IMicrosoftGraphPlannerBucket[]>]: Collection of buckets in the plan.
@@ -850,9 +842,11 @@ PLANS <IMicrosoftGraphPlannerPlan[]>: Retrieves the plans contained by the plann
 Read-only.
   [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
     [(Any) <Object>]: This indicates any property can be added to this object.
+    [IsArchived <Boolean?>]: Read-only.
+Indicates whether the entity is archived.
     [Justification <String>]: Read-only.
 Reason why the entity was archived or unarchived.
-    [StatusChangedBy <IMicrosoftGraphIdentitySet>]: identitySet
+    [ModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
       [(Any) <Object>]: This indicates any property can be added to this object.
       [Application <IMicrosoftGraphIdentity>]: identity
         [(Any) <Object>]: This indicates any property can be added to this object.
@@ -863,6 +857,9 @@ For example, if a user changes their display name the API might show the new val
 For example, in the access reviews decisions API, this property might record the id of the principal, that is, the group, user, or application that's subject to review.
       [Device <IMicrosoftGraphIdentity>]: identity
       [User <IMicrosoftGraphIdentity>]: identity
+    [ModifiedDateTime <DateTime?>]: Read-only.
+Date and time at which the entity's archive status changed.
+    [StatusChangedBy <IMicrosoftGraphIdentitySet>]: identitySet
     [StatusChangedDateTime <DateTime?>]: Read-only.
 Date and time at which the entity's archive status changed.
   [Buckets <IMicrosoftGraphPlannerBucket[]>]: Collection of buckets in the plan.
@@ -1214,27 +1211,5 @@ Title of the plan.
 
 ## RELATED LINKS
 
-- [New-MgBetaPlannerRoster](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/new-mgbetaplannerroster)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/planner-post-rosters?view=graph-rest-beta)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/new-mgbetaplannerroster)
+- [](https://learn.microsoft.com/graph/api/planner-post-rosters?view=graph-rest-beta)
