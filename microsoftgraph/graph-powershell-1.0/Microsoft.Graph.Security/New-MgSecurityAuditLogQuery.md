@@ -60,42 +60,6 @@ Create a new auditLogQuery object.
 | Delegated (personal Microsoft account) | Not supported |
 | Application | AuditLogsQuery-Entra.Read.All, AuditLogsQuery-CRM.Read.All, AuditLogsQuery-Endpoint.Read.All, AuditLogsQuery-Exchange.Read.All, AuditLogsQuery-OneDrive.Read.All, AuditLogsQuery-SharePoint.Read.All, AuditLogsQuery.Read.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Security
-
-$params = @{
-	"@odata.type" = "#microsoft.graph.security.auditLogQuery"
-	displayName = "String"
-	filterStartDateTime = [System.DateTime]::Parse("String (timestamp)")
-	filterEndDateTime = [System.DateTime]::Parse("String (timestamp)")
-	recordTypeFilters = @(
-	"String"
-)
-keywordFilter = "String"
-serviceFilter = "String"
-operationFilters = @(
-"String"
-)
-userPrincipalNameFilters = @(
-"String"
-)
-ipAddressFilters = @(
-"String"
-)
-objectIdFilters = @(
-"String"
-)
-administrativeUnitIdFilters = @(
-"String"
-)
-status = "String"
-}
-
-New-MgSecurityAuditLogQuery -BodyParameter $params
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -741,6 +705,7 @@ Read-only.
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.security/new-mgsecurityauditlogquery)
 - [](https://learn.microsoft.com/graph/api/security-auditcoreroot-post-auditlogqueries?view=graph-rest-1.0)
+
 
 
 

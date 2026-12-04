@@ -61,32 +61,6 @@ This API enables scenarios and use cases such as SOAR integration, playbooks, an
 For more information read email remediation, trigger action and track actions.
 If there is false positives admins can take move to inbox action.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Security
-
-$params = @{
-	displayName = "Clean up Phish email"
-	description = "Delete email"
-	severity = "medium"
-	action = "softDelete"
-	remediateSendersCopy = "false"
-	analyzedEmails = @(
-		@{
-			networkMessageId = "73ca4154-58d8-43d0-a890-08dc18c52e6d"
-			recipientEmailAddress = "hannah.jarvis@contoso.com"
-		}
-		@{
-			networkMessageId = "73ca4154-58d8-43d0-a890-08dc18c52e6d"
-			recipientEmailAddress = "preston.morales@contoso.com"
-		}
-	)
-}
-
-Invoke-MgRemediateSecurityCollaborationAnalyzedEmail -BodyParameter $params
-
 ## PARAMETERS
 
 ### -Action
@@ -803,6 +777,7 @@ This is full URL string, including query parameters.
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.security/invoke-mgremediatesecuritycollaborationanalyzedemail)
 - [](https://learn.microsoft.com/graph/api/security-analyzedemail-remediate?view=graph-rest-1.0)
+
 
 
 
