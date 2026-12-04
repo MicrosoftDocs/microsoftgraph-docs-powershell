@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Teams-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/new-mgbetachat
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Teams
-ms.date: 09/22/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgBetaChat
 ---
@@ -1295,6 +1295,8 @@ For example, in the access reviews decisions API, this property might record the
 For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
         [DisplayName <String>]: The name of the reaction.
         [ReactionContentUrl <String>]: The hosted content URL for the custom reaction type.
+        [ReactionId <String>]: The service-issued identifier for a custom emoji reaction.
+The identifier is scoped to the tenant.
         [ReactionType <String>]: The reaction type.
 Supported values include Unicode characters, custom, and some backward-compatible reaction types, such as like, angry, sad, laugh, heart, and surprised.
         [User <IMicrosoftGraphChatMessageReactionIdentitySet>]: chatMessageReactionIdentitySet
@@ -1727,6 +1729,8 @@ For example, in the access reviews decisions API, this property might record the
 For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
       [DisplayName <String>]: The name of the reaction.
       [ReactionContentUrl <String>]: The hosted content URL for the custom reaction type.
+      [ReactionId <String>]: The service-issued identifier for a custom emoji reaction.
+The identifier is scoped to the tenant.
       [ReactionType <String>]: The reaction type.
 Supported values include Unicode characters, custom, and some backward-compatible reaction types, such as like, angry, sad, laugh, heart, and surprised.
       [User <IMicrosoftGraphChatMessageReactionIdentitySet>]: chatMessageReactionIdentitySet
@@ -1937,6 +1941,8 @@ For example, in the access reviews decisions API, this property might record the
 For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
         [DisplayName <String>]: The name of the reaction.
         [ReactionContentUrl <String>]: The hosted content URL for the custom reaction type.
+        [ReactionId <String>]: The service-issued identifier for a custom emoji reaction.
+The identifier is scoped to the tenant.
         [ReactionType <String>]: The reaction type.
 Supported values include Unicode characters, custom, and some backward-compatible reaction types, such as like, angry, sad, laugh, heart, and surprised.
         [User <IMicrosoftGraphChatMessageReactionIdentitySet>]: chatMessageReactionIdentitySet
@@ -2195,6 +2201,8 @@ For example, in the access reviews decisions API, this property might record the
 For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
       [DisplayName <String>]: The name of the reaction.
       [ReactionContentUrl <String>]: The hosted content URL for the custom reaction type.
+      [ReactionId <String>]: The service-issued identifier for a custom emoji reaction.
+The identifier is scoped to the tenant.
       [ReactionType <String>]: The reaction type.
 Supported values include Unicode characters, custom, and some backward-compatible reaction types, such as like, angry, sad, laugh, heart, and surprised.
       [User <IMicrosoftGraphChatMessageReactionIdentitySet>]: chatMessageReactionIdentitySet
