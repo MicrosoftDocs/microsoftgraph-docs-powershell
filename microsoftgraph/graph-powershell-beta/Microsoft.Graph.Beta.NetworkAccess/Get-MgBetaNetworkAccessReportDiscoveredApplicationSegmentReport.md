@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.NetworkAccess-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.networkaccess/get-mgbetanetworkaccessreportdiscoveredapplicationsegmentreport
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.NetworkAccess
-ms.date: 08/07/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Get-MgBetaNetworkAccessReportDiscoveredApplicationSegmentReport
 ---
@@ -21,21 +21,22 @@ Returns a collection of discovered application segments based on aggregated traf
 
 ```
 Get-MgBetaNetworkAccessReportDiscoveredApplicationSegmentReport -EndDateTime <datetime>
- -StartDateTime <datetime> [-Count] [-Filter <string>] [-Search <string>] [-Skip <int>] [-Top <int>]
- [-UserId <string>] [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
- [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
- [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials]
+ -StartDateTime <datetime> [-Count] [-Filter <string>] [-GroupingId <string>] [-Search <string>]
+ [-Skip <int>] [-Top <int>] [-UserId <string>] [-ResponseHeadersVariable <string>] [-Break]
+ [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
+ [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
+ [-ProxyUseDefaultCredentials]
 ```
 
 ### GetViaIdentity
 
 ```
 Get-MgBetaNetworkAccessReportDiscoveredApplicationSegmentReport
- -InputObject <INetworkAccessIdentity> [-Count] [-Filter <string>] [-Search <string>] [-Skip <int>]
- [-Top <int>] [-UserId <string>] [-ResponseHeadersVariable <string>] [-Break]
- [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
- [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials]
+ -InputObject <INetworkAccessIdentity> [-Count] [-Filter <string>] [-GroupingId <string>]
+ [-Search <string>] [-Skip <int>] [-Top <int>] [-UserId <string>]
+ [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
+ [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
+ [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials]
 ```
 
 ## ALIASES
@@ -128,6 +129,27 @@ HelpMessage: ''
 ### -Filter
 
 Filter items by property values
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -GroupingId
+
+Usage: groupingId='@groupingId'
 
 ```yaml
 Type: System.String
