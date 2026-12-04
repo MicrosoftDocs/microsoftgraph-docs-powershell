@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Education
-Module Guid: b0687821-90f6-40e1-876e-ee57116a458f
+Module Guid: 6aefffba-2ebf-48c0-8879-bad3b4a6faa5
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.education/?view=graph-powershell-1.0
 Help Version: 1.0.0.0
 Locale: en-US
