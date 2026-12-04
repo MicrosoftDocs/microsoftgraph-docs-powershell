@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.CrossDeviceExperiences-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.crossdeviceexperiences/invoke-mgbetaprovisionuserdevice
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.CrossDeviceExperiences
-ms.date: 09/22/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Invoke-MgBetaProvisionUserDevice
 ---
@@ -13,7 +13,12 @@ title: Invoke-MgBetaProvisionUserDevice
 
 ## SYNOPSIS
 
-Invoke action provision
+Provision a device on behalf of an approved Virtual Desktop Infrastructure (VDI) provider.
+This action wraps the Zero Touch Deployment (ZTD) protocol to create a device in a pending state in the customer's directory.
+The device can't be used for authentication until it completes its registration.
+The created device is stamped with a system label that identifies the approved VDI provider.
+Only VDI applications on Microsoft's approved list of VDI providers can successfully call this action.
+Calls from other applications are blocked even when the application is granted the required permission.
 
 ## SYNTAX
 
@@ -63,7 +68,12 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Invoke action provision
+Provision a device on behalf of an approved Virtual Desktop Infrastructure (VDI) provider.
+This action wraps the Zero Touch Deployment (ZTD) protocol to create a device in a pending state in the customer's directory.
+The device can't be used for authentication until it completes its registration.
+The created device is stamped with a system label that identifies the approved VDI provider.
+Only VDI applications on Microsoft's approved list of VDI providers can successfully call this action.
+Calls from other applications are blocked even when the application is granted the required permission.
 
 ## PARAMETERS
 
@@ -470,6 +480,7 @@ INPUTOBJECT `<ICrossDeviceExperiencesIdentity>`: Identity Parameter
 ## RELATED LINKS
 
 - [Invoke-MgBetaProvisionUserDevice](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.crossdeviceexperiences/invoke-mgbetaprovisionuserdevice)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/device-provision?view=graph-rest-beta)
 
 
 
