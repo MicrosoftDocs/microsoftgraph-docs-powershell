@@ -86,22 +86,6 @@ After creating the attachment, use Upload attachment content.
 | Delegated (personal Microsoft account) | Not supported |
 | Application | CaseManagement.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Beta.Security
-
-$params = @{
-	"@odata.type" = "#microsoft.graph.security.caseManagement.attachment"
-	displayName = "Case MS-001 Attachment"
-	description = "Screenshot of suspicious sign-in activity"
-	fileSize = 1000
-	fileExtension = "jpeg"
-}
-
-New-MgBetaSecurityCaseManagementCaseAttachment -CaseId $caseId -BodyParameter $params
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -941,6 +925,7 @@ ORIGIN `<IMicrosoftGraphSecurityCaseManagementAttachmentOrigin>`: attachmentOrig
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecuritycasemanagementcaseattachment)
 - [](https://learn.microsoft.com/graph/api/security-casemanagement-case-post-attachments?view=graph-rest-beta)
+
 
 
 

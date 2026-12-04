@@ -52,14 +52,6 @@ Delete a case object from case management.
 | Delegated (personal Microsoft account) | Not supported |
 | Application | CaseManagement.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Beta.Security
-
-Remove-MgBetaSecurityCaseManagementCase -CaseId $caseId
-
 ## PARAMETERS
 
 ### -Break
@@ -514,6 +506,7 @@ INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/remove-mgbetasecuritycasemanagementcase)
 - [](https://learn.microsoft.com/graph/api/security-casemanagementroot-delete-cases?view=graph-rest-beta)
+
 
 
 

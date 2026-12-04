@@ -78,19 +78,6 @@ Include @odata.type with #microsoft.graph.security.caseManagement.comment in the
 | Delegated (personal Microsoft account) | Not supported |
 | Application | CaseManagement.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Beta.Security
-
-$params = @{
-	"@odata.type" = "#microsoft.graph.security.caseManagement.comment"
-	message = "This is a modified comment."
-}
-
-Update-MgBetaSecurityCaseManagementCaseActivity -CaseId $caseId -ActivityId $activityId -BodyParameter $params
-
 ## PARAMETERS
 
 ### -ActivityId
@@ -736,6 +723,7 @@ INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/update-mgbetasecuritycasemanagementcaseactivity)
 - [](https://learn.microsoft.com/graph/api/security-casemanagement-activity-update?view=graph-rest-beta)
+
 
 
 

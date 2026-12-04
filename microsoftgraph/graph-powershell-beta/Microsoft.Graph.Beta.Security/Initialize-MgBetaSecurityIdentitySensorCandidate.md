@@ -56,20 +56,6 @@ Activate Microsoft Defender for Identity sensors.
 | Delegated (personal Microsoft account) | Not supported |
 | Application | SecurityIdentitiesSensors.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Beta.Security
-
-$params = @{
-	serverIds = @(
-	"c0633ebb-8cfb-f17a-0b9e-83aa661f53a3"
-)
-}
-
-Initialize-MgBetaSecurityIdentitySensorCandidate -BodyParameter $params
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -409,6 +395,7 @@ BODYPARAMETER `<IPaths1Fs10W4SecurityIdentitiesSensorcandidatesMicrosoftGraphSec
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/initialize-mgbetasecurityidentitysensorcandidate)
 - [](https://learn.microsoft.com/graph/api/security-sensorcandidate-activate?view=graph-rest-beta)
+
 
 
 

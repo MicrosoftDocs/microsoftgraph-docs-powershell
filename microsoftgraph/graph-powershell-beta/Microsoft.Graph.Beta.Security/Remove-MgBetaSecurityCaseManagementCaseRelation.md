@@ -52,14 +52,6 @@ Delete a concrete relation from a case.
 | Delegated (personal Microsoft account) | Not supported |
 | Application | CaseManagement.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Beta.Security
-
-Remove-MgBetaSecurityCaseManagementCaseRelation -CaseId $caseId -RelationId $relationId
-
 ## PARAMETERS
 
 ### -Break
@@ -535,6 +527,7 @@ INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/remove-mgbetasecuritycasemanagementcaserelation)
 - [](https://learn.microsoft.com/graph/api/security-casemanagement-relation-delete?view=graph-rest-beta)
+
 
 
 

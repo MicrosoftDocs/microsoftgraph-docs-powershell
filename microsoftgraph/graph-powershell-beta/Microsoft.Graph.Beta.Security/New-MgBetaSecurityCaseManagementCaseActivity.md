@@ -74,19 +74,6 @@ Create a comment activity for a case.
 | Delegated (personal Microsoft account) | Not supported |
 | Application | CaseManagement.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Beta.Security
-
-$params = @{
-	"@odata.type" = "#microsoft.graph.security.caseManagement.comment"
-	message = "This is a comment for the case."
-}
-
-New-MgBetaSecurityCaseManagementCaseActivity -CaseId $caseId -BodyParameter $params
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -705,6 +692,7 @@ INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecuritycasemanagementcaseactivity)
 - [](https://learn.microsoft.com/graph/api/security-casemanagement-case-post-activities?view=graph-rest-beta)
+
 
 
 

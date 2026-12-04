@@ -82,19 +82,6 @@ Update the properties of an attachment object.
 | Delegated (personal Microsoft account) | Not supported |
 | Application | CaseManagement.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Beta.Security
-
-$params = @{
-	displayName = "Case MS-001 Attachment"
-	description = "Screenshot of suspicious sign-in activity"
-}
-
-Update-MgBetaSecurityCaseManagementCaseAttachment -CaseId $caseId -AttachmentId $attachmentId -BodyParameter $params
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -961,6 +948,7 @@ ORIGIN `<IMicrosoftGraphSecurityCaseManagementAttachmentOrigin>`: attachmentOrig
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/update-mgbetasecuritycasemanagementcaseattachment)
 - [](https://learn.microsoft.com/graph/api/security-casemanagement-attachment-update?view=graph-rest-beta)
+
 
 
 

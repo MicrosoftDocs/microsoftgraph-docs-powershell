@@ -54,14 +54,6 @@ Only comment activities support delete.
 | Delegated (personal Microsoft account) | Not supported |
 | Application | CaseManagement.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Beta.Security
-
-Remove-MgBetaSecurityCaseManagementCaseActivity -CaseId $caseId -ActivityId $activityId
-
 ## PARAMETERS
 
 ### -ActivityId
@@ -537,6 +529,7 @@ INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/remove-mgbetasecuritycasemanagementcaseactivity)
 - [](https://learn.microsoft.com/graph/api/security-casemanagement-activity-delete?view=graph-rest-beta)
+
 
 
 

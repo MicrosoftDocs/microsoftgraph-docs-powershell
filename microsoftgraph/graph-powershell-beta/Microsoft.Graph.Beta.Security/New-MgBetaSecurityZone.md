@@ -49,37 +49,6 @@ This cmdlet has the following aliases,
 Create a new zone object.
 You can create up to 1,000 zones per tenant.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Beta.Security
-
-$params = @{
-	displayName = "Production Zone"
-	description = "Zone for production environments"
-	environments = @(
-		@{
-			kind = "awsAccount"
-			id = "181994123251"
-		}
-		@{
-			kind = "awsAccount"
-			id = "326438728454"
-		}
-		@{
-			kind = "azureSubscription"
-			id = "/subscriptions/02687862-a843-4846-81f0-efe9ef244daa"
-		}
-		@{
-			kind = "gcpProject"
-			id = "69483221284"
-		}
-	)
-}
-
-New-MgBetaSecurityZone -BodyParameter $params
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -593,6 +562,7 @@ For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecurityzone)
 - [](https://learn.microsoft.com/graph/api/security-security-post-zones?view=graph-rest-beta)
+
 
 
 
