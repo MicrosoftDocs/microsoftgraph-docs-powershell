@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Security-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/update-mgbetasecurityauditlog
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Security
-ms.date: 10/02/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaSecurityAuditLog
 ---
@@ -392,7 +392,8 @@ Read-only.
     [FilterEndDateTime <DateTime?>]: The end date of the date range in the query.
     [FilterStartDateTime <DateTime?>]: The start date of the date range in the query.
     [IPAddressFilters <String[]>]: The IP address of the device that was used when the activity was logged.
-    [KeywordFilter <String>]: Free text field to search non-indexed properties of the audit log.
+    [KeywordFilter <String>]: Free text to match against the non-indexed content of each record: the workload-specific properties inside auditData, including its AppAccessContext object.
+The indexed common-schema properties, such as the operation name, aren't matched by keyword; use their own filters, such as operationFilters, for those.
     [ObjectIdFilters <String[]>]: For SharePoint and OneDrive for Business activity, the full path name of the file or folder accessed by the user.
 For Exchange admin audit logging, the name of the object that was modified by the cmdlet.
     [OperationFilters <String[]>]: The name of the user or admin activity.
@@ -435,7 +436,8 @@ Read-only.
   [FilterEndDateTime <DateTime?>]: The end date of the date range in the query.
   [FilterStartDateTime <DateTime?>]: The start date of the date range in the query.
   [IPAddressFilters <String[]>]: The IP address of the device that was used when the activity was logged.
-  [KeywordFilter <String>]: Free text field to search non-indexed properties of the audit log.
+  [KeywordFilter <String>]: Free text to match against the non-indexed content of each record: the workload-specific properties inside auditData, including its AppAccessContext object.
+The indexed common-schema properties, such as the operation name, aren't matched by keyword; use their own filters, such as operationFilters, for those.
   [ObjectIdFilters <String[]>]: For SharePoint and OneDrive for Business activity, the full path name of the file or folder accessed by the user.
 For Exchange admin audit logging, the name of the object that was modified by the cmdlet.
   [OperationFilters <String[]>]: The name of the user or admin activity.

@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Beta.Security
-Module Guid: e15dd344-fad3-4230-8543-9bb12d9ce111
+Module Guid: 59fd5434-c455-4843-8a16-dfee3178f381
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.beta.security/?view=graph-powershell-beta
 Help Version: 1.0.0.0
 Locale: en-US
@@ -334,6 +334,8 @@ Microsoft Graph PowerShell Cmdlets
 ### [Get-MgBetaSecurityHostSecurityProfileCount](Get-MgBetaSecurityHostSecurityProfileCount.md)
 
 ### [Get-MgBetaSecurityHuntingSchema](Get-MgBetaSecurityHuntingSchema.md)
+
+### [Get-MgBetaSecurityHuntingSchemaTable](Get-MgBetaSecurityHuntingSchemaTable.md)
 
 ### [Get-MgBetaSecurityIdentity](Get-MgBetaSecurityIdentity.md)
 
@@ -711,6 +713,10 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Get-MgBetaSecurityUserSecurityProfileCount](Get-MgBetaSecurityUserSecurityProfileCount.md)
 
+### [Get-MgBetaSecurityWorkbook](Get-MgBetaSecurityWorkbook.md)
+
+### [Get-MgBetaSecurityWorkbookCount](Get-MgBetaSecurityWorkbookCount.md)
+
 ### [Get-MgBetaSecurityZone](Get-MgBetaSecurityZone.md)
 
 ### [Get-MgBetaSecurityZoneAggregation](Get-MgBetaSecurityZoneAggregation.md)
@@ -994,6 +1000,8 @@ Microsoft Graph PowerShell Cmdlets
 ### [New-MgBetaSecurityTriggerTypeRetentionEventType](New-MgBetaSecurityTriggerTypeRetentionEventType.md)
 
 ### [New-MgBetaSecurityUserSecurityProfile](New-MgBetaSecurityUserSecurityProfile.md)
+
+### [New-MgBetaSecurityWorkbook](New-MgBetaSecurityWorkbook.md)
 
 ### [New-MgBetaSecurityZone](New-MgBetaSecurityZone.md)
 
@@ -1284,6 +1292,8 @@ Microsoft Graph PowerShell Cmdlets
 ### [Remove-MgBetaSecurityTriggerTypeRetentionEventType](Remove-MgBetaSecurityTriggerTypeRetentionEventType.md)
 
 ### [Remove-MgBetaSecurityUserSecurityProfile](Remove-MgBetaSecurityUserSecurityProfile.md)
+
+### [Remove-MgBetaSecurityWorkbook](Remove-MgBetaSecurityWorkbook.md)
 
 ### [Remove-MgBetaSecurityZone](Remove-MgBetaSecurityZone.md)
 
@@ -1610,6 +1620,8 @@ Microsoft Graph PowerShell Cmdlets
 ### [Update-MgBetaSecurityTriggerTypeRetentionEventType](Update-MgBetaSecurityTriggerTypeRetentionEventType.md)
 
 ### [Update-MgBetaSecurityUserSecurityProfile](Update-MgBetaSecurityUserSecurityProfile.md)
+
+### [Update-MgBetaSecurityWorkbook](Update-MgBetaSecurityWorkbook.md)
 
 ### [Update-MgBetaSecurityZone](Update-MgBetaSecurityZone.md)
 
