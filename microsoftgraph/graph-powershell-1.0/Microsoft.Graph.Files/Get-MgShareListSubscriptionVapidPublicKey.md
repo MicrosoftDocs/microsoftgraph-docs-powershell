@@ -15,6 +15,9 @@ title: Get-MgShareListSubscriptionVapidPublicKey
 
 Get the public key information required to validate push notifications according to RFC 8292 specifications.
 
+> [!NOTE]
+> To view the beta release of this cmdlet, view [Get-MgBetaShareListSubscriptionVapidPublicKey](/powershell/module/Microsoft.Graph.Beta.Files/Get-MgBetaShareListSubscriptionVapidPublicKey?view=graph-powershell-beta)
+
 ## SYNTAX
 
 ### Get (Default)
