@@ -45,6 +45,14 @@ This cmdlet has the following aliases,
 
 Apply an alternate mitigation for an impactedResource object and update its status to alternateMitigation.
 
+**Permissions**
+
+| Permission type | Permissions (from least to most privileged) |
+| --------------- | ------------------------------------------  |
+| Delegated (work or school account) | DirectoryRecommendations.ReadWrite.All,  |
+| Delegated (personal Microsoft account) | Not supported |
+| Application | DirectoryRecommendations.ReadWrite.All,  |
+
 ## EXAMPLES
 
 ### EXAMPLE 1

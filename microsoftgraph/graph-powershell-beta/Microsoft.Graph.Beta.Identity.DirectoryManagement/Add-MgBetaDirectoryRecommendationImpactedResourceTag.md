@@ -70,6 +70,14 @@ This cmdlet has the following aliases,
 Add a user-defined tag to an impactedResource object.
 To add the same tag to multiple impacted resources in a single request, use the addTag action on the impactedResources collection.
 
+**Permissions**
+
+| Permission type | Permissions (from least to most privileged) |
+| --------------- | ------------------------------------------  |
+| Delegated (work or school account) | DirectoryRecommendations.ReadWrite.All,  |
+| Delegated (personal Microsoft account) | Not supported |
+| Application | DirectoryRecommendations.ReadWrite.All,  |
+
 ## EXAMPLES
 
 ### EXAMPLE 1
