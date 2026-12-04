@@ -359,7 +359,7 @@ INPUTOBJECT `<IUsersActionsIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.users.actions/add-mgbetauserselfassponsor)
+- [Add-MgBetaUserSelfAsSponsor](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.users.actions/add-mgbetauserselfassponsor)
 
 
 
