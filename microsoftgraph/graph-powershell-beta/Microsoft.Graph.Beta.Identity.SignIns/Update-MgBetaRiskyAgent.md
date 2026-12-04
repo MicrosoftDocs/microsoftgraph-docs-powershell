@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Identity.SignIns-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.signins/update-mgbetariskyagent
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Identity.SignIns
-ms.date: 09/22/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaRiskyAgent
 ---
@@ -21,12 +21,15 @@ Update the navigation property riskyAgents in identityProtection
 
 ```
 Update-MgBetaRiskyAgent -RiskyAgentId <string> [-ResponseHeadersVariable <string>]
- [-AdditionalProperties <hashtable>] [-AgentDisplayName <string>] [-BlueprintId <string>]
- [-Id <string>] [-IdentityType <string>] [-IsDeleted] [-IsEnabled] [-IsProcessing]
- [-RiskDetail <string>] [-RiskLastModifiedDateTime <datetime>] [-RiskLevel <string>]
- [-RiskState <string>] [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
- [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-AdditionalInfo <string>] [-AdditionalProperties <hashtable>] [-AgentDisplayName <string>]
+ [-AgentPlatform <string>] [-AssociatedUserId <string>]
+ [-BlastRadiusRisk <IMicrosoftGraphBlastRadiusRisk>] [-BlueprintId <string>] [-DeviceId <string>]
+ [-ExposureRisk <IMicrosoftGraphExposureRisk>] [-Id <string>] [-IdentityType <string>] [-IsDeleted]
+ [-IsEnabled] [-IsProcessing] [-MachineId <string>] [-RiskDetail <string>]
+ [-RiskLastModifiedDateTime <datetime>] [-RiskLevel <string>] [-RiskState <string>]
+ [-RuntimeRisk <IMicrosoftGraphRuntimeRisk>] [-Sources <string[]>] [-Break] [-Headers <IDictionary>]
+ [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
+ [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
 ```
 
 ### Update
@@ -42,12 +45,15 @@ Update-MgBetaRiskyAgent -RiskyAgentId <string> -BodyParameter <IMicrosoftGraphRi
 
 ```
 Update-MgBetaRiskyAgent -InputObject <IIdentitySignInsIdentity> [-ResponseHeadersVariable <string>]
- [-AdditionalProperties <hashtable>] [-AgentDisplayName <string>] [-BlueprintId <string>]
- [-Id <string>] [-IdentityType <string>] [-IsDeleted] [-IsEnabled] [-IsProcessing]
- [-RiskDetail <string>] [-RiskLastModifiedDateTime <datetime>] [-RiskLevel <string>]
- [-RiskState <string>] [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
- [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-AdditionalInfo <string>] [-AdditionalProperties <hashtable>] [-AgentDisplayName <string>]
+ [-AgentPlatform <string>] [-AssociatedUserId <string>]
+ [-BlastRadiusRisk <IMicrosoftGraphBlastRadiusRisk>] [-BlueprintId <string>] [-DeviceId <string>]
+ [-ExposureRisk <IMicrosoftGraphExposureRisk>] [-Id <string>] [-IdentityType <string>] [-IsDeleted]
+ [-IsEnabled] [-IsProcessing] [-MachineId <string>] [-RiskDetail <string>]
+ [-RiskLastModifiedDateTime <datetime>] [-RiskLevel <string>] [-RiskState <string>]
+ [-RuntimeRisk <IMicrosoftGraphRuntimeRisk>] [-Sources <string[]>] [-Break] [-Headers <IDictionary>]
+ [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
+ [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
 ```
 
 ### UpdateViaIdentity
@@ -69,7 +75,44 @@ This cmdlet has the following aliases,
 
 Update the navigation property riskyAgents in identityProtection
 
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
+
 ## PARAMETERS
+
+### -AdditionalInfo
+
+.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: UpdateViaIdentityExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+- Name: UpdateExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
 
 ### -AdditionalProperties
 
@@ -105,6 +148,88 @@ Supports $filter (eq, startsWith).
 
 ```yaml
 Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: UpdateViaIdentityExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+- Name: UpdateExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -AgentPlatform
+
+.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: UpdateViaIdentityExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+- Name: UpdateExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -AssociatedUserId
+
+.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: UpdateViaIdentityExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+- Name: UpdateExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -BlastRadiusRisk
+
+blastRadiusRisk
+To construct, see NOTES section for BLASTRADIUSRISK properties and create a hash table.
+
+```yaml
+Type: Microsoft.Graph.Beta.PowerShell.Models.IMicrosoftGraphBlastRadiusRisk
 DefaultValue: ''
 SupportsWildcards: false
 Aliases: []
@@ -215,6 +340,61 @@ Aliases:
 - cf
 ParameterSets:
 - Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -DeviceId
+
+.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: UpdateViaIdentityExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+- Name: UpdateExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -ExposureRisk
+
+exposureRisk
+To construct, see NOTES section for EXPOSURERISK properties and create a hash table.
+
+```yaml
+Type: Microsoft.Graph.Beta.PowerShell.Models.IMicrosoftGraphExposureRisk
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: UpdateViaIdentityExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+- Name: UpdateExpanded
   Position: Named
   IsRequired: false
   ValueFromPipeline: false
@@ -432,6 +612,33 @@ Indicates whether an agent's risky state is processing in the backend.
 ```yaml
 Type: System.Management.Automation.SwitchParameter
 DefaultValue: False
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: UpdateViaIdentityExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+- Name: UpdateExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -MachineId
+
+.
+
+```yaml
+Type: System.String
+DefaultValue: ''
 SupportsWildcards: false
 Aliases: []
 ParameterSets:
@@ -675,6 +882,61 @@ AcceptedValues: []
 HelpMessage: ''
 ```
 
+### -RuntimeRisk
+
+runtimeRisk
+To construct, see NOTES section for RUNTIMERISK properties and create a hash table.
+
+```yaml
+Type: Microsoft.Graph.Beta.PowerShell.Models.IMicrosoftGraphRuntimeRisk
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: UpdateViaIdentityExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+- Name: UpdateExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -Sources
+
+.
+
+```yaml
+Type: System.String[]
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: UpdateViaIdentityExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+- Name: UpdateExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
 ### -WhatIf
 
 Runs the command in a mode that only reports what would happen without performing the actions.
@@ -731,18 +993,46 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphRiskyAgent>`: riskyAgent
+BLASTRADIUSRISK <IMicrosoftGraphBlastRadiusRisk>: blastRadiusRisk
+  [(Any) <Object>]: This indicates any property can be added to this object.
+  [RiskIndicators <String[]>]: 
+  [RiskLevel <String>]: riskLevel
+  [RiskRecommendations <IMicrosoftGraphRiskRecommendation[]>]: 
+    [DisplayName <String>]: 
+    [Severity <String>]: severity
+  [RiskUrl <String>]: 
+
+BODYPARAMETER <IMicrosoftGraphRiskyAgent>: riskyAgent
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
+  [AdditionalInfo <String>]: 
   [AgentDisplayName <String>]: Name of the agent.
  Supports $filter (eq, startsWith).
+  [AgentPlatform <String>]: 
+  [AssociatedUserId <String>]: 
+  [BlastRadiusRisk <IMicrosoftGraphBlastRadiusRisk>]: blastRadiusRisk
+    [(Any) <Object>]: This indicates any property can be added to this object.
+    [RiskIndicators <String[]>]: 
+    [RiskLevel <String>]: riskLevel
+    [RiskRecommendations <IMicrosoftGraphRiskRecommendation[]>]: 
+      [DisplayName <String>]: 
+      [Severity <String>]: severity
+    [RiskUrl <String>]: 
   [BlueprintId <String>]: The identifier of the blueprint associated with the agent.
 Nullable.
+  [DeviceId <String>]: 
+  [ExposureRisk <IMicrosoftGraphExposureRisk>]: exposureRisk
+    [(Any) <Object>]: This indicates any property can be added to this object.
+    [RiskIndicators <String[]>]: 
+    [RiskLevel <String>]: riskLevel
+    [RiskRecommendations <IMicrosoftGraphRiskRecommendation[]>]: 
+    [RiskUrl <String>]: 
   [IdentityType <String>]: agentIdentityType
   [IsDeleted <Boolean?>]: Indicates whether the agent is deleted.
   [IsEnabled <Boolean?>]: Indicates whether the agent is enabled.
   [IsProcessing <Boolean?>]: Indicates whether an agent's risky state is processing in the backend.
+  [MachineId <String>]: 
   [RiskDetail <String>]: riskDetail
   [RiskLastModifiedDateTime <DateTime?>]: The date and time that the risky agent was last updated.
 The DateTimeOffset type represents date and time information using ISO 8601 format and is always in UTC time.
@@ -750,8 +1040,27 @@ For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
  Supports $filter (eq, le, and ge).
   [RiskLevel <String>]: riskLevel
   [RiskState <String>]: riskState
+  [RuntimeRisk <IMicrosoftGraphRuntimeRisk>]: runtimeRisk
+    [(Any) <Object>]: This indicates any property can be added to this object.
+    [Alerts <IMicrosoftGraphRiskAlert[]>]: 
+      [DisplayName <String>]: 
+      [MitreTechniques <String[]>]: 
+      [ProviderAlertId <String>]: 
+      [Severity <String>]: severity
+    [RiskLevel <String>]: riskLevel
+    [RiskUrl <String>]: 
+  [Sources <String[]>]: 
 
-INPUTOBJECT `<IIdentitySignInsIdentity>`: Identity Parameter
+EXPOSURERISK <IMicrosoftGraphExposureRisk>: exposureRisk
+  [(Any) <Object>]: This indicates any property can be added to this object.
+  [RiskIndicators <String[]>]: 
+  [RiskLevel <String>]: riskLevel
+  [RiskRecommendations <IMicrosoftGraphRiskRecommendation[]>]: 
+    [DisplayName <String>]: 
+    [Severity <String>]: severity
+  [RiskUrl <String>]: 
+
+INPUTOBJECT <IIdentitySignInsIdentity>: Identity Parameter
   [ActivityBasedTimeoutPolicyId <String>]: The unique identifier of activityBasedTimeoutPolicy
   [AgentRiskDetectionId <String>]: The unique identifier of agentRiskDetection
   [AppManagementPolicyId <String>]: The unique identifier of appManagementPolicy
@@ -850,30 +1159,17 @@ INPUTOBJECT `<IIdentitySignInsIdentity>`: Identity Parameter
   [WebApplicationFirewallVerificationModelId <String>]: The unique identifier of webApplicationFirewallVerificationModel
   [WindowsHelloForBusinessAuthenticationMethodId <String>]: The unique identifier of windowsHelloForBusinessAuthenticationMethod
 
+RUNTIMERISK <IMicrosoftGraphRuntimeRisk>: runtimeRisk
+  [(Any) <Object>]: This indicates any property can be added to this object.
+  [Alerts <IMicrosoftGraphRiskAlert[]>]: 
+    [DisplayName <String>]: 
+    [MitreTechniques <String[]>]: 
+    [ProviderAlertId <String>]: 
+    [Severity <String>]: severity
+  [RiskLevel <String>]: riskLevel
+  [RiskUrl <String>]:
+
 
 ## RELATED LINKS
 
-- [Update-MgBetaRiskyAgent](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.signins/update-mgbetariskyagent)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.signins/update-mgbetariskyagent)
