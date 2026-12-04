@@ -56,16 +56,6 @@ This cmdlet has the following aliases,
 
 The list of activity logs in the tenant.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -ActivityLogBaseId
@@ -576,6 +566,7 @@ INPUTOBJECT `<IBackupRestoreIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.backuprestore/get-mgbetasolutionbackuprestoreactivitylog)
 - [](https://learn.microsoft.com/graph/api/backuprestoreroot-list-activitylogs?view=graph-rest-beta)
+
 
 
 
