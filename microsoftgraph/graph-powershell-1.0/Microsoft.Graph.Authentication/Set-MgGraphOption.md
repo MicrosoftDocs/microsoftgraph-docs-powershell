@@ -1,10 +1,10 @@
 ---
 document type: cmdlet
 external help file: Microsoft.Graph.Authentication.dll-Help.xml
-HelpUri: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.authentication/set-mgenvironment
+HelpUri: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.authentication/set-mggraphoption
 Locale: en-US
 Module Name: Microsoft.Graph.Authentication
-ms.date: 07/31/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: Set-MgGraphOption
 ---
@@ -96,4 +96,4 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## RELATED LINKS
 
-- [Online Version:](https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.authentication/set-mgenvironment)
+- [Online Version:](https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.authentication/set-mggraphoption)
