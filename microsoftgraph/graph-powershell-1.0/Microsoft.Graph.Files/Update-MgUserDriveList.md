@@ -28712,7 +28712,7 @@ For more information, see RFC 8291 Section 3.
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.files/update-mguserdrivelist)
+- [Update-MgUserDriveList](https://learn.microsoft.com/powershell/module/microsoft.graph.files/update-mguserdrivelist)
 
 
 
