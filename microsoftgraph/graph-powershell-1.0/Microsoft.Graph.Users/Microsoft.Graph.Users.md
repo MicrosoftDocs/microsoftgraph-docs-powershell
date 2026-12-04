@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Users
-Module Guid: 67468566-b81a-4ebc-b76b-55da6c15680b
+Module Guid: 29db3ed6-81cd-4026-b78e-810c1e13bf9b
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.users/?view=graph-powershell-1.0
 Help Version: 1.0.0.0
 Locale: en-US
