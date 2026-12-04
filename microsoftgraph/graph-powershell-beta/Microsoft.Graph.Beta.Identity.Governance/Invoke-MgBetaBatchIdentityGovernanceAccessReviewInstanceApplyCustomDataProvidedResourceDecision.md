@@ -76,16 +76,6 @@ NOTE: The access review instance must be in an Applying state.
 This action is part of the unified access reviews surface and is available only through the /identityGovernance/accessReviews/unified route.
 For more information, see unifiedRoot.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AccessReviewInstanceId
@@ -676,6 +666,7 @@ INPUTOBJECT `<IIdentityGovernanceIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/invoke-mgbetabatchidentitygovernanceaccessreviewinstanceapplycustomdataprovidedresourcedecision)
 - [](https://learn.microsoft.com/graph/api/accessreviewinstance-batchapplycustomdataprovidedresourcedecisions?view=graph-rest-beta)
+
 
 
 

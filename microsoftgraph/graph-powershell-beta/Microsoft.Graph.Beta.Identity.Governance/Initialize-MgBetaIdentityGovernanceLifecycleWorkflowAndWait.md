@@ -82,31 +82,6 @@ Use this action when you need immediate confirmation of workflow completion, for
 | Delegated (personal Microsoft account) | Not supported |
 | Application | LifecycleWorkflows-Workflow.Activate, LifecycleWorkflows-Workflow.ReadWrite.All, LifecycleWorkflows.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Beta.Identity.Governance
-
-$params = @{
-	subject = @{
-		"@odata.type" = "#microsoft.graph.identityGovernance.provisioningObjectWorkflowSubject"
-		id = "b74f0fae-b1f3-4c96-9bf0-d4d8a8e37cbe"
-		attributeSetEntries = @(
-			@{
-				name = "department"
-				value = "Engineering"
-			}
-			@{
-				name = "jobTitle"
-				value = "Software Engineer"
-			}
-		)
-	}
-}
-
-Initialize-MgBetaIdentityGovernanceLifecycleWorkflowAndWait -WorkflowId $workflowId -BodyParameter $params
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -621,6 +596,7 @@ INPUTOBJECT `<IIdentityGovernanceIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/initialize-mgbetaidentitygovernancelifecycleworkflowandwait)
 - [](https://learn.microsoft.com/graph/api/identitygovernance-workflow-activateandwait?view=graph-rest-beta)
+
 
 
 
