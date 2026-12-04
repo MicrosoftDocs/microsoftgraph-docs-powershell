@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Identity.Governance-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/new-mgbetaidentitygovernanceaccessreviewunifieddefinition
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Identity.Governance
-ms.date: 10/02/2026
+ms.date: 12/04/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgBetaIdentityGovernanceAccessReviewUnifiedDefinition
 ---
@@ -16,9 +16,6 @@ title: New-MgBetaIdentityGovernanceAccessReviewUnifiedDefinition
 Create a new user-centric (catalog-scope) accessReviewScheduleDefinition object through the unified route.
 With a user-centric review, a reviewer evaluates a principal's access to every group and application contained in an entitlement management catalog in a single review.
 The catalog is identified in the resourceScopes collection of the principalResourceMembershipsScope.
-
-> [!NOTE]
-> To view the v1.0 release of this cmdlet, view [New-MgIdentityGovernanceAccessReviewUnifiedDefinition](/powershell/module/Microsoft.Graph.Identity.Governance/New-MgIdentityGovernanceAccessReviewUnifiedDefinition?view=graph-powershell-1.0)
 
 ## SYNTAX
 
@@ -61,13 +58,57 @@ Create a new user-centric (catalog-scope) accessReviewScheduleDefinition object 
 With a user-centric review, a reviewer evaluates a principal's access to every group and application contained in an entitlement management catalog in a single review.
 The catalog is identified in the resourceScopes collection of the principalResourceMembershipsScope.
 
-**Permissions**
+## EXAMPLES
 
-| Permission type | Permissions (from least to most privileged) |
-| --------------- | ------------------------------------------  |
-| Delegated (work or school account) | AccessReview.ReadWrite.All,  |
-| Delegated (personal Microsoft account) | Not supported |
-| Application | AccessReview.ReadWrite.All,  |
+### EXAMPLE 1
+
+Import-Module Microsoft.Graph.Beta.Identity.Governance
+
+$params = @{
+	displayName = "Catalog access review"
+	descriptionForAdmins = "Quarterly user-centric review of catalog resources"
+	scope = @{
+		"@odata.type" = "#microsoft.graph.principalResourceMembershipsScope"
+		principalScopes = @(
+			@{
+				"@odata.type" = "#microsoft.graph.accessReviewPrincipalScope"
+				scopeType = "allUsers"
+			}
+		)
+		resourceScopes = @(
+			@{
+				"@odata.type" = "#microsoft.graph.accessReviewResourceScope"
+				resourceId = "c6010d0c-ff41-4929-9776-fa03a03dd5ac"
+				scopeType = "catalog"
+			}
+		)
+	}
+	reviewers = @(
+		@{
+			"@odata.type" = "#microsoft.graph.accessReviewReviewerScope"
+			scopeType = "manager"
+		}
+	)
+	settings = @{
+		mailNotificationsEnabled = $true
+		reminderNotificationsEnabled = $true
+		justificationRequiredOnApproval = $true
+		instanceDurationInDays = 6
+		recommendationsEnabled = $true
+		recurrence = @{
+			pattern = @{
+				type = "absoluteMonthly"
+				interval = 1
+			}
+			range = @{
+				type = "noEnd"
+				startDate = "2026-08-31"
+			}
+		}
+	}
+}
+
+New-MgBetaIdentityGovernanceAccessReviewUnifiedDefinition -BodyParameter $params
 
 ## PARAMETERS
 
@@ -778,7 +819,7 @@ Examples include MicrosoftGraph and ARM.
   [ReviewerId <String>]: 
   [ScopeType <String>]: accessReviewReviewerScopeType
 
-BODYPARAMETER `<IMicrosoftGraphAccessReviewScheduleDefinition>`: accessReviewScheduleDefinition
+BODYPARAMETER <IMicrosoftGraphAccessReviewScheduleDefinition>: accessReviewScheduleDefinition
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -1104,7 +1145,7 @@ The typical states include Initializing, NotStarted, Starting, InProgress, Compl
  Supports $select, $orderby, and $filter (eq only).
 Read-only.
 
-CREATEDBY `<IMicrosoftGraphUserIdentity>`: userIdentity
+CREATEDBY <IMicrosoftGraphUserIdentity>: userIdentity
   [(Any) <Object>]: This indicates any property can be added to this object.
   [DisplayName <String>]: The display name of the identity.
 For drive items, the display name might not always be available or up to date.
@@ -1472,7 +1513,7 @@ Examples include MicrosoftGraph and ARM.
   [ReviewerId <String>]: 
   [ScopeType <String>]: accessReviewReviewerScopeType
 
-SETTINGS `<IMicrosoftGraphAccessReviewScheduleSettings>`: accessReviewScheduleSettings
+SETTINGS <IMicrosoftGraphAccessReviewScheduleSettings>: accessReviewScheduleSettings
   [(Any) <Object>]: This indicates any property can be added to this object.
   [ApplyActions <IMicrosoftGraphAccessReviewApplyAction[]>]: Optional field.
 Describes the  actions to take once a review is complete.
@@ -1598,28 +1639,5 @@ Required.
 
 ## RELATED LINKS
 
-- [New-MgBetaIdentityGovernanceAccessReviewUnifiedDefinition](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/new-mgbetaidentitygovernanceaccessreviewunifieddefinition)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/unifiedroot-post-definitions?view=graph-rest-beta)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/new-mgbetaidentitygovernanceaccessreviewunifieddefinition)
+- [](https://learn.microsoft.com/graph/api/unifiedroot-post-definitions?view=graph-rest-beta)
