@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Devices.CorporateManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.devices.corporatemanagement/clear-mgbetausermanageddevice
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Devices.CorporateManagement
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Clear-MgBetaUserManagedDevice
 ---
@@ -14,9 +14,6 @@ title: Clear-MgBetaUserManagedDevice
 ## SYNOPSIS
 
 Wipe a device
-
-> [!NOTE]
-> To view the v1.0 release of this cmdlet, view [Clear-MgUserManagedDevice](/powershell/module/Microsoft.Graph.Devices.CorporateManagement/Clear-MgUserManagedDevice?view=graph-powershell-1.0)
 
 ## SYNTAX
 
@@ -29,6 +26,7 @@ Clear-MgBetaUserManagedDevice -ManagedDeviceId <string> -UserId <string>
  [-PersistEsimDataPlan] [-UseProtectedWipe] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Wipe
@@ -39,6 +37,7 @@ Clear-MgBetaUserManagedDevice -ManagedDeviceId <string> -UserId <string>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### WipeViaIdentityExpanded
@@ -50,6 +49,7 @@ Clear-MgBetaUserManagedDevice -InputObject <IDevicesCorporateManagementIdentity>
  [-PersistEsimDataPlan] [-UseProtectedWipe] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### WipeViaIdentity
@@ -60,6 +60,7 @@ Clear-MgBetaUserManagedDevice -InputObject <IDevicesCorporateManagementIdentity>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -70,6 +71,16 @@ This cmdlet has the following aliases,
 ## DESCRIPTION
 
 Wipe a device
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -102,7 +113,7 @@ HelpMessage: ''
 
 ### -BodyParameter
 
-
+.
 To construct, see NOTES section for BODYPARAMETER properties and create a hash table.
 
 ```yaml
@@ -264,7 +275,7 @@ HelpMessage: ''
 
 ### -KeepEnrollmentData
 
-
+.
 
 ```yaml
 Type: System.Management.Automation.SwitchParameter
@@ -291,7 +302,7 @@ HelpMessage: ''
 
 ### -KeepUserData
 
-
+.
 
 ```yaml
 Type: System.Management.Automation.SwitchParameter
@@ -318,7 +329,7 @@ HelpMessage: ''
 
 ### -MacOSUnlockCode
 
-
+.
 
 ```yaml
 Type: System.String
@@ -424,7 +435,7 @@ HelpMessage: ''
 
 ### -PersistEsimDataPlan
 
-
+.
 
 ```yaml
 Type: System.Management.Automation.SwitchParameter
@@ -536,7 +547,7 @@ HelpMessage: ''
 
 ### -UseProtectedWipe
 
-
+.
 
 ```yaml
 Type: System.Management.Automation.SwitchParameter
@@ -644,7 +655,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IPaths14R8Rr7UsersUserIdManageddevicesManageddeviceIdMicrosoftGraphWipePostRequestbodyContentApplicationJsonSchema>`: .
+BODYPARAMETER <IPaths14R8Rr7UsersUserIdManageddevicesManageddeviceIdMicrosoftGraphWipePostRequestbodyContentApplicationJsonSchema>: .
   [(Any) <Object>]: This indicates any property can be added to this object.
   [KeepEnrollmentData <Boolean?>]: 
   [KeepUserData <Boolean?>]: 
@@ -657,7 +668,7 @@ The ObliterationBehavior value defines the device's fallback behavior.
   [PersistEsimDataPlan <Boolean?>]: 
   [UseProtectedWipe <Boolean?>]: 
 
-INPUTOBJECT `<IDevicesCorporateManagementIdentity>`: Identity Parameter
+INPUTOBJECT <IDevicesCorporateManagementIdentity>: Identity Parameter
   [AndroidManagedAppProtectionId <String>]: The unique identifier of androidManagedAppProtection
   [AppLogCollectionRequestId <String>]: The unique identifier of appLogCollectionRequest
   [AssignmentFilterEvaluationStatusDetailsId <String>]: The unique identifier of assignmentFilterEvaluationStatusDetails
@@ -735,27 +746,4 @@ INPUTOBJECT `<IDevicesCorporateManagementIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [Clear-MgBetaUserManagedDevice](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.devices.corporatemanagement/clear-mgbetausermanageddevice)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.devices.corporatemanagement/clear-mgbetausermanageddevice)
