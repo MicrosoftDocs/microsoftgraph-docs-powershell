@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.CloudCommunications-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.cloudcommunications/invoke-mgbetareportcommunicationcallparticipantsyntheticmedium
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.CloudCommunications
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Invoke-MgBetaReportCommunicationCallParticipantSyntheticMedium
 ---
@@ -37,6 +37,7 @@ Invoke-MgBetaReportCommunicationCallParticipantSyntheticMedium -CallId <string>
  [-OverallConfidence <double>] [-Severity <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Report
@@ -48,6 +49,7 @@ Invoke-MgBetaReportCommunicationCallParticipantSyntheticMedium -CallId <string>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### ReportViaIdentityExpanded
@@ -61,6 +63,7 @@ Invoke-MgBetaReportCommunicationCallParticipantSyntheticMedium
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### ReportViaIdentity
@@ -72,6 +75,7 @@ Invoke-MgBetaReportCommunicationCallParticipantSyntheticMedium
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -92,6 +96,16 @@ Third-party bots can invoke this action only when the meeting tenant administrat
 The detection bot must be admitted to the call before it can call this action.
 For more information about registering a calling bot and joining calls, see Calls and online meetings.
 The bot obtains the call ID and participant ID from the call roster and subsequent participant roster update notifications, and uses the call's id as {call-id} and the participant's id as {participant-id} in the request URL.
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -124,7 +138,7 @@ HelpMessage: ''
 
 ### -BodyParameter
 
-
+.
 To construct, see NOTES section for BODYPARAMETER properties and create a hash table.
 
 ```yaml
@@ -250,7 +264,7 @@ HelpMessage: ''
 
 ### -DetectionDateTime
 
-
+.
 
 ```yaml
 Type: System.DateTime
@@ -277,7 +291,7 @@ HelpMessage: ''
 
 ### -Detections
 
-
+.
 To construct, see NOTES section for DETECTIONS properties and create a hash table.
 
 ```yaml
@@ -368,7 +382,7 @@ HelpMessage: ''
 
 ### -Id
 
-
+.
 
 ```yaml
 Type: System.String
@@ -423,7 +437,7 @@ HelpMessage: ''
 
 ### -IsMalicious
 
-
+.
 
 ```yaml
 Type: System.Management.Automation.SwitchParameter
@@ -450,7 +464,7 @@ HelpMessage: ''
 
 ### -OverallConfidence
 
-
+.
 
 ```yaml
 Type: System.Double
@@ -691,7 +705,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IPathsTgjglmCommunicationsCallsCallIdParticipantsParticipantIdMicrosoftGraphReportsyntheticmediaPostRequestbodyContentApplicationJsonSchema>`: .
+BODYPARAMETER <IPathsTgjglmCommunicationsCallsCallIdParticipantsParticipantIdMicrosoftGraphReportsyntheticmediaPostRequestbodyContentApplicationJsonSchema>: .
   [(Any) <Object>]: This indicates any property can be added to this object.
   [ContentMetadata <IMicrosoftGraphMediaMetadata>]: mediaMetadata
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -741,7 +755,7 @@ Set to 0 for recorded or offline analysis, where a stream-relative time base doe
   [OverallConfidence <Double?>]: 
   [Severity <String>]: detectionSeverity
 
-CONTENTMETADATA `<IMicrosoftGraphMediaMetadata>`: mediaMetadata
+CONTENTMETADATA <IMicrosoftGraphMediaMetadata>: mediaMetadata
   [(Any) <Object>]: This indicates any property can be added to this object.
   [AudioMetadata <IMicrosoftGraphAudioMetadata>]: audioMetadata
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -785,7 +799,7 @@ Applies only to video analysis; pass an empty array for audio-only segments.
     [StartTimeSec <Int32?>]: Start time of the segment, in seconds from the start of the analyzed live stream.
 Set to 0 for recorded or offline analysis, where a stream-relative time base doesn't apply.
 
-INPUTOBJECT `<ICloudCommunicationsIdentity>`: Identity Parameter
+INPUTOBJECT <ICloudCommunicationsIdentity>: Identity Parameter
   [AdhocCallId <String>]: The unique identifier of adhocCall
   [AttendanceRecordId <String>]: The unique identifier of attendanceRecord
   [AudioRoutingGroupId <String>]: The unique identifier of audioRoutingGroup
@@ -815,28 +829,5 @@ INPUTOBJECT `<ICloudCommunicationsIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [Invoke-MgBetaReportCommunicationCallParticipantSyntheticMedium](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.cloudcommunications/invoke-mgbetareportcommunicationcallparticipantsyntheticmedium)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/participant-reportsyntheticmedia?view=graph-rest-beta)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.cloudcommunications/invoke-mgbetareportcommunicationcallparticipantsyntheticmedium)
+- [](https://learn.microsoft.com/graph/api/participant-reportsyntheticmedia?view=graph-rest-beta)
