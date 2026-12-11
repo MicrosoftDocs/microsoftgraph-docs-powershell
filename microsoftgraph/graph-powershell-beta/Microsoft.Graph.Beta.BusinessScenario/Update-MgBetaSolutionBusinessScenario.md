@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.BusinessScenario-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.businessscenario/update-mgbetasolutionbusinessscenario
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.BusinessScenario
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaSolutionBusinessScenario
 ---
@@ -27,7 +27,7 @@ Update-MgBetaSolutionBusinessScenario -BusinessScenarioId <string>
  [-OwnerAppIds <string[]>] [-Planner <IMicrosoftGraphBusinessScenarioPlanner>]
  [-UniqueName <string>] [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Update
@@ -37,7 +37,7 @@ Update-MgBetaSolutionBusinessScenario -BusinessScenarioId <string>
  -BodyParameter <IMicrosoftGraphBusinessScenario> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### UpdateViaIdentityExpanded
@@ -50,7 +50,7 @@ Update-MgBetaSolutionBusinessScenario -InputObject <IBusinessScenarioIdentity>
  [-OwnerAppIds <string[]>] [-Planner <IMicrosoftGraphBusinessScenarioPlanner>]
  [-UniqueName <string>] [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### UpdateViaIdentity
@@ -60,7 +60,7 @@ Update-MgBetaSolutionBusinessScenario -InputObject <IBusinessScenarioIdentity>
  -BodyParameter <IMicrosoftGraphBusinessScenario> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -72,18 +72,9 @@ This cmdlet has the following aliases,
 
 Update the properties of a businessScenario object.
 
-**Permissions**
-
-| Permission type | Permissions (from least to most privileged) |
-| --------------- | ------------------------------------------  |
-| Delegated (work or school account) | BusinessScenarioConfig.ReadWrite.OwnedBy, BusinessScenarioConfig.ReadWrite.All,  |
-| Delegated (personal Microsoft account) | Not supported |
-| Application | BusinessScenarioConfig.ReadWrite.OwnedBy,  |
-
 ## EXAMPLES
-### Example 1: Code snippet
 
-```powershell
+### EXAMPLE 1
 
 Import-Module Microsoft.Graph.Beta.BusinessScenario
 
@@ -95,10 +86,6 @@ $params = @{
 }
 
 Update-MgBetaSolutionBusinessScenario -BusinessScenarioId $businessScenarioId -BodyParameter $params
-
-```
-This example shows how to use the Update-MgBetaSolutionBusinessScenario Cmdlet.
-
 
 ## PARAMETERS
 
@@ -712,7 +699,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphBusinessScenario>`: businessScenario
+BODYPARAMETER <IMicrosoftGraphBusinessScenario>: businessScenario
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -819,8 +806,13 @@ Accepted values are allow and block.
         [(Any) <Object>]: This indicates any property can be added to this object.
       [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
         [(Any) <Object>]: This indicates any property can be added to this object.
+        [IsArchived <Boolean?>]: Read-only.
+Indicates whether the entity is archived.
         [Justification <String>]: Read-only.
 Reason why the entity was archived or unarchived.
+        [ModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+        [ModifiedDateTime <DateTime?>]: Read-only.
+Date and time at which the entity's archive status changed.
         [StatusChangedBy <IMicrosoftGraphIdentitySet>]: identitySet
         [StatusChangedDateTime <DateTime?>]: Read-only.
 Date and time at which the entity's archive status changed.
@@ -1051,7 +1043,7 @@ Optional.
 To avoid conflicts, the recommended value for the unique name is a reverse domain name format, owned by the author of the scenario.
 For example, a scenario authored by Contoso.com would have a unique name that starts with com.contoso.
 
-CREATEDBY `<IMicrosoftGraphIdentitySet>`: identitySet
+CREATEDBY <IMicrosoftGraphIdentitySet>: identitySet
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Application <IMicrosoftGraphIdentity>]: identity
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -1063,14 +1055,14 @@ For example, in the access reviews decisions API, this property might record the
   [Device <IMicrosoftGraphIdentity>]: identity
   [User <IMicrosoftGraphIdentity>]: identity
 
-INPUTOBJECT `<IBusinessScenarioIdentity>`: Identity Parameter
+INPUTOBJECT <IBusinessScenarioIdentity>: Identity Parameter
   [BusinessScenarioId <String>]: The unique identifier of businessScenario
   [BusinessScenarioTaskId <String>]: The unique identifier of businessScenarioTask
   [PlannerPlanConfigurationLocalizationId <String>]: The unique identifier of plannerPlanConfigurationLocalization
   [PlannerTaskChatMessageId <String>]: The unique identifier of plannerTaskChatMessage
   [UniqueName <String>]: Alternate key of businessScenario
 
-LASTMODIFIEDBY `<IMicrosoftGraphIdentitySet>`: identitySet
+LASTMODIFIEDBY <IMicrosoftGraphIdentitySet>: identitySet
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Application <IMicrosoftGraphIdentity>]: identity
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -1082,7 +1074,7 @@ For example, in the access reviews decisions API, this property might record the
   [Device <IMicrosoftGraphIdentity>]: identity
   [User <IMicrosoftGraphIdentity>]: identity
 
-PLANNER `<IMicrosoftGraphBusinessScenarioPlanner>`: businessScenarioPlanner
+PLANNER <IMicrosoftGraphBusinessScenarioPlanner>: businessScenarioPlanner
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -1175,8 +1167,13 @@ Accepted values are allow and block.
       [(Any) <Object>]: This indicates any property can be added to this object.
     [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
       [(Any) <Object>]: This indicates any property can be added to this object.
+      [IsArchived <Boolean?>]: Read-only.
+Indicates whether the entity is archived.
       [Justification <String>]: Read-only.
 Reason why the entity was archived or unarchived.
+      [ModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+      [ModifiedDateTime <DateTime?>]: Read-only.
+Date and time at which the entity's archive status changed.
       [StatusChangedBy <IMicrosoftGraphIdentitySet>]: identitySet
       [StatusChangedDateTime <DateTime?>]: Read-only.
 Date and time at which the entity's archive status changed.
@@ -1407,27 +1404,5 @@ Optional.
 
 ## RELATED LINKS
 
-- [Update-MgBetaSolutionBusinessScenario](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.businessscenario/update-mgbetasolutionbusinessscenario)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/businessscenario-update?view=graph-rest-beta)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.businessscenario/update-mgbetasolutionbusinessscenario)
+- [](https://learn.microsoft.com/graph/api/businessscenario-update?view=graph-rest-beta)
