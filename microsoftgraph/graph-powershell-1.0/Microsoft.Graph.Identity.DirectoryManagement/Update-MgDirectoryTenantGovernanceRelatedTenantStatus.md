@@ -15,6 +15,9 @@ title: Update-MgDirectoryTenantGovernanceRelatedTenantStatus
 
 Invoke function refreshStatus
 
+> [!NOTE]
+> To view the beta release of this cmdlet, view [Update-MgBetaDirectoryTenantGovernanceRelatedTenantStatus](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/Update-MgBetaDirectoryTenantGovernanceRelatedTenantStatus?view=graph-powershell-beta)
+
 ## SYNTAX
 
 ### Refresh (Default)

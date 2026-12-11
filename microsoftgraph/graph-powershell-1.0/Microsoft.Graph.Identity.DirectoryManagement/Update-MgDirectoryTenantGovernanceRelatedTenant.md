@@ -16,6 +16,9 @@ title: Update-MgDirectoryTenantGovernanceRelatedTenant
 Refresh the list of related tenants.
 The list is also automatically refreshed daily.
 
+> [!NOTE]
+> To view the beta release of this cmdlet, view [Update-MgBetaDirectoryTenantGovernanceRelatedTenant](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/Update-MgBetaDirectoryTenantGovernanceRelatedTenant?view=graph-powershell-beta)
+
 ## SYNTAX
 
 ### Refresh (Default)

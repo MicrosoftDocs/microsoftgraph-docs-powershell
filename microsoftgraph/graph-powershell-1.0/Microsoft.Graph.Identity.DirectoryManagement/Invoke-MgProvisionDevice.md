@@ -20,6 +20,9 @@ The created device is stamped with a system label that identifies the approved V
 Only VDI applications on Microsoft's approved list of VDI providers can successfully call this action.
 Calls from other applications are blocked even when the application is granted the required permission.
 
+> [!NOTE]
+> To view the beta release of this cmdlet, view [Invoke-MgBetaProvisionDevice](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/Invoke-MgBetaProvisionDevice?view=graph-powershell-beta)
+
 ## SYNTAX
 
 ### ProvisionExpanded (Default)

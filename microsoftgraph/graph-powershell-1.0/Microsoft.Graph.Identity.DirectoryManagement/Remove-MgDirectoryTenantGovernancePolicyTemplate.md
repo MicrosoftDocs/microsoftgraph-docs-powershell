@@ -16,6 +16,9 @@ title: Remove-MgDirectoryTenantGovernancePolicyTemplate
 Delete a tenantGovernancePolicyTemplate object.
 You can't delete the default template or templates currently used by active relationships.
 
+> [!NOTE]
+> To view the beta release of this cmdlet, view [Remove-MgBetaDirectoryTenantGovernancePolicyTemplate](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/Remove-MgBetaDirectoryTenantGovernancePolicyTemplate?view=graph-powershell-beta)
+
 ## SYNTAX
 
 ### Delete (Default)
