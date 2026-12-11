@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Teams-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.teams/start-mgteamworkdeletedteamchannelmigration
 Locale: en-US
 Module Name: Microsoft.Graph.Teams
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Start-MgTeamworkDeletedTeamChannelMigration
 ---
@@ -21,9 +21,6 @@ The provided timestamp must be older than the current createdDateTime for a chan
 The provided timestamp is used to replace the existing createdDateTime of the channel.
 This API supportes the following channel types.
 
-> [!NOTE]
-> To view the beta release of this cmdlet, view [Start-MgBetaTeamworkDeletedTeamChannelMigration](/powershell/module/Microsoft.Graph.Beta.Teams/Start-MgBetaTeamworkDeletedTeamChannelMigration?view=graph-powershell-beta)
-
 ## SYNTAX
 
 ### StartExpanded (Default)
@@ -34,6 +31,7 @@ Start-MgTeamworkDeletedTeamChannelMigration -ChannelId <string> -DeletedTeamId <
  [-ConversationCreationDateTime <datetime>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Start
@@ -44,6 +42,7 @@ Start-MgTeamworkDeletedTeamChannelMigration -ChannelId <string> -DeletedTeamId <
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### StartViaIdentityExpanded
@@ -54,6 +53,7 @@ Start-MgTeamworkDeletedTeamChannelMigration -InputObject <ITeamsIdentity>
  [-ConversationCreationDateTime <datetime>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### StartViaIdentity
@@ -64,6 +64,7 @@ Start-MgTeamworkDeletedTeamChannelMigration -InputObject <ITeamsIdentity>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -80,6 +81,16 @@ Users are also allowed to define a minimum timestamp for content to be migrated,
 The provided timestamp must be older than the current createdDateTime for a channel.
 The provided timestamp is used to replace the existing createdDateTime of the channel.
 This API supportes the following channel types.
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -112,7 +123,7 @@ HelpMessage: ''
 
 ### -BodyParameter
 
-
+.
 To construct, see NOTES section for BODYPARAMETER properties and create a hash table.
 
 ```yaml
@@ -210,7 +221,7 @@ HelpMessage: ''
 
 ### -ConversationCreationDateTime
 
-
+.
 
 ```yaml
 Type: System.DateTime
@@ -515,11 +526,11 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IPaths1Jk5B0XTeamworkDeletedteamsDeletedteamIdChannelsChannelIdMicrosoftGraphStartmigrationPostRequestbodyContentApplicationJsonSchema>`: .
+BODYPARAMETER <IPaths1Jk5B0XTeamworkDeletedteamsDeletedteamIdChannelsChannelIdMicrosoftGraphStartmigrationPostRequestbodyContentApplicationJsonSchema>: .
   [(Any) <Object>]: This indicates any property can be added to this object.
   [ConversationCreationDateTime <DateTime?>]: 
 
-INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
+INPUTOBJECT <ITeamsIdentity>: Identity Parameter
   [AssociatedTeamInfoId <String>]: The unique identifier of associatedTeamInfo
   [ChannelId <String>]: The unique identifier of channel
   [ChatId <String>]: The unique identifier of chat
@@ -560,28 +571,5 @@ INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [Start-MgTeamworkDeletedTeamChannelMigration](https://learn.microsoft.com/powershell/module/microsoft.graph.teams/start-mgteamworkdeletedteamchannelmigration)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/channel-startmigration?view=graph-rest-1.0)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.teams/start-mgteamworkdeletedteamchannelmigration)
+- [](https://learn.microsoft.com/graph/api/channel-startmigration?view=graph-rest-1.0)

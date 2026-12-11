@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Teams-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.teams/start-mgteamchannelmigration
 Locale: en-US
 Module Name: Microsoft.Graph.Teams
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Start-MgTeamChannelMigration
 ---
@@ -21,9 +21,6 @@ The provided timestamp must be older than the current createdDateTime for a chan
 The provided timestamp is used to replace the existing createdDateTime of the channel.
 This API supportes the following channel types.
 
-> [!NOTE]
-> To view the beta release of this cmdlet, view [Start-MgBetaTeamChannelMigration](/powershell/module/Microsoft.Graph.Beta.Teams/Start-MgBetaTeamChannelMigration?view=graph-powershell-beta)
-
 ## SYNTAX
 
 ### StartExpanded (Default)
@@ -34,6 +31,7 @@ Start-MgTeamChannelMigration -ChannelId <string> -TeamId <string>
  [-ConversationCreationDateTime <datetime>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Start
@@ -44,6 +42,7 @@ Start-MgTeamChannelMigration -ChannelId <string> -TeamId <string>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### StartViaIdentityExpanded
@@ -54,6 +53,7 @@ Start-MgTeamChannelMigration -InputObject <ITeamsIdentity> [-ResponseHeadersVari
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### StartViaIdentity
@@ -64,6 +64,7 @@ Start-MgTeamChannelMigration -InputObject <ITeamsIdentity>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -82,28 +83,18 @@ The provided timestamp is used to replace the existing createdDateTime of the ch
 This API supportes the following channel types.
 
 ## EXAMPLES
-### Example 1: Start the migration on an existing channel with a specific timestamp
 
-```powershell
-
-Import-Module Microsoft.Graph.Teams
-
-Start-MgTeamChannelMigration -TeamId $teamId -ChannelId $channelId
-
-```
-This example will start the migration on an existing channel with a specific timestamp
-
-### Example 2: Start the migration when a channel is already in migration mode
-
-```powershell
+### EXAMPLE 1
 
 Import-Module Microsoft.Graph.Teams
 
 Start-MgTeamChannelMigration -TeamId $teamId -ChannelId $channelId
 
-```
-This example will start the migration when a channel is already in migration mode
+### EXAMPLE 2
 
+Import-Module Microsoft.Graph.Teams
+
+Start-MgTeamChannelMigration -TeamId $teamId -ChannelId $channelId
 
 ## PARAMETERS
 
@@ -136,7 +127,7 @@ HelpMessage: ''
 
 ### -BodyParameter
 
-
+.
 To construct, see NOTES section for BODYPARAMETER properties and create a hash table.
 
 ```yaml
@@ -234,7 +225,7 @@ HelpMessage: ''
 
 ### -ConversationCreationDateTime
 
-
+.
 
 ```yaml
 Type: System.DateTime
@@ -539,11 +530,11 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IPaths1WttybcTeamsTeamIdChannelsChannelIdMicrosoftGraphStartmigrationPostRequestbodyContentApplicationJsonSchema>`: .
+BODYPARAMETER <IPaths1WttybcTeamsTeamIdChannelsChannelIdMicrosoftGraphStartmigrationPostRequestbodyContentApplicationJsonSchema>: .
   [(Any) <Object>]: This indicates any property can be added to this object.
   [ConversationCreationDateTime <DateTime?>]: 
 
-INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
+INPUTOBJECT <ITeamsIdentity>: Identity Parameter
   [AssociatedTeamInfoId <String>]: The unique identifier of associatedTeamInfo
   [ChannelId <String>]: The unique identifier of channel
   [ChatId <String>]: The unique identifier of chat
@@ -584,27 +575,5 @@ INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [Start-MgTeamChannelMigration](https://learn.microsoft.com/powershell/module/microsoft.graph.teams/start-mgteamchannelmigration)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/channel-startmigration?view=graph-rest-1.0)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.teams/start-mgteamchannelmigration)
+- [](https://learn.microsoft.com/graph/api/channel-startmigration?view=graph-rest-1.0)

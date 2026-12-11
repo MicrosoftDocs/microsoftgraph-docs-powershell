@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Teams-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.teams/start-mggroupteamscheduletimecardbreak
 Locale: en-US
 Module Name: Microsoft.Graph.Teams
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Start-MgGroupTeamScheduleTimeCardBreak
 ---
@@ -14,9 +14,6 @@ title: Start-MgGroupTeamScheduleTimeCardBreak
 ## SYNOPSIS
 
 Invoke action startBreak
-
-> [!NOTE]
-> To view the beta release of this cmdlet, view [Start-MgBetaGroupTeamScheduleTimeCardBreak](/powershell/module/Microsoft.Graph.Beta.Teams/Start-MgBetaGroupTeamScheduleTimeCardBreak?view=graph-powershell-beta)
 
 ## SYNTAX
 
@@ -28,6 +25,7 @@ Start-MgGroupTeamScheduleTimeCardBreak -GroupId <string> -TimeCardId <string>
  [-Notes <IMicrosoftGraphItemBody>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Start
@@ -38,6 +36,7 @@ Start-MgGroupTeamScheduleTimeCardBreak -GroupId <string> -TimeCardId <string>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### StartViaIdentityExpanded
@@ -48,6 +47,7 @@ Start-MgGroupTeamScheduleTimeCardBreak -InputObject <ITeamsIdentity>
  [-Notes <IMicrosoftGraphItemBody>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### StartViaIdentity
@@ -58,6 +58,7 @@ Start-MgGroupTeamScheduleTimeCardBreak -InputObject <ITeamsIdentity>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -68,6 +69,16 @@ This cmdlet has the following aliases,
 ## DESCRIPTION
 
 Invoke action startBreak
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -100,7 +111,7 @@ HelpMessage: ''
 
 ### -BodyParameter
 
-
+.
 To construct, see NOTES section for BODYPARAMETER properties and create a hash table.
 
 ```yaml
@@ -289,7 +300,7 @@ HelpMessage: ''
 
 ### -IsAtApprovedLocation
 
-
+.
 
 ```yaml
 Type: System.Management.Automation.SwitchParameter
@@ -510,7 +521,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IPaths1Qw8GlwGroupsGroupIdTeamScheduleTimecardsTimecardIdMicrosoftGraphStartbreakPostRequestbodyContentApplicationJsonSchema>`: .
+BODYPARAMETER <IPaths1Qw8GlwGroupsGroupIdTeamScheduleTimecardsTimecardIdMicrosoftGraphStartbreakPostRequestbodyContentApplicationJsonSchema>: .
   [(Any) <Object>]: This indicates any property can be added to this object.
   [IsAtApprovedLocation <Boolean?>]: 
   [Notes <IMicrosoftGraphItemBody>]: itemBody
@@ -518,7 +529,7 @@ BODYPARAMETER `<IPaths1Qw8GlwGroupsGroupIdTeamScheduleTimecardsTimecardIdMicroso
     [Content <String>]: The content of the item.
     [ContentType <String>]: bodyType
 
-INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
+INPUTOBJECT <ITeamsIdentity>: Identity Parameter
   [AssociatedTeamInfoId <String>]: The unique identifier of associatedTeamInfo
   [ChannelId <String>]: The unique identifier of channel
   [ChatId <String>]: The unique identifier of chat
@@ -556,7 +567,7 @@ INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
   [UserScopeTeamsAppInstallationId <String>]: The unique identifier of userScopeTeamsAppInstallation
   [WorkforceIntegrationId <String>]: The unique identifier of workforceIntegration
 
-NOTES `<IMicrosoftGraphItemBody>`: itemBody
+NOTES <IMicrosoftGraphItemBody>: itemBody
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Content <String>]: The content of the item.
   [ContentType <String>]: bodyType
@@ -564,27 +575,4 @@ NOTES `<IMicrosoftGraphItemBody>`: itemBody
 
 ## RELATED LINKS
 
-- [Start-MgGroupTeamScheduleTimeCardBreak](https://learn.microsoft.com/powershell/module/microsoft.graph.teams/start-mggroupteamscheduletimecardbreak)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.teams/start-mggroupteamscheduletimecardbreak)

@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Teams-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.teams/new-mgteamscheduletimecard
 Locale: en-US
 Module Name: Microsoft.Graph.Teams
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgTeamScheduleTimeCard
 ---
@@ -14,9 +14,6 @@ title: New-MgTeamScheduleTimeCard
 ## SYNOPSIS
 
 Create a timeCard instance in a schedule.
-
-> [!NOTE]
-> To view the beta release of this cmdlet, view [New-MgBetaTeamScheduleTimeCard](/powershell/module/Microsoft.Graph.Beta.Teams/New-MgBetaTeamScheduleTimeCard?view=graph-powershell-beta)
 
 ## SYNTAX
 
@@ -31,7 +28,7 @@ New-MgTeamScheduleTimeCard -TeamId <string> [-ResponseHeadersVariable <string>]
  [-OriginalEntry <IMicrosoftGraphTimeCardEntry>] [-State <string>] [-UserId <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Create
@@ -41,6 +38,7 @@ New-MgTeamScheduleTimeCard -TeamId <string> -BodyParameter <IMicrosoftGraphTimeC
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### CreateViaIdentityExpanded
@@ -54,7 +52,7 @@ New-MgTeamScheduleTimeCard -InputObject <ITeamsIdentity> [-ResponseHeadersVariab
  [-OriginalEntry <IMicrosoftGraphTimeCardEntry>] [-State <string>] [-UserId <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### CreateViaIdentity
@@ -64,6 +62,7 @@ New-MgTeamScheduleTimeCard -InputObject <ITeamsIdentity> -BodyParameter <IMicros
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -75,18 +74,9 @@ This cmdlet has the following aliases,
 
 Create a timeCard instance in a schedule.
 
-**Permissions**
-
-| Permission type | Permissions (from least to most privileged) |
-| --------------- | ------------------------------------------  |
-| Delegated (work or school account) | Schedule.ReadWrite.All,  |
-| Delegated (personal Microsoft account) | Not supported |
-| Application | Schedule.ReadWrite.All,  |
-
 ## EXAMPLES
-### Example 1: Code snippet
 
-```powershell
+### EXAMPLE 1
 
 Import-Module Microsoft.Graph.Teams
 
@@ -107,10 +97,6 @@ $params = @{
 }
 
 New-MgTeamScheduleTimeCard -TeamId $teamId -BodyParameter $params
-
-```
-This example shows how to use the New-MgTeamScheduleTimeCard Cmdlet.
-
 
 ## PARAMETERS
 
@@ -776,7 +762,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphTimeCard>`: timeCard
+BODYPARAMETER <IMicrosoftGraphTimeCard>: timeCard
   [(Any) <Object>]: This indicates any property can be added to this object.
   [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -828,7 +814,7 @@ BREAKS <IMicrosoftGraphTimeCardBreak[]>: The list of breaks associated with the 
   [Notes <IMicrosoftGraphItemBody>]: itemBody
   [Start <IMicrosoftGraphTimeCardEvent>]: timeCardEvent
 
-CLOCKINEVENT `<IMicrosoftGraphTimeCardEvent>`: timeCardEvent
+CLOCKINEVENT <IMicrosoftGraphTimeCardEvent>: timeCardEvent
   [(Any) <Object>]: This indicates any property can be added to this object.
   [DateTime <DateTime?>]: The time the entry is recorded.
   [IsAtApprovedLocation <Boolean?>]: Indicates whether this action happens at an approved location.
@@ -837,7 +823,7 @@ CLOCKINEVENT `<IMicrosoftGraphTimeCardEvent>`: timeCardEvent
     [Content <String>]: The content of the item.
     [ContentType <String>]: bodyType
 
-CLOCKOUTEVENT `<IMicrosoftGraphTimeCardEvent>`: timeCardEvent
+CLOCKOUTEVENT <IMicrosoftGraphTimeCardEvent>: timeCardEvent
   [(Any) <Object>]: This indicates any property can be added to this object.
   [DateTime <DateTime?>]: The time the entry is recorded.
   [IsAtApprovedLocation <Boolean?>]: Indicates whether this action happens at an approved location.
@@ -846,7 +832,7 @@ CLOCKOUTEVENT `<IMicrosoftGraphTimeCardEvent>`: timeCardEvent
     [Content <String>]: The content of the item.
     [ContentType <String>]: bodyType
 
-CREATEDBY `<IMicrosoftGraphIdentitySet>`: identitySet
+CREATEDBY <IMicrosoftGraphIdentitySet>: identitySet
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Application <IMicrosoftGraphIdentity>]: identity
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -857,7 +843,7 @@ For example, in the access reviews decisions API, this property might record the
   [Device <IMicrosoftGraphIdentity>]: identity
   [User <IMicrosoftGraphIdentity>]: identity
 
-INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
+INPUTOBJECT <ITeamsIdentity>: Identity Parameter
   [AssociatedTeamInfoId <String>]: The unique identifier of associatedTeamInfo
   [ChannelId <String>]: The unique identifier of channel
   [ChatId <String>]: The unique identifier of chat
@@ -895,7 +881,7 @@ INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
   [UserScopeTeamsAppInstallationId <String>]: The unique identifier of userScopeTeamsAppInstallation
   [WorkforceIntegrationId <String>]: The unique identifier of workforceIntegration
 
-LASTMODIFIEDBY `<IMicrosoftGraphIdentitySet>`: identitySet
+LASTMODIFIEDBY <IMicrosoftGraphIdentitySet>: identitySet
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Application <IMicrosoftGraphIdentity>]: identity
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -906,12 +892,12 @@ For example, in the access reviews decisions API, this property might record the
   [Device <IMicrosoftGraphIdentity>]: identity
   [User <IMicrosoftGraphIdentity>]: identity
 
-NOTES `<IMicrosoftGraphItemBody>`: itemBody
+NOTES <IMicrosoftGraphItemBody>: itemBody
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Content <String>]: The content of the item.
   [ContentType <String>]: bodyType
 
-ORIGINALENTRY `<IMicrosoftGraphTimeCardEntry>`: timeCardEntry
+ORIGINALENTRY <IMicrosoftGraphTimeCardEntry>: timeCardEntry
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Breaks <IMicrosoftGraphTimeCardBreak[]>]: The clock-in event of the timeCard.
     [BreakId <String>]: ID of the timeCardBreak.
@@ -931,27 +917,5 @@ ORIGINALENTRY `<IMicrosoftGraphTimeCardEntry>`: timeCardEntry
 
 ## RELATED LINKS
 
-- [New-MgTeamScheduleTimeCard](https://learn.microsoft.com/powershell/module/microsoft.graph.teams/new-mgteamscheduletimecard)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/schedule-post-timecards?view=graph-rest-1.0)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.teams/new-mgteamscheduletimecard)
+- [](https://learn.microsoft.com/graph/api/schedule-post-timecards?view=graph-rest-1.0)
