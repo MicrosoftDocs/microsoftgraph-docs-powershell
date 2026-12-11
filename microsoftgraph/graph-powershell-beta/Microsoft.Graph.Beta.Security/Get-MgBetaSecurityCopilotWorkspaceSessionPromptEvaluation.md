@@ -729,7 +729,7 @@ INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/get-mgbetasecuritycopilotworkspacesessionpromptevaluation)
+- [Get-MgBetaSecurityCopilotWorkspaceSessionPromptEvaluation](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/get-mgbetasecuritycopilotworkspacesessionpromptevaluation)
 
 
 
