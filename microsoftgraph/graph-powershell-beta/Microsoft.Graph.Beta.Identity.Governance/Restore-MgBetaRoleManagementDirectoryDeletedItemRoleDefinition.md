@@ -455,8 +455,8 @@ INPUTOBJECT `<IIdentityGovernanceIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/restore-mgbetarolemanagementdirectorydeleteditemroledefinition)
-- [](https://learn.microsoft.com/graph/api/unifiedroledefinition-restore?view=graph-rest-beta)
+- [Restore-MgBetaRoleManagementDirectoryDeletedItemRoleDefinition](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/restore-mgbetarolemanagementdirectorydeleteditemroledefinition)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/unifiedroledefinition-restore?view=graph-rest-beta)
 
 
 

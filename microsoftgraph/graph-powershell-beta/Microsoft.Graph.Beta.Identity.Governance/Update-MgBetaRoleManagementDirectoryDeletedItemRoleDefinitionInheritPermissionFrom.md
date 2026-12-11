@@ -1029,7 +1029,7 @@ Not supported for custom roles.
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/update-mgbetarolemanagementdirectorydeleteditemroledefinitioninheritpermissionfrom)
+- [Update-MgBetaRoleManagementDirectoryDeletedItemRoleDefinitionInheritPermissionFrom](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/update-mgbetarolemanagementdirectorydeleteditemroledefinitioninheritpermissionfrom)
 
 
 
