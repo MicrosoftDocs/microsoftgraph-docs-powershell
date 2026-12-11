@@ -559,7 +559,7 @@ INPUTOBJECT `<IIdentityGovernanceIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.governance/set-mgentitlementmanagementresourcerolescoperesourceuploadsessionfilecontent)
+- [Set-MgEntitlementManagementResourceRoleScopeResourceUploadSessionFileContent](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.governance/set-mgentitlementmanagementresourcerolescoperesourceuploadsessionfilecontent)
 
 
 

@@ -729,7 +729,7 @@ Required.
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.governance/update-mgentitlementmanagementassignmentpolicyquestion)
+- [Update-MgEntitlementManagementAssignmentPolicyQuestion](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.governance/update-mgentitlementmanagementassignmentpolicyquestion)
 
 
 
