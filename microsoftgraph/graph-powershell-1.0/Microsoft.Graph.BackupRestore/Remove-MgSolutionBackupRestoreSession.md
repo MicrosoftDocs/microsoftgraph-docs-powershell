@@ -46,16 +46,6 @@ This cmdlet has the following aliases,
 
 Delete a draft restoreSessionBase object.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -Break
@@ -426,6 +416,7 @@ INPUTOBJECT `<IBackupRestoreIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.backuprestore/remove-mgsolutionbackuprestoresession)
 - [](https://learn.microsoft.com/graph/api/restoresessionbase-delete?view=graph-rest-1.0)
+
 
 
 

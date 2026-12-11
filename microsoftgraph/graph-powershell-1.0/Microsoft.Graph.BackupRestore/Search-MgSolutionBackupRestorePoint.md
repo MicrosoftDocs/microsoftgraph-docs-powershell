@@ -57,16 +57,6 @@ Search for the restorePoint objects associated with a protectionUnit.
 | Delegated (personal Microsoft account) | Not supported |
 | Application | BackupRestore-Search.Read.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -491,6 +481,7 @@ PROTECTIONTIMEPERIOD `<IMicrosoftGraphTimePeriod>`: timePeriod
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.backuprestore/search-mgsolutionbackuprestorepoint)
 - [](https://learn.microsoft.com/graph/api/restorepoint-search?view=graph-rest-1.0)
+
 
 
 
