@@ -587,8 +587,8 @@ INPUTOBJECT `<IFilesIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.files/revoke-mggroupdriveitemlistitempermissiongrant)
-- [](https://learn.microsoft.com/graph/api/permission-revokegrants?view=graph-rest-1.0)
+- [Revoke-MgGroupDriveItemListItemPermissionGrant](https://learn.microsoft.com/powershell/module/microsoft.graph.files/revoke-mggroupdriveitemlistitempermissiongrant)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/permission-revokegrants?view=graph-rest-1.0)
 
 
 
