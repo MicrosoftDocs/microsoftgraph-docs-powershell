@@ -22,6 +22,9 @@ If a mailbox has reached its applicable storage quota, a mail folder delta reque
 Reduce mailbox usage below the quota and retry the delta request.
 Applications should handle this error and direct affected users or administrators to address mailbox storage usage.
 
+> [!NOTE]
+> To view the beta release of this cmdlet, view [Get-MgBetaUserMailFolderChildFolderDelta](/powershell/module/Microsoft.Graph.Beta.Mail/Get-MgBetaUserMailFolderChildFolderDelta?view=graph-powershell-beta)
+
 ## SYNTAX
 
 ### Delta (Default)
