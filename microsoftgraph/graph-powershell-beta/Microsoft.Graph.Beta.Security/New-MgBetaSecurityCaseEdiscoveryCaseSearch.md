@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Security-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecuritycaseediscoverycasesearch
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Security
-ms.date: 10/02/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgBetaSecurityCaseEdiscoveryCaseSearch
 ---
@@ -35,7 +35,7 @@ New-MgBetaSecurityCaseEdiscoveryCaseSearch -EdiscoveryCaseId <string>
  [-NoncustodialSources <IMicrosoftGraphSecurityEdiscoveryNoncustodialDataSource[]>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Create
@@ -45,7 +45,7 @@ New-MgBetaSecurityCaseEdiscoveryCaseSearch -EdiscoveryCaseId <string>
  -BodyParameter <IMicrosoftGraphSecurityEdiscoverySearch> [-ResponseHeadersVariable <string>]
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### CreateViaIdentityExpanded
@@ -63,7 +63,7 @@ New-MgBetaSecurityCaseEdiscoveryCaseSearch -InputObject <ISecurityIdentity>
  [-NoncustodialSources <IMicrosoftGraphSecurityEdiscoveryNoncustodialDataSource[]>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### CreateViaIdentity
@@ -73,7 +73,7 @@ New-MgBetaSecurityCaseEdiscoveryCaseSearch -InputObject <ISecurityIdentity>
  -BodyParameter <IMicrosoftGraphSecurityEdiscoverySearch> [-ResponseHeadersVariable <string>]
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -1442,6 +1442,10 @@ Supports $expand.
                 [AppRoles <IMicrosoftGraphAppRole[]>]: The roles exposed by the application, which this service principal represents.
 For more information, see the appRoles property definition on the application entity.
 Not nullable.
+App roles and exposed delegated permission scopes (publishedPermissionScopes) share a default limit of 700 permission definitions per service principal, including definitions inherited from the application and definitions added directly to the service principal.
+Enabled and disabled definitions both count.
+This limit counts definitions, not app role assignments.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
                   [AllowedMemberTypes <String[]>]: Specifies whether this app role can be assigned to users and groups (by setting to ['User']), to other application's (by setting to ['Application'], or both (by setting to ['User', 'Application']).
 App roles supporting assignment to other applications' service principals are also known as application permissions.
 The 'Application' value is only supported for app roles defined on application entities.
@@ -1670,6 +1674,104 @@ Read-only.
                   [SkuPartNumber <String>]: Unique SKU display name.
 Equal to the skuPartNumber on the related subscribedSku object; for example, AAD_Premium.
 Read-only.
+                [Lifecycle <IMicrosoftGraphIdentityGovernanceIdentityLifecycle>]: identityLifecycle
+                  [(Any) <Object>]: This indicates any property can be added to this object.
+                  [Id <String>]: The unique identifier for an entity.
+Read-only.
+                  [ComplianceIssues <IMicrosoftGraphIdentityGovernanceComplianceIssue[]>]: The collection of compliance issues that describe why the identity is currently non-compliant with its governing policy.
+                    [Id <String>]: The unique identifier for an entity.
+Read-only.
+                    [Description <String>]: A human-readable description of the compliance issue.
+                    [GoverningPolicyReferenceId <String>]: The identifier of the lifecycle policy that generated the compliance issue.
+                    [IssueCode <String>]: A code that identifies the type of compliance issue.
+                    [RuleType <String>]: The type of rule that generated the compliance issue, so callers can identify which rule caused non-compliance.
+                  [EffectiveGoverningPolicy <IMicrosoftGraphIdentityGovernanceLifecyclePolicy>]: lifecyclePolicy
+                    [(Any) <Object>]: This indicates any property can be added to this object.
+                    [Id <String>]: The unique identifier for an entity.
+Read-only.
+                    [CreatedBy <IMicrosoftGraphDirectoryObject>]: directoryObject
+                    [CreatedDateTime <DateTime?>]: The date and time when the policy was created.
+                    [Description <String>]: The description of the policy.
+                    [DisplayName <String>]: The display name of the policy.
+                    [EnforcementAction <IMicrosoftGraphIdentityGovernanceLifecyclePolicyEnforcementAction>]: lifecyclePolicyEnforcementAction
+                      [(Any) <Object>]: This indicates any property can be added to this object.
+                    [GracePeriodInDays <Int32?>]: The number of days after an identity becomes non-compliant before the enforcement action is applied.
+                    [IsEnabled <Boolean?>]: Indicates whether the policy is enabled and actively evaluated.
+                    [LastModifiedBy <IMicrosoftGraphDirectoryObject>]: directoryObject
+                    [LastModifiedDateTime <DateTime?>]: The date and time when the policy was last modified.
+                    [NotificationSchedule <IMicrosoftGraphIdentityGovernanceLifecyclePolicyNotificationSettings>]: lifecyclePolicyNotificationSettings
+                      [(Any) <Object>]: This indicates any property can be added to this object.
+                      [AdditionalFallbackRecipients <String[]>]: The email addresses used when no targeted notification recipient has a valid email address.
+These addresses aren't copied on every notification or used alongside a valid targeted recipient.
+                      [OffsetsAfterNonComplianceInDays <Int32[]>]: The offsets, in days after an identity becomes non-compliant, at which notifications are sent.
+                    [PolicySource <String>]: lifecyclePolicySource
+                    [Report <IMicrosoftGraphIdentityGovernanceLifecyclePolicyReport>]: lifecyclePolicyReport
+                      [(Any) <Object>]: This indicates any property can be added to this object.
+                      [Id <String>]: The unique identifier for an entity.
+Read-only.
+                      [PolicyVersion <Int32?>]: The version of the lifecycle policy represented by the report.
+                      [ScopeProcessing <IMicrosoftGraphIdentityGovernanceLifecyclePolicyScopeProcessing>]: lifecyclePolicyScopeProcessing
+                        [(Any) <Object>]: This indicates any property can be added to this object.
+                        [CurrentStartedDateTime <DateTime?>]: The date and time when the current scope-processing operation started.
+                        [CurrentStatus <String>]: lifecyclePolicyScopeProcessingStatus
+                        [LastSuccessfulProcessingDateTime <DateTime?>]: The date and time when scope processing last completed successfully.
+                        [LatestAttempt <IMicrosoftGraphIdentityGovernanceLifecyclePolicyScopeProcessingAttempt>]: lifecyclePolicyScopeProcessingAttempt
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                          [CompletedDateTime <DateTime?>]: The date and time when the attempt completed.
+                          [Error <IMicrosoftGraphPublicError>]: publicError
+                            [(Any) <Object>]: This indicates any property can be added to this object.
+                            [Code <String>]: Represents the error code.
+                            [Details <IMicrosoftGraphPublicErrorDetail[]>]: Details of the error.
+                              [Code <String>]: The error code.
+                              [Message <String>]: The error message.
+                              [Target <String>]: The target of the error.
+                            [InnerError <IMicrosoftGraphPublicInnerError>]: publicInnerError
+                              [(Any) <Object>]: This indicates any property can be added to this object.
+                              [Code <String>]: The error code.
+                              [Details <IMicrosoftGraphPublicErrorDetail[]>]: A collection of error details.
+                              [Message <String>]: The error message.
+                              [Target <String>]: The target of the error.
+                            [Message <String>]: A non-localized message for the developer.
+                            [Target <String>]: The target of the error.
+                          [StartedDateTime <DateTime?>]: The date and time when the attempt started.
+                          [Status <String>]: lifecyclePolicyScopeProcessingAttemptStatus
+                      [Subjects <IMicrosoftGraphIdentityGovernanceLifecyclePolicySubjectReport[]>]: The processing results for subjects included in the report.
+                        [Id <String>]: The unique identifier for an entity.
+Read-only.
+                        [Compliance <IMicrosoftGraphIdentityGovernanceLifecyclePolicySubjectCompliance>]: lifecyclePolicySubjectCompliance
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                          [EvaluatedDateTime <DateTime?>]: The date and time when the subject's compliance was evaluated.
+                          [Status <String>]: lifecyclePolicyComplianceStatus
+                        [EffectivePolicy <IMicrosoftGraphIdentityGovernanceLifecyclePolicyReference>]: lifecyclePolicyReference
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                          [Id <String>]: The unique identifier of the referenced lifecycle policy.
+                          [Version <Int32?>]: The version of the referenced lifecycle policy.
+                        [Enforcement <IMicrosoftGraphIdentityGovernanceLifecyclePolicySubjectEnforcement>]: lifecyclePolicySubjectEnforcement
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                          [IsLocked <Boolean?>]: Indicates whether enforcement is locked.
+                          [IsTerminal <Boolean?>]: Indicates whether enforcement reached a terminal state.
+                          [LastAction <String>]: lifecyclePolicyEnforcementActionState
+                          [LastActionDateTime <DateTime?>]: The date and time when the last enforcement action completed.
+                          [NextAction <String>]: lifecyclePolicyNextEnforcementAction
+                          [NextActionDateTime <DateTime?>]: The date and time when the next enforcement action is scheduled.
+                          [Status <String>]: lifecyclePolicyEnforcementStatus
+                        [Relationship <String>]: lifecyclePolicyRelationship
+                        [Subject <IMicrosoftGraphIdentityGovernanceLifecyclePolicySubjectReference>]: lifecyclePolicySubjectReference
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                          [Id <String>]: The unique identifier of the subject.
+                      [SubjectsInScopeCount <Int32?>]: The number of subjects currently in scope for the policy.
+                    [Rules <IMicrosoftGraphIdentityGovernanceLifecyclePolicyRule[]>]: The collection of inline compliance rules evaluated for the policy.
+Rules are combined with AND logic.
+A maximum of 10 rules are allowed per policy.
+                      [Id <String>]: The unique identifier for an entity.
+Read-only.
+                      [IsEnabled <Boolean?>]: Indicates whether the rule is enabled and evaluated as part of its policy.
+                    [Scope <IMicrosoftGraphSubjectSet>]: subjectSet
+                      [(Any) <Object>]: This indicates any property can be added to this object.
+                    [VersionNumber <Int32?>]: The version number of the policy, which increments each time the policy is updated.
+                    [Versions <IMicrosoftGraphIdentityGovernanceLifecyclePolicy[]>]: The collection of previous versions of the policy.
+                  [LastAttestationDateTime <DateTime?>]: The date and time when the identity was last attested.
+This value can be null if the identity hasn't yet been attested.
                 [LoginUrl <String>]: Specifies the URL where the service provider redirects the user to Microsoft Entra ID to authenticate.
 Microsoft Entra ID uses the URL to launch the application from Microsoft 365 or the Microsoft Entra My Apps.
 When blank, Microsoft Entra ID performs IdP-initiated sign-on for applications configured with SAML-based single sign-on.
@@ -1775,6 +1877,9 @@ For applications that aren't SAML, don't write or otherwise rely on this propert
 For more information, see the oauth2PermissionScopes property on the application entity's api property.
 Not nullable.
 Note: This property is named oauth2PermissionScopes in v1.0.
+These scopes and appRoles share a default limit of 700 permission definitions per service principal.
+Enabled and disabled definitions both count.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
                   [AdminConsentDescription <String>]: A description of the delegated permissions, intended to be read by an administrator granting the permission on behalf of all users.
 This text appears in tenant-wide admin consent experiences.
                   [AdminConsentDisplayName <String>]: The permission's title, intended to be read by an administrator granting the permission on behalf of all users.
@@ -2311,6 +2416,69 @@ Supports $filter (eq, not, ge, le).
 For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
 Read-only.
 Supports $filter (eq, ne, not, ge, le, and eq on null values) and $orderby.
+                    [CloudLicensing <IMicrosoftGraphCloudLicensingDeviceCloudLicensing>]: deviceCloudLicensing
+                      [(Any) <Object>]: This indicates any property can be added to this object.
+                      [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: 
+                        [Id <String>]: The unique identifier for an entity.
+Read-only.
+                        [Allotment <IMicrosoftGraphCloudLicensingAllotment>]: allotment
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                          [Id <String>]: The unique identifier for an entity.
+Read-only.
+                          [AllottedUnits <Int32?>]: The number of licenses contained within the allotment.
+Not nullable.
+Read-only.
+                          [AssignableTo <String>]: assigneeTypes
+                          [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: The list of license assignments that consume licenses from this allotment.
+Not nullable.
+                          [ConsumedUnits <Int32?>]: The number of licenses that are currently consumed by assignments from this allotment.
+Not nullable.
+Read-only.
+                          [ExternalServiceIdentifier <String>]: 
+                          [Services <IMicrosoftGraphCloudLicensingService[]>]: The list of services that might be enabled or disabled for assignments from this allotment.
+Not nullable.
+Read-only.
+                            [AssignableTo <String>]: assigneeTypes
+                            [PlanId <String>]: The unique identifier of the service plan that is equal to the servicePlanId property on the related servicePlanInfo objects.
+                            [PlanName <String>]: The name of the service plan that is equal to the servicePlanName property on the related servicePlanInfo objects.
+                          [SkuId <String>]: Unique identifier (GUID) for the service SKU that is equal to the skuId property on the related subscribedSku object.
+Read-only.
+Supports $filter.
+                          [SkuPartNumber <String>]: Unique SKU display name that is equal to the skuPartNumber on the related subscribedSku object; for example, AAD_Premium.
+Read-only.
+                          [Subscriptions <IMicrosoftGraphCloudLicensingSubscription[]>]: Basic information about the subscriptions that supports this allotment.
+                            [NextLifecycleDate <DateTime?>]: The date on which the current state transitions to the next state.
+                            [StartDate <DateTime?>]: The date when the subscription started.
+                            [State <String>]: subscriptionState
+                            [SubscriptionId <String>]: Identifier for the subscription object.
+                            [Tags <String>]: subscriptionTags
+                          [WaitingMembers <IMicrosoftGraphCloudLicensingWaitingMember[]>]: List of over-assigned users who are in the waiting room for an allotment due to license capacity limits.
+                            [Id <String>]: The unique identifier for an entity.
+Read-only.
+                            [Allotment <IMicrosoftGraphCloudLicensingAllotment>]: allotment
+                            [AssignedTo <IMicrosoftGraphDirectoryObject>]: directoryObject
+                            [WaitingSinceDateTime <DateTime?>]: Indicates the moment when the user or device first waited for this license.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
+For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
+                        [AssignedTo <IMicrosoftGraphDirectoryObject>]: directoryObject
+                        [DisabledServicePlanIds <String[]>]: The list of disabled service plans for this assignment.
+Not nullable.
+                      [UsageRights <IMicrosoftGraphCloudLicensingUsageRight[]>]: 
+                        [Id <String>]: The unique identifier for an entity.
+Read-only.
+                        [Allotments <IMicrosoftGraphCloudLicensingAllotment[]>]: The set of allotments associated with the assignments that combine to form this usageRight.
+                        [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: The set of assignments that combine to form this usageRight, including both direct assignments and assignments inherited through group membership.
+                        [ExternalServiceIdentifier <String>]: 
+                        [Services <IMicrosoftGraphCloudLicensingService[]>]: Information about the services associated with the usageRight.
+Not nullable.
+Read-only.
+Supports $filter on the planId property.
+                        [SkuId <String>]: Unique identifier (GUID) for the service SKU that is equal to the skuId property on the related subscribedSku object.
+Read-only.
+Supports $filter.
+                        [SkuPartNumber <String>]: Unique SKU display name that is equal to the skuPartNumber on the related subscribedSku object; for example, AAD_Premium.
+Read-only.
+                      [WaitingMembers <IMicrosoftGraphCloudLicensingWaitingMember[]>]: 
                     [Commands <IMicrosoftGraphCommand[]>]: Set of commands sent to this device.
                       [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -3240,6 +3408,8 @@ For example, in the access reviews decisions API, this property might record the
 For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
                       [DisplayName <String>]: The name of the reaction.
                       [ReactionContentUrl <String>]: The hosted content URL for the custom reaction type.
+                      [ReactionId <String>]: The service-issued identifier for a custom emoji reaction.
+The identifier is scoped to the tenant.
                       [ReactionType <String>]: The reaction type.
 Supported values include Unicode characters, custom, and some backward-compatible reaction types, such as like, angry, sad, laugh, heart, and surprised.
                       [User <IMicrosoftGraphChatMessageReactionIdentitySet>]: chatMessageReactionIdentitySet
@@ -3443,64 +3613,6 @@ For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
 Read-only.
 Supports $filter.
                   [UsageRight <IMicrosoftGraphCloudLicensingUsageRight>]: usageRight
-                    [(Any) <Object>]: This indicates any property can be added to this object.
-                    [Id <String>]: The unique identifier for an entity.
-Read-only.
-                    [Allotments <IMicrosoftGraphCloudLicensingAllotment[]>]: The set of allotments associated with the assignments that combine to form this usageRight.
-                      [Id <String>]: The unique identifier for an entity.
-Read-only.
-                      [AllottedUnits <Int32?>]: The number of licenses contained within the allotment.
-Not nullable.
-Read-only.
-                      [AssignableTo <String>]: assigneeTypes
-                      [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: The list of license assignments that consume licenses from this allotment.
-Not nullable.
-                        [Id <String>]: The unique identifier for an entity.
-Read-only.
-                        [Allotment <IMicrosoftGraphCloudLicensingAllotment>]: allotment
-                        [AssignedTo <IMicrosoftGraphDirectoryObject>]: directoryObject
-                        [DisabledServicePlanIds <String[]>]: The list of disabled service plans for this assignment.
-Not nullable.
-                      [ConsumedUnits <Int32?>]: The number of licenses that are currently consumed by assignments from this allotment.
-Not nullable.
-Read-only.
-                      [ExternalServiceIdentifier <String>]: 
-                      [Services <IMicrosoftGraphCloudLicensingService[]>]: The list of services that might be enabled or disabled for assignments from this allotment.
-Not nullable.
-Read-only.
-                        [AssignableTo <String>]: assigneeTypes
-                        [PlanId <String>]: The unique identifier of the service plan that is equal to the servicePlanId property on the related servicePlanInfo objects.
-                        [PlanName <String>]: The name of the service plan that is equal to the servicePlanName property on the related servicePlanInfo objects.
-                      [SkuId <String>]: Unique identifier (GUID) for the service SKU that is equal to the skuId property on the related subscribedSku object.
-Read-only.
-Supports $filter.
-                      [SkuPartNumber <String>]: Unique SKU display name that is equal to the skuPartNumber on the related subscribedSku object; for example, AAD_Premium.
-Read-only.
-                      [Subscriptions <IMicrosoftGraphCloudLicensingSubscription[]>]: Basic information about the subscriptions that supports this allotment.
-                        [NextLifecycleDate <DateTime?>]: The date on which the current state transitions to the next state.
-                        [StartDate <DateTime?>]: The date when the subscription started.
-                        [State <String>]: subscriptionState
-                        [SubscriptionId <String>]: Identifier for the subscription object.
-                        [Tags <String>]: subscriptionTags
-                      [WaitingMembers <IMicrosoftGraphCloudLicensingWaitingMember[]>]: List of over-assigned users who are in the waiting room for an allotment due to license capacity limits.
-                        [Id <String>]: The unique identifier for an entity.
-Read-only.
-                        [Allotment <IMicrosoftGraphCloudLicensingAllotment>]: allotment
-                        [AssignedTo <IMicrosoftGraphDirectoryObject>]: directoryObject
-                        [WaitingSinceDateTime <DateTime?>]: Indicates the moment when the user or device first waited for this license.
-The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
-For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
-                    [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: The set of assignments that combine to form this usageRight, including both direct assignments and assignments inherited through group membership.
-                    [ExternalServiceIdentifier <String>]: 
-                    [Services <IMicrosoftGraphCloudLicensingService[]>]: Information about the services associated with the usageRight.
-Not nullable.
-Read-only.
-Supports $filter on the planId property.
-                    [SkuId <String>]: Unique identifier (GUID) for the service SKU that is equal to the skuId property on the related subscribedSku object.
-Read-only.
-Supports $filter.
-                    [SkuPartNumber <String>]: Unique SKU display name that is equal to the skuPartNumber on the related subscribedSku object; for example, AAD_Premium.
-Read-only.
                 [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: 
                 [UsageRights <IMicrosoftGraphCloudLicensingUsageRight[]>]: 
                 [WaitingMembers <IMicrosoftGraphCloudLicensingWaitingMember[]>]: 
@@ -3669,8 +3781,6 @@ Read-only.
                 [Assignments <IMicrosoftGraphCloudPcPoolAssignment[]>]: The collection of assignments that grant user or service principal identities access to this pool.
                   [Id <String>]: The unique identifier for an entity.
 Read-only.
-                [Capabilities <IMicrosoftGraphCloudPcPoolCapabilityConfiguration>]: cloudPcPoolCapabilityConfiguration
-                  [(Any) <Object>]: This indicates any property can be added to this object.
                 [CloudPcConfiguration <IMicrosoftGraphCloudPcConfiguration>]: cloudPcConfiguration
                   [(Any) <Object>]: This indicates any property can be added to this object.
                   [ImageDisplayName <String>]: The display name of the image.
@@ -3836,7 +3946,8 @@ Currently contacts is the only recognized contacts folder.
               [Contacts <IMicrosoftGraphContact[]>]: The user's contacts.
 Read-only.
 Nullable.
-              [Country <String>]: The country or region where the user is located; for example, US or UK.
+              [Country <String>]: The ISO 3166-1 alpha-2 location code associated with the user; for example, US or GB.
+The property name is part of the Microsoft Graph API contract.
 Maximum length is 128 characters.
 Supports $filter (eq, ne, not, ge, le, in, startsWith, and eq on null values).
               [CreatedDateTime <DateTime?>]: The date and time the user was created in ISO 8601 format and UTC.
@@ -3903,7 +4014,9 @@ Read-only.
                           [Value <String>]: 
                       [ContentEntries <IMicrosoftGraphProcessContentMetadataBase[]>]: A collection of content entries to be processed.
 Each entry contains the content itself and its metadata.
-Use conversation metadata for content like prompts and responses, file metadata for files, and content activity metadata for enforcement result status entries.
+Use conversation metadata for content like prompts and responses and file metadata for files.
+For the ContentActivity API only, use content activity metadata for DLP enforcement results or evaluation incomplete activity metadata when policy evaluation couldn't be completed.
+The ContentActivity-specific types aren't supported by the processContent or processContentAsync APIs.
 Required.
                         [Content <IMicrosoftGraphContentBase>]: contentBase
                           [(Any) <Object>]: This indicates any property can be added to this object.
@@ -4040,8 +4153,7 @@ Non-empty for contact, privateDL and mailbox members.
 ReadOnly.
                   [Type <String>]: recipientType
                 [Notes <String>]: Notes about the distribution list.
-                [PersonIdentifier <String>]: The unique identifier of the distribution list in the mailbox.
-Read-only.
+                [PersonId <String>]: 
                 [SingleValueExtendedProperties <IMicrosoftGraphSingleValueLegacyExtendedProperty[]>]: The collection of single-value extended properties defined for the distribution list.
 Read-only.
               [Drive <IMicrosoftGraphDrive>]: drive
@@ -5422,20 +5534,6 @@ For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
                     [Id <String>]: The unique identifier for an entity.
 Read-only.
                     [Error <IMicrosoftGraphPublicError>]: publicError
-                      [(Any) <Object>]: This indicates any property can be added to this object.
-                      [Code <String>]: Represents the error code.
-                      [Details <IMicrosoftGraphPublicErrorDetail[]>]: Details of the error.
-                        [Code <String>]: The error code.
-                        [Message <String>]: The error message.
-                        [Target <String>]: The target of the error.
-                      [InnerError <IMicrosoftGraphPublicInnerError>]: publicInnerError
-                        [(Any) <Object>]: This indicates any property can be added to this object.
-                        [Code <String>]: The error code.
-                        [Details <IMicrosoftGraphPublicErrorDetail[]>]: A collection of error details.
-                        [Message <String>]: The error message.
-                        [Target <String>]: The target of the error.
-                      [Message <String>]: A non-localized message for the developer.
-                      [Target <String>]: The target of the error.
                     [PercentageComplete <Int32?>]: A value between 0 and 100 that indicates the progress of the operation.
                     [ResourceId <String>]: A unique identifier for the result.
                     [Type <String>]: Type of the operation.
@@ -5809,8 +5907,8 @@ Requires $select to retrieve.
 This property can be specified during group creation or update.
 However, for cloud security groups, it's immutable once set.
 This property can be updated only in delegated scenarios where the caller requires both the Microsoft Graph permission and a supported administrator role.
-See Key differences from Microsoft 365 group labeling to learn more about managing this property for Microsoft 365 vs.
-cloud security groups.
+To learn more about managing this property for Microsoft 365 vs.
+cloud security groups, see Key differences from Microsoft 365 group labeling.
                   [DisplayName <String>]: The display name of the label.
 Read-only.
                   [LabelId <String>]: The unique identifier of the label.
@@ -5946,6 +6044,15 @@ Read-only.
                 [Description <String>]: An optional description for the group.
 Returned by default.
 Supports $filter (eq, ne, not, ge, le, startsWith) and $search.
+                [DisableNesting <Boolean?>]: Indicates whether other groups can be added as members of this group.
+The default value is false.
+When set to true, other groups can't be added as members.
+You can set this property only for security groups that have isAssignableToRole set to false.
+The property is read-only for Microsoft 365 groups and groups that have isAssignableToRole set to true.
+Not nullable.
+Requires $select to retrieve.
+Supports $filter (eq).
+The least privileged permission to read or write this property is Group-NestingSupport.ReadWrite.All.
                 [DisplayName <String>]: The display name for the group.
 Required.
 Maximum length is 256 characters.
@@ -6272,8 +6379,13 @@ Returns the plannerPlans owned by the group.
 Read-only.
                     [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
                       [(Any) <Object>]: This indicates any property can be added to this object.
+                      [IsArchived <Boolean?>]: Read-only.
+Indicates whether the entity is archived.
                       [Justification <String>]: Read-only.
 Reason why the entity was archived or unarchived.
+                      [ModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                      [ModifiedDateTime <DateTime?>]: Read-only.
+Date and time at which the entity's archive status changed.
                       [StatusChangedBy <IMicrosoftGraphIdentitySet>]: identitySet
                       [StatusChangedDateTime <DateTime?>]: Read-only.
 Date and time at which the entity's archive status changed.
@@ -6605,6 +6717,297 @@ Read-only.
 Nullable.
                     [Title <String>]: Required.
 Title of the plan.
+                  [PlansV2 <IMicrosoftGraphPlan[]>]: Read-only.
+Nullable.
+The collection of Planner Graph V4 plans owned by the group.
+                    [Id <String>]: The unique identifier for an entity.
+Read-only.
+                    [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
+                    [Buckets <IMicrosoftGraphBucket[]>]: The collection of buckets in the plan.
+Read-only.
+Nullable.
+                      [Id <String>]: The unique identifier for an entity.
+Read-only.
+                      [Capabilities <IMicrosoftGraphBucketCapability>]: bucketCapability
+                        [(Any) <Object>]: This indicates any property can be added to this object.
+                        [Extensions <Boolean?>]: Indicates whether custom extension fields are enabled for the bucket.
+                      [CreationInfo <IMicrosoftGraphCreationInfo>]: creationInfo
+                        [(Any) <Object>]: This indicates any property can be added to this object.
+                        [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                        [CreatedDateTime <DateTime?>]: Date and time the entity was created.
+                        [ExternalId <String>]: Identifier of the entity in an external system, if it originated outside Planner.
+                        [ExternalUrl <String>]: URL of the entity in the external system, if applicable.
+                        [ExternalVersion <String>]: Version of the entity in the external system, if applicable.
+                        [ScenarioId <String>]: Identifier of the scenario or workflow that created the entity.
+                        [Scope <String>]: Scope the entity was created in.
+                      [DisplayName <String>]: Title of the bucket.
+                      [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                        [(Any) <Object>]: This indicates any property can be added to this object.
+                      [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                      [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                      [PlanId <String>]: ID of the plan that contains the bucket.
+Immutable after creation.
+                    [Calendar <IMicrosoftGraphPlanCalendar>]: planCalendar
+                      [(Any) <Object>]: This indicates any property can be added to this object.
+                      [TimeZone <String>]: Time zone the plan's calendar is expressed in.
+                      [WorkDayDefaults <IMicrosoftGraphWorkDayDefaults>]: workDayDefaults
+                        [(Any) <Object>]: This indicates any property can be added to this object.
+                        [EndTime <String>]: Default end time of the working day.
+                        [StartTime <String>]: Default start time of the working day.
+                    [Capabilities <IMicrosoftGraphPlanCapability>]: planCapability
+                      [(Any) <Object>]: This indicates any property can be added to this object.
+                      [Calendar <Boolean?>]: Indicates whether calendar features are enabled for the plan.
+                      [CustomFields <Boolean?>]: Indicates whether custom fields are enabled for the plan.
+                      [Extensions <Boolean?>]: Indicates whether custom extension fields are enabled for the plan.
+                      [Goals <Boolean?>]: Indicates whether goals are enabled for the plan.
+                      [Undo <Boolean?>]: Indicates whether undo is enabled for the plan.
+                    [Container <IMicrosoftGraphPlanContainer>]: planContainer
+                      [(Any) <Object>]: This indicates any property can be added to this object.
+                      [ContainerId <String>]: ID of the container (group ID, user ID, or Teams channel ID).
+                      [ContainerType <String>]: plannerContainerType
+                    [ContentSensitivityLabelAssignment <IMicrosoftGraphContentSensitivityLabelAssignment>]: contentSensitivityLabelAssignment
+                    [Contexts <IMicrosoftGraphPlanContextLink[]>]: The collection of context links describing where the plan is surfaced.
+Read-only.
+Nullable.
+                      [Id <String>]: The unique identifier for an entity.
+Read-only.
+                      [AssociationType <String>]: Describes how the plan is associated with the surface.
+                      [CustomLinkText <String>]: Custom text used to render the link, if provided.
+                      [DisplayAs <String>]: plannerPlanContextType
+                      [DisplayNameSegments <String[]>]: Display name segments used to render where the plan is surfaced.
+                      [IsActive <Boolean?>]: Indicates whether the context link is currently active.
+                      [IsCreation <Boolean?>]: Indicates whether this context link represents the original creation surface for the plan.
+                      [Key <String>]: Identifier for the context the plan is surfaced in.
+                      [OwnerAppId <String>]: Application ID of the app that owns the surface the plan is linked from.
+                      [WebUrl <String>]: URL of the surface where the plan is displayed.
+                    [CreationInfo <IMicrosoftGraphCreationInfo>]: creationInfo
+                    [CustomFieldDefinitions <IMicrosoftGraphCustomFieldDefinition[]>]: The collection of custom field definitions in the plan.
+Read-only.
+Nullable.
+                      [Id <String>]: The unique identifier for an entity.
+Read-only.
+                      [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
+                      [ChoiceOptions <IMicrosoftGraphCustomChoiceOption[]>]: The collection of selectable choice options for a single-choice or multiple-choice custom field.
+Read-only.
+Nullable.
+                        [Id <String>]: The unique identifier for an entity.
+Read-only.
+                        [DisplayName <String>]: Display text of the choice option.
+                        [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                      [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                      [DeletedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                      [DisplayName <String>]: Name of the custom field.
+                      [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                      [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                      [PlanId <String>]: ID of the plan the custom field is defined on.
+Required, and immutable after creation.
+                      [RollupType <String>]: customFieldRollupType
+                      [ValueType <String>]: customFieldValueType
+                    [Dependencies <IMicrosoftGraphDependency[]>]: The collection of dependencies between items in the plan.
+Read-only.
+Nullable.
+                      [Id <String>]: The unique identifier for an entity.
+Read-only.
+                      [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
+                      [Constraint <String>]: dependencyType
+                      [CreationInfo <IMicrosoftGraphCreationInfo>]: creationInfo
+                      [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                      [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                      [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                      [SourceItemId <String>]: ID of the source item in the dependency.
+                      [TargetItemId <String>]: ID of the target item in the dependency.
+                    [DisplayName <String>]: Title of the plan.
+                    [Duration <Int32?>]: Duration of the plan, in days.
+                    [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                    [Goals <IMicrosoftGraphGoal[]>]: The collection of goals in the plan.
+Read-only.
+Nullable.
+                      [Id <String>]: The unique identifier for an entity.
+Read-only.
+                      [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
+                      [Capabilities <IMicrosoftGraphGoalCapability>]: goalCapability
+                        [(Any) <Object>]: This indicates any property can be added to this object.
+                      [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                      [DisplayName <String>]: Title of the goal.
+                      [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                      [FinishDate <DateTime?>]: Date the goal is targeted to finish.
+                      [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                      [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                      [Notes <IMicrosoftGraphItemBody>]: itemBody
+                      [PlanId <String>]: ID of the plan that contains the goal.
+Required, and immutable after creation.
+                      [Priority <Int32?>]: Priority of the goal.
+                      [StartDate <DateTime?>]: Date the goal starts.
+                      [Status <String>]: plannerGoalStatus
+                      [Tasks <IMicrosoftGraphTask[]>]: The collection of tasks associated with the goal.
+Read-only.
+Nullable.
+                        [Id <String>]: The unique identifier for an entity.
+Read-only.
+                        [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
+                        [BucketId <String>]: ID of the bucket that the task belongs to.
+                        [Capabilities <IMicrosoftGraphTaskCapability>]: taskCapability
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                          [AssignedPriorityForTaskPersonalView <Boolean?>]: Indicates whether assigned priority is shown in the task's personal view.
+                          [Dependencies <Boolean?>]: Indicates whether dependencies are enabled for the task.
+                          [History <Boolean?>]: Indicates whether history tracking is enabled for the task.
+                        [Checklist <IMicrosoftGraphChecklistItemV4[]>]: The collection of checklist items on the task.
+Read-only.
+Nullable.
+                          [Id <String>]: The unique identifier for an entity.
+Read-only.
+                          [Capabilities <IMicrosoftGraphChecklistCapability>]: checklistCapability
+                            [(Any) <Object>]: This indicates any property can be added to this object.
+                            [Extensions <Boolean?>]: Indicates whether custom extension fields are enabled for the checklist item.
+                          [CompletedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                          [CompletedDateTime <DateTime?>]: Date and time the checklist item was checked.
+                          [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                          [DisplayName <String>]: Title of the checklist item.
+                          [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                          [IsChecked <Boolean?>]: Indicates whether the checklist item is checked (completed).
+                          [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                          [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                        [CompletedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                        [CompletedDateTime <DateTime?>]: Date and time the task was completed.
+                        [CreationInfo <IMicrosoftGraphCreationInfo>]: creationInfo
+                        [CustomFieldValues <IMicrosoftGraphCustomFieldValue[]>]: The collection of custom field values set on the task.
+Read-only.
+Nullable.
+                          [Id <String>]: The unique identifier for an entity.
+Read-only.
+                          [CustomFieldDefinitionId <String>]: ID of the customFieldDefinition this value is for.
+Immutable after creation.
+                          [Value <String>]: The value of the custom field, formatted according to the field's valueType.
+                        [DisplayName <String>]: Title of the task.
+                        [DueDateTime <IMicrosoftGraphDateWithOptionalTime>]: dateWithOptionalTime
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                          [Date <DateTime?>]: The date component of the value.
+                          [IsTimeSpecified <Boolean?>]: Indicates whether a specific time (not just a date) was provided.
+                          [Time <String>]: The optional time-of-day component of the value.
+                          [TimeZone <String>]: Time zone the time value is expressed in, if time is set.
+                        [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                        [FinishDateTime <IMicrosoftGraphDateWithOptionalTime>]: dateWithOptionalTime
+                        [GoalIds <String[]>]: IDs of the goals that the task is associated with.
+                        [HasChat <Boolean?>]: Indicates whether the task has an associated chat.
+                        [HasChildren <Boolean?>]: Indicates whether the task has subtasks.
+                        [IsCritical <Boolean?>]: Indicates whether the task is on the critical path, as computed from its dependencies.
+                        [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                        [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                        [Links <IMicrosoftGraphContentLink[]>]: The collection of content links attached to the task.
+Read-only.
+Nullable.
+                          [Id <String>]: The unique identifier for an entity.
+Read-only.
+                          [Capabilities <IMicrosoftGraphContentLinkCapability>]: contentLinkCapability
+                            [(Any) <Object>]: This indicates any property can be added to this object.
+                            [Extensions <Boolean?>]: Indicates whether custom extension fields are enabled for the content link.
+                          [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                          [DisplayName <String>]: Display label for the link.
+                          [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                          [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                          [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                          [LinkType <String>]: contentLinkType
+                          [WebUrl <String>]: URL the link points to.
+                        [Messages <IMicrosoftGraphPlannerChatMessage[]>]: The collection of chat messages associated with the task.
+Read-only.
+Nullable.
+                          [Id <String>]: The unique identifier for an entity.
+Read-only.
+                          [Content <String>]: Body content of the chat message.
+                          [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                          [DeletedTime <DateTime?>]: Date and time the message was deleted.
+                          [EditedTime <DateTime?>]: Date and time the message was last edited.
+                          [IsDeleted <Boolean?>]: Indicates whether the message was deleted.
+                          [IsEdited <Boolean?>]: Indicates whether the message was edited after it was sent.
+                          [MessageType <String>]: plannerChatMessageType
+                          [ParentEntityId <String>]: ID of the task or plan the message belongs to.
+                          [Properties <IMicrosoftGraphChatMessageProperties>]: chatMessageProperties
+                            [(Any) <Object>]: This indicates any property can be added to this object.
+                            [Mentions <IMicrosoftGraphChatMention[]>]: Collection of @mentions in the message.
+                              [Index <Int32?>]: Character position of the mention within the message content.
+                              [Mentioned <String>]: Identifier of the mentioned user or application.
+                              [Type <String>]: chatMentionType
+                            [Reactions <IMicrosoftGraphChatReaction[]>]: Collection of reactions applied to the message.
+                              [Key <String>]: Identifier of the reaction (for example, an emoji key).
+                              [Users <IMicrosoftGraphCreationTimestamp[]>]: Users who applied the reaction, and when.
+                                [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                                [CreatedDateTime <DateTime?>]: Date and time the action occurred.
+                          [ThreadType <String>]: plannerChatThreadType
+                        [Notes <IMicrosoftGraphItemBody>]: itemBody
+                        [ParentTaskId <String>]: ID of the parent task, if this task is a subtask.
+                        [PercentComplete <Int32?>]: Percentage of the task's completion, ranging from 0 to 100.
+                        [PersonalView <IMicrosoftGraphTaskPersonalView>]: taskPersonalView
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                          [IsOnMyDay <Boolean?>]: Indicates whether the task is included in the user's My Day view.
+                        [PlanId <String>]: ID of the plan that contains the task.
+Immutable after creation.
+                        [PlanView <IMicrosoftGraphTaskPlanView>]: taskPlanView
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                          [AppliedCategoryIds <String[]>]: IDs of the categories applied to the task within this plan.
+                        [Priority <Int32?>]: Priority of the task.
+Supported values range from 0 (urgent) to 10 (low).
+                        [Recurrence <IMicrosoftGraphPlannerTaskRecurrence>]: plannerTaskRecurrence
+                        [StartDateTime <IMicrosoftGraphDateWithOptionalTime>]: dateWithOptionalTime
+                        [Status <String>]: plannerTaskStatus
+                        [UserAssignments <IMicrosoftGraphUserAssignment[]>]: The collection of user assignments on the task.
+Read-only.
+Nullable.
+                          [Id <String>]: The unique identifier for an entity.
+Read-only.
+                          [AssignedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                          [AssignedDateTime <DateTime?>]: Date and time the assignment was made.
+                          [Capabilities <IMicrosoftGraphUserAssignmentCapability>]: userAssignmentCapability
+                            [(Any) <Object>]: This indicates any property can be added to this object.
+                            [Extensions <Boolean?>]: Indicates whether custom extension fields are enabled for the user assignment.
+                          [User <IMicrosoftGraphIdentity>]: identity
+                    [HasChat <Boolean?>]: Indicates whether the plan has an associated chat.
+                    [HistoryItems <IMicrosoftGraphHistoryItem[]>]: The collection of history (audit) items for the plan.
+Read-only.
+Nullable.
+                      [Id <String>]: The unique identifier for an entity.
+Read-only.
+                      [Actor <IMicrosoftGraphIdentitySet>]: identitySet
+                      [EntityId <String>]: ID of the entity the history item describes.
+                      [EntityType <String>]: historyEntityType
+                      [EventType <String>]: historyEventType
+                      [NewData <String>]: Serialized representation of the entity state after the change.
+                      [OldData <String>]: Serialized representation of the entity state before the change.
+                      [PlanId <String>]: ID of the plan the change occurred in.
+                    [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                    [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                    [Links <IMicrosoftGraphContentLink[]>]: The collection of content links attached to the plan.
+Read-only.
+Nullable.
+                    [PlanView <IMicrosoftGraphPlanView>]: planView
+                      [(Any) <Object>]: This indicates any property can be added to this object.
+                      [Categories <IMicrosoftGraphCategoryDefinition[]>]: 
+                        [Id <String>]: The unique identifier for an entity.
+Read-only.
+                        [Capabilities <IMicrosoftGraphCategoryDefinitionCapability>]: categoryDefinitionCapability
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                          [Extensions <Boolean?>]: Indicates whether custom extension fields are enabled for the category definition.
+                        [DisplayName <String>]: Name of the category.
+                        [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                    [SharedWithContainers <IMicrosoftGraphPlannerSharedWithContainer[]>]: The list of containers (for example, additional groups or channels) that the plan is shared with.
+                    [Tasks <IMicrosoftGraphTask[]>]: The collection of tasks in the plan.
+Read-only.
+Nullable.
                 [PreferredDataLocation <String>]: The preferred data location for the Microsoft 365 group.
 By default, the group inherits the group creator's preferred data location.
 To set this property, the calling app must be granted the Directory.ReadWrite.All permission and the user be assigned at least one of the following Microsoft Entra roles:  User Account Administrator Directory Writer  Exchange Administrator  SharePoint Administrator  For more information about this property, see OneDrive Online Multi-Geo and Create a Microsoft 365 group with a specific PDL.
@@ -6708,6 +7111,10 @@ Read-only.
 Currently, only shared channels are supported.
 Read-only.
 Nullable.
+                      [PlansV2 <IMicrosoftGraphPlan[]>]: Read-only.
+Nullable.
+The collection of Planner Graph V4 plans owned by the Teams channel.
+Currently, only shared channels are supported.
                     [SharedWithTeams <IMicrosoftGraphSharedWithChannelTeamInfo[]>]: A collection of teams with which a channel is shared.
                       [DisplayName <String>]: The name of the team.
                       [Team <IMicrosoftGraphTeam>]: team
@@ -7147,6 +7554,15 @@ Read-Only.
 Read-Only.
 The possible values are Active, ActiveWithError, Disabled, and Error.
               [LicenseDetails <IMicrosoftGraphLicenseDetails[]>]: 
+              [Lifecycle <IMicrosoftGraphIdentityGovernanceUserIdentityLifecycle>]: userIdentityLifecycle
+                [(Any) <Object>]: This indicates any property can be added to this object.
+                [ComplianceIssues <IMicrosoftGraphIdentityGovernanceComplianceIssue[]>]: The collection of compliance issues that describe why the identity is currently non-compliant with its governing policy.
+                [EffectiveGoverningPolicy <IMicrosoftGraphIdentityGovernanceLifecyclePolicy>]: lifecyclePolicy
+                [LastAttestationDateTime <DateTime?>]: The date and time when the identity was last attested.
+This value can be null if the identity hasn't yet been attested.
+                [Id <String>]: The unique identifier for an entity.
+Read-only.
+                [ComplianceState <String>]: complianceState
               [Mail <String>]: The SMTP address for the user, for example, admin@contoso.com.
 Changes to this property also update the user's proxyAddresses collection to include the value as an SMTP address.
 This property can't contain accent characters.
@@ -8114,6 +8530,7 @@ Read-only.
                       [Title <String>]: 
                     [Text <String>]: 
                     [Title <String>]: 
+                  [RecapUrl <String>]: 
                   [Viewpoint <IMicrosoftGraphCallAiInsightViewPoint>]: callAiInsightViewPoint
                     [(Any) <Object>]: This indicates any property can be added to this object.
                     [MentionEvents <IMicrosoftGraphMentionEvent[]>]: 
@@ -8647,6 +9064,9 @@ Returns the plannerPlans that the user marked as favorites.
 Nullable.
 Returns the plannerTasks to be shown in the My Day view of the user.
                 [Plans <IMicrosoftGraphPlannerPlan[]>]: 
+                [PlansV2 <IMicrosoftGraphPlan[]>]: Read-only.
+Nullable.
+The collection of Planner Graph V4 plans associated with the user.
                 [RecentPlanReferences <IMicrosoftGraphPlannerRecentPlanReferenceCollection>]: plannerRecentPlanReferenceCollection
                   [(Any) <Object>]: This indicates any property can be added to this object.
                 [RecentPlans <IMicrosoftGraphPlannerPlan[]>]: Read-only.
@@ -8658,6 +9078,9 @@ Returns the plannerPlans contained by the plannerRosters the user is a member.
                 [Tasks <IMicrosoftGraphPlannerTask[]>]: Read-only.
 Nullable.
 Returns the plannerTasks assigned to the user.
+                [TasksV2 <IMicrosoftGraphTask[]>]: Read-only.
+Nullable.
+The collection of Planner Graph V4 tasks assigned to the user.
               [PostalCode <String>]: The postal code for the user's postal address.
 The postal code is specific to the user's country/region.
 In the United States of America, this attribute contains the ZIP code.
@@ -8678,9 +9101,9 @@ This attribute returns an empty string.Requires $select to retrieve.
                 [Id <String>]: The unique identifier for an entity.
 Read-only.
                 [Activity <String>]: The supplemental information to a user's availability.
-Possible values are available, away, beRightBack, busy, doNotDisturb, offline, outOfOffice, presenceUnknown.
+Possible values are Available, Away, BeRightBack, Busy, DoNotDisturb, Offline, OutOfOffice, PresenceUnknown.
                 [Availability <String>]: The base presence information for a user.
-Possible values are available, away, beRightBack, busy, doNotDisturb, focusing, inACall, inAMeeting, offline, presenting, presenceUnknown.
+Possible values are Available, Away, BeRightBack, Busy, DoNotDisturb, Focusing, InACall, InAMeeting, Offline, Presenting, PresenceUnknown.
                 [OutOfOfficeSettings <IMicrosoftGraphOutOfOfficeSettings>]: outOfOfficeSettings
                   [(Any) <Object>]: This indicates any property can be added to this object.
                   [IsOutOfOffice <Boolean?>]: True if either:It is currently in the out of office time window configured on the Outlook or Teams client.There is currently an event on the user's calendar that's marked as Show as Out of OfficeOtherwise, false.
@@ -9285,6 +9708,8 @@ Read-only.
                   [Colleagues <IMicrosoftGraphRelatedPerson[]>]: Colleagues that are associated with this position.
                     [DisplayName <String>]: Name of the person.
                     [Relationship <String>]: personRelationship
+                    [RelationshipLabel <String>]: Information (free-text) describing the relationship between the user and the related person.
+This property provides additional context beyond the predefined relationship values and can be used by clients, including AI-powered experiences, to better understand and reason about the relationship.
                     [UserId <String>]: The user's directory object ID (Microsoft Entra ID or CID).
                     [UserPrincipalName <String>]: Email address or reference to person within the organization.
                   [Detail <IMicrosoftGraphPositionDetail>]: positionDetail
@@ -9845,9 +10270,9 @@ Read-only.
 Nullable.
               [TransitiveReports <IMicrosoftGraphDirectoryObject[]>]: The transitive reports for a user.
 Read-only.
-              [UsageLocation <String>]: A two-letter country code (ISO standard 3166).
-Required for users that are assigned licenses due to legal requirements to check for availability of services in countries.
- Examples include: US, JP, and GB.
+              [UsageLocation <String>]: A two-letter country/region code (ISO standard 3166).
+Required for users that are assigned licenses due to legal requirements to check for availability of services in countries/regions.
+Examples include: US, JP, and GB.
 Not nullable.
 Supports $filter (eq, ne, not, ge, le, in, startsWith, and eq on null values).
               [UsageRights <IMicrosoftGraphUsageRight[]>]: Represents the usage rights a user has been granted.
@@ -10952,6 +11377,10 @@ Supports $expand.
                   [AppRoles <IMicrosoftGraphAppRole[]>]: The roles exposed by the application, which this service principal represents.
 For more information, see the appRoles property definition on the application entity.
 Not nullable.
+App roles and exposed delegated permission scopes (publishedPermissionScopes) share a default limit of 700 permission definitions per service principal, including definitions inherited from the application and definitions added directly to the service principal.
+Enabled and disabled definitions both count.
+This limit counts definitions, not app role assignments.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
                     [AllowedMemberTypes <String[]>]: Specifies whether this app role can be assigned to users and groups (by setting to ['User']), to other application's (by setting to ['Application'], or both (by setting to ['User', 'Application']).
 App roles supporting assignment to other applications' service principals are also known as application permissions.
 The 'Application' value is only supported for app roles defined on application entities.
@@ -11180,6 +11609,104 @@ Read-only.
                     [SkuPartNumber <String>]: Unique SKU display name.
 Equal to the skuPartNumber on the related subscribedSku object; for example, AAD_Premium.
 Read-only.
+                  [Lifecycle <IMicrosoftGraphIdentityGovernanceIdentityLifecycle>]: identityLifecycle
+                    [(Any) <Object>]: This indicates any property can be added to this object.
+                    [Id <String>]: The unique identifier for an entity.
+Read-only.
+                    [ComplianceIssues <IMicrosoftGraphIdentityGovernanceComplianceIssue[]>]: The collection of compliance issues that describe why the identity is currently non-compliant with its governing policy.
+                      [Id <String>]: The unique identifier for an entity.
+Read-only.
+                      [Description <String>]: A human-readable description of the compliance issue.
+                      [GoverningPolicyReferenceId <String>]: The identifier of the lifecycle policy that generated the compliance issue.
+                      [IssueCode <String>]: A code that identifies the type of compliance issue.
+                      [RuleType <String>]: The type of rule that generated the compliance issue, so callers can identify which rule caused non-compliance.
+                    [EffectiveGoverningPolicy <IMicrosoftGraphIdentityGovernanceLifecyclePolicy>]: lifecyclePolicy
+                      [(Any) <Object>]: This indicates any property can be added to this object.
+                      [Id <String>]: The unique identifier for an entity.
+Read-only.
+                      [CreatedBy <IMicrosoftGraphDirectoryObject>]: directoryObject
+                      [CreatedDateTime <DateTime?>]: The date and time when the policy was created.
+                      [Description <String>]: The description of the policy.
+                      [DisplayName <String>]: The display name of the policy.
+                      [EnforcementAction <IMicrosoftGraphIdentityGovernanceLifecyclePolicyEnforcementAction>]: lifecyclePolicyEnforcementAction
+                        [(Any) <Object>]: This indicates any property can be added to this object.
+                      [GracePeriodInDays <Int32?>]: The number of days after an identity becomes non-compliant before the enforcement action is applied.
+                      [IsEnabled <Boolean?>]: Indicates whether the policy is enabled and actively evaluated.
+                      [LastModifiedBy <IMicrosoftGraphDirectoryObject>]: directoryObject
+                      [LastModifiedDateTime <DateTime?>]: The date and time when the policy was last modified.
+                      [NotificationSchedule <IMicrosoftGraphIdentityGovernanceLifecyclePolicyNotificationSettings>]: lifecyclePolicyNotificationSettings
+                        [(Any) <Object>]: This indicates any property can be added to this object.
+                        [AdditionalFallbackRecipients <String[]>]: The email addresses used when no targeted notification recipient has a valid email address.
+These addresses aren't copied on every notification or used alongside a valid targeted recipient.
+                        [OffsetsAfterNonComplianceInDays <Int32[]>]: The offsets, in days after an identity becomes non-compliant, at which notifications are sent.
+                      [PolicySource <String>]: lifecyclePolicySource
+                      [Report <IMicrosoftGraphIdentityGovernanceLifecyclePolicyReport>]: lifecyclePolicyReport
+                        [(Any) <Object>]: This indicates any property can be added to this object.
+                        [Id <String>]: The unique identifier for an entity.
+Read-only.
+                        [PolicyVersion <Int32?>]: The version of the lifecycle policy represented by the report.
+                        [ScopeProcessing <IMicrosoftGraphIdentityGovernanceLifecyclePolicyScopeProcessing>]: lifecyclePolicyScopeProcessing
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                          [CurrentStartedDateTime <DateTime?>]: The date and time when the current scope-processing operation started.
+                          [CurrentStatus <String>]: lifecyclePolicyScopeProcessingStatus
+                          [LastSuccessfulProcessingDateTime <DateTime?>]: The date and time when scope processing last completed successfully.
+                          [LatestAttempt <IMicrosoftGraphIdentityGovernanceLifecyclePolicyScopeProcessingAttempt>]: lifecyclePolicyScopeProcessingAttempt
+                            [(Any) <Object>]: This indicates any property can be added to this object.
+                            [CompletedDateTime <DateTime?>]: The date and time when the attempt completed.
+                            [Error <IMicrosoftGraphPublicError>]: publicError
+                              [(Any) <Object>]: This indicates any property can be added to this object.
+                              [Code <String>]: Represents the error code.
+                              [Details <IMicrosoftGraphPublicErrorDetail[]>]: Details of the error.
+                                [Code <String>]: The error code.
+                                [Message <String>]: The error message.
+                                [Target <String>]: The target of the error.
+                              [InnerError <IMicrosoftGraphPublicInnerError>]: publicInnerError
+                                [(Any) <Object>]: This indicates any property can be added to this object.
+                                [Code <String>]: The error code.
+                                [Details <IMicrosoftGraphPublicErrorDetail[]>]: A collection of error details.
+                                [Message <String>]: The error message.
+                                [Target <String>]: The target of the error.
+                              [Message <String>]: A non-localized message for the developer.
+                              [Target <String>]: The target of the error.
+                            [StartedDateTime <DateTime?>]: The date and time when the attempt started.
+                            [Status <String>]: lifecyclePolicyScopeProcessingAttemptStatus
+                        [Subjects <IMicrosoftGraphIdentityGovernanceLifecyclePolicySubjectReport[]>]: The processing results for subjects included in the report.
+                          [Id <String>]: The unique identifier for an entity.
+Read-only.
+                          [Compliance <IMicrosoftGraphIdentityGovernanceLifecyclePolicySubjectCompliance>]: lifecyclePolicySubjectCompliance
+                            [(Any) <Object>]: This indicates any property can be added to this object.
+                            [EvaluatedDateTime <DateTime?>]: The date and time when the subject's compliance was evaluated.
+                            [Status <String>]: lifecyclePolicyComplianceStatus
+                          [EffectivePolicy <IMicrosoftGraphIdentityGovernanceLifecyclePolicyReference>]: lifecyclePolicyReference
+                            [(Any) <Object>]: This indicates any property can be added to this object.
+                            [Id <String>]: The unique identifier of the referenced lifecycle policy.
+                            [Version <Int32?>]: The version of the referenced lifecycle policy.
+                          [Enforcement <IMicrosoftGraphIdentityGovernanceLifecyclePolicySubjectEnforcement>]: lifecyclePolicySubjectEnforcement
+                            [(Any) <Object>]: This indicates any property can be added to this object.
+                            [IsLocked <Boolean?>]: Indicates whether enforcement is locked.
+                            [IsTerminal <Boolean?>]: Indicates whether enforcement reached a terminal state.
+                            [LastAction <String>]: lifecyclePolicyEnforcementActionState
+                            [LastActionDateTime <DateTime?>]: The date and time when the last enforcement action completed.
+                            [NextAction <String>]: lifecyclePolicyNextEnforcementAction
+                            [NextActionDateTime <DateTime?>]: The date and time when the next enforcement action is scheduled.
+                            [Status <String>]: lifecyclePolicyEnforcementStatus
+                          [Relationship <String>]: lifecyclePolicyRelationship
+                          [Subject <IMicrosoftGraphIdentityGovernanceLifecyclePolicySubjectReference>]: lifecyclePolicySubjectReference
+                            [(Any) <Object>]: This indicates any property can be added to this object.
+                            [Id <String>]: The unique identifier of the subject.
+                        [SubjectsInScopeCount <Int32?>]: The number of subjects currently in scope for the policy.
+                      [Rules <IMicrosoftGraphIdentityGovernanceLifecyclePolicyRule[]>]: The collection of inline compliance rules evaluated for the policy.
+Rules are combined with AND logic.
+A maximum of 10 rules are allowed per policy.
+                        [Id <String>]: The unique identifier for an entity.
+Read-only.
+                        [IsEnabled <Boolean?>]: Indicates whether the rule is enabled and evaluated as part of its policy.
+                      [Scope <IMicrosoftGraphSubjectSet>]: subjectSet
+                        [(Any) <Object>]: This indicates any property can be added to this object.
+                      [VersionNumber <Int32?>]: The version number of the policy, which increments each time the policy is updated.
+                      [Versions <IMicrosoftGraphIdentityGovernanceLifecyclePolicy[]>]: The collection of previous versions of the policy.
+                    [LastAttestationDateTime <DateTime?>]: The date and time when the identity was last attested.
+This value can be null if the identity hasn't yet been attested.
                   [LoginUrl <String>]: Specifies the URL where the service provider redirects the user to Microsoft Entra ID to authenticate.
 Microsoft Entra ID uses the URL to launch the application from Microsoft 365 or the Microsoft Entra My Apps.
 When blank, Microsoft Entra ID performs IdP-initiated sign-on for applications configured with SAML-based single sign-on.
@@ -11285,6 +11812,9 @@ For applications that aren't SAML, don't write or otherwise rely on this propert
 For more information, see the oauth2PermissionScopes property on the application entity's api property.
 Not nullable.
 Note: This property is named oauth2PermissionScopes in v1.0.
+These scopes and appRoles share a default limit of 700 permission definitions per service principal.
+Enabled and disabled definitions both count.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
                     [AdminConsentDescription <String>]: A description of the delegated permissions, intended to be read by an administrator granting the permission on behalf of all users.
 This text appears in tenant-wide admin consent experiences.
                     [AdminConsentDisplayName <String>]: The permission's title, intended to be read by an administrator granting the permission on behalf of all users.
@@ -11821,6 +12351,69 @@ Supports $filter (eq, not, ge, le).
 For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
 Read-only.
 Supports $filter (eq, ne, not, ge, le, and eq on null values) and $orderby.
+                      [CloudLicensing <IMicrosoftGraphCloudLicensingDeviceCloudLicensing>]: deviceCloudLicensing
+                        [(Any) <Object>]: This indicates any property can be added to this object.
+                        [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: 
+                          [Id <String>]: The unique identifier for an entity.
+Read-only.
+                          [Allotment <IMicrosoftGraphCloudLicensingAllotment>]: allotment
+                            [(Any) <Object>]: This indicates any property can be added to this object.
+                            [Id <String>]: The unique identifier for an entity.
+Read-only.
+                            [AllottedUnits <Int32?>]: The number of licenses contained within the allotment.
+Not nullable.
+Read-only.
+                            [AssignableTo <String>]: assigneeTypes
+                            [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: The list of license assignments that consume licenses from this allotment.
+Not nullable.
+                            [ConsumedUnits <Int32?>]: The number of licenses that are currently consumed by assignments from this allotment.
+Not nullable.
+Read-only.
+                            [ExternalServiceIdentifier <String>]: 
+                            [Services <IMicrosoftGraphCloudLicensingService[]>]: The list of services that might be enabled or disabled for assignments from this allotment.
+Not nullable.
+Read-only.
+                              [AssignableTo <String>]: assigneeTypes
+                              [PlanId <String>]: The unique identifier of the service plan that is equal to the servicePlanId property on the related servicePlanInfo objects.
+                              [PlanName <String>]: The name of the service plan that is equal to the servicePlanName property on the related servicePlanInfo objects.
+                            [SkuId <String>]: Unique identifier (GUID) for the service SKU that is equal to the skuId property on the related subscribedSku object.
+Read-only.
+Supports $filter.
+                            [SkuPartNumber <String>]: Unique SKU display name that is equal to the skuPartNumber on the related subscribedSku object; for example, AAD_Premium.
+Read-only.
+                            [Subscriptions <IMicrosoftGraphCloudLicensingSubscription[]>]: Basic information about the subscriptions that supports this allotment.
+                              [NextLifecycleDate <DateTime?>]: The date on which the current state transitions to the next state.
+                              [StartDate <DateTime?>]: The date when the subscription started.
+                              [State <String>]: subscriptionState
+                              [SubscriptionId <String>]: Identifier for the subscription object.
+                              [Tags <String>]: subscriptionTags
+                            [WaitingMembers <IMicrosoftGraphCloudLicensingWaitingMember[]>]: List of over-assigned users who are in the waiting room for an allotment due to license capacity limits.
+                              [Id <String>]: The unique identifier for an entity.
+Read-only.
+                              [Allotment <IMicrosoftGraphCloudLicensingAllotment>]: allotment
+                              [AssignedTo <IMicrosoftGraphDirectoryObject>]: directoryObject
+                              [WaitingSinceDateTime <DateTime?>]: Indicates the moment when the user or device first waited for this license.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
+For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
+                          [AssignedTo <IMicrosoftGraphDirectoryObject>]: directoryObject
+                          [DisabledServicePlanIds <String[]>]: The list of disabled service plans for this assignment.
+Not nullable.
+                        [UsageRights <IMicrosoftGraphCloudLicensingUsageRight[]>]: 
+                          [Id <String>]: The unique identifier for an entity.
+Read-only.
+                          [Allotments <IMicrosoftGraphCloudLicensingAllotment[]>]: The set of allotments associated with the assignments that combine to form this usageRight.
+                          [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: The set of assignments that combine to form this usageRight, including both direct assignments and assignments inherited through group membership.
+                          [ExternalServiceIdentifier <String>]: 
+                          [Services <IMicrosoftGraphCloudLicensingService[]>]: Information about the services associated with the usageRight.
+Not nullable.
+Read-only.
+Supports $filter on the planId property.
+                          [SkuId <String>]: Unique identifier (GUID) for the service SKU that is equal to the skuId property on the related subscribedSku object.
+Read-only.
+Supports $filter.
+                          [SkuPartNumber <String>]: Unique SKU display name that is equal to the skuPartNumber on the related subscribedSku object; for example, AAD_Premium.
+Read-only.
+                        [WaitingMembers <IMicrosoftGraphCloudLicensingWaitingMember[]>]: 
                       [Commands <IMicrosoftGraphCommand[]>]: Set of commands sent to this device.
                         [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -12750,6 +13343,8 @@ For example, in the access reviews decisions API, this property might record the
 For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
                         [DisplayName <String>]: The name of the reaction.
                         [ReactionContentUrl <String>]: The hosted content URL for the custom reaction type.
+                        [ReactionId <String>]: The service-issued identifier for a custom emoji reaction.
+The identifier is scoped to the tenant.
                         [ReactionType <String>]: The reaction type.
 Supported values include Unicode characters, custom, and some backward-compatible reaction types, such as like, angry, sad, laugh, heart, and surprised.
                         [User <IMicrosoftGraphChatMessageReactionIdentitySet>]: chatMessageReactionIdentitySet
@@ -12953,64 +13548,6 @@ For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
 Read-only.
 Supports $filter.
                     [UsageRight <IMicrosoftGraphCloudLicensingUsageRight>]: usageRight
-                      [(Any) <Object>]: This indicates any property can be added to this object.
-                      [Id <String>]: The unique identifier for an entity.
-Read-only.
-                      [Allotments <IMicrosoftGraphCloudLicensingAllotment[]>]: The set of allotments associated with the assignments that combine to form this usageRight.
-                        [Id <String>]: The unique identifier for an entity.
-Read-only.
-                        [AllottedUnits <Int32?>]: The number of licenses contained within the allotment.
-Not nullable.
-Read-only.
-                        [AssignableTo <String>]: assigneeTypes
-                        [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: The list of license assignments that consume licenses from this allotment.
-Not nullable.
-                          [Id <String>]: The unique identifier for an entity.
-Read-only.
-                          [Allotment <IMicrosoftGraphCloudLicensingAllotment>]: allotment
-                          [AssignedTo <IMicrosoftGraphDirectoryObject>]: directoryObject
-                          [DisabledServicePlanIds <String[]>]: The list of disabled service plans for this assignment.
-Not nullable.
-                        [ConsumedUnits <Int32?>]: The number of licenses that are currently consumed by assignments from this allotment.
-Not nullable.
-Read-only.
-                        [ExternalServiceIdentifier <String>]: 
-                        [Services <IMicrosoftGraphCloudLicensingService[]>]: The list of services that might be enabled or disabled for assignments from this allotment.
-Not nullable.
-Read-only.
-                          [AssignableTo <String>]: assigneeTypes
-                          [PlanId <String>]: The unique identifier of the service plan that is equal to the servicePlanId property on the related servicePlanInfo objects.
-                          [PlanName <String>]: The name of the service plan that is equal to the servicePlanName property on the related servicePlanInfo objects.
-                        [SkuId <String>]: Unique identifier (GUID) for the service SKU that is equal to the skuId property on the related subscribedSku object.
-Read-only.
-Supports $filter.
-                        [SkuPartNumber <String>]: Unique SKU display name that is equal to the skuPartNumber on the related subscribedSku object; for example, AAD_Premium.
-Read-only.
-                        [Subscriptions <IMicrosoftGraphCloudLicensingSubscription[]>]: Basic information about the subscriptions that supports this allotment.
-                          [NextLifecycleDate <DateTime?>]: The date on which the current state transitions to the next state.
-                          [StartDate <DateTime?>]: The date when the subscription started.
-                          [State <String>]: subscriptionState
-                          [SubscriptionId <String>]: Identifier for the subscription object.
-                          [Tags <String>]: subscriptionTags
-                        [WaitingMembers <IMicrosoftGraphCloudLicensingWaitingMember[]>]: List of over-assigned users who are in the waiting room for an allotment due to license capacity limits.
-                          [Id <String>]: The unique identifier for an entity.
-Read-only.
-                          [Allotment <IMicrosoftGraphCloudLicensingAllotment>]: allotment
-                          [AssignedTo <IMicrosoftGraphDirectoryObject>]: directoryObject
-                          [WaitingSinceDateTime <DateTime?>]: Indicates the moment when the user or device first waited for this license.
-The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
-For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
-                      [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: The set of assignments that combine to form this usageRight, including both direct assignments and assignments inherited through group membership.
-                      [ExternalServiceIdentifier <String>]: 
-                      [Services <IMicrosoftGraphCloudLicensingService[]>]: Information about the services associated with the usageRight.
-Not nullable.
-Read-only.
-Supports $filter on the planId property.
-                      [SkuId <String>]: Unique identifier (GUID) for the service SKU that is equal to the skuId property on the related subscribedSku object.
-Read-only.
-Supports $filter.
-                      [SkuPartNumber <String>]: Unique SKU display name that is equal to the skuPartNumber on the related subscribedSku object; for example, AAD_Premium.
-Read-only.
                   [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: 
                   [UsageRights <IMicrosoftGraphCloudLicensingUsageRight[]>]: 
                   [WaitingMembers <IMicrosoftGraphCloudLicensingWaitingMember[]>]: 
@@ -13179,8 +13716,6 @@ Read-only.
                   [Assignments <IMicrosoftGraphCloudPcPoolAssignment[]>]: The collection of assignments that grant user or service principal identities access to this pool.
                     [Id <String>]: The unique identifier for an entity.
 Read-only.
-                  [Capabilities <IMicrosoftGraphCloudPcPoolCapabilityConfiguration>]: cloudPcPoolCapabilityConfiguration
-                    [(Any) <Object>]: This indicates any property can be added to this object.
                   [CloudPcConfiguration <IMicrosoftGraphCloudPcConfiguration>]: cloudPcConfiguration
                     [(Any) <Object>]: This indicates any property can be added to this object.
                     [ImageDisplayName <String>]: The display name of the image.
@@ -13346,7 +13881,8 @@ Currently contacts is the only recognized contacts folder.
                 [Contacts <IMicrosoftGraphContact[]>]: The user's contacts.
 Read-only.
 Nullable.
-                [Country <String>]: The country or region where the user is located; for example, US or UK.
+                [Country <String>]: The ISO 3166-1 alpha-2 location code associated with the user; for example, US or GB.
+The property name is part of the Microsoft Graph API contract.
 Maximum length is 128 characters.
 Supports $filter (eq, ne, not, ge, le, in, startsWith, and eq on null values).
                 [CreatedDateTime <DateTime?>]: The date and time the user was created in ISO 8601 format and UTC.
@@ -13413,7 +13949,9 @@ Read-only.
                             [Value <String>]: 
                         [ContentEntries <IMicrosoftGraphProcessContentMetadataBase[]>]: A collection of content entries to be processed.
 Each entry contains the content itself and its metadata.
-Use conversation metadata for content like prompts and responses, file metadata for files, and content activity metadata for enforcement result status entries.
+Use conversation metadata for content like prompts and responses and file metadata for files.
+For the ContentActivity API only, use content activity metadata for DLP enforcement results or evaluation incomplete activity metadata when policy evaluation couldn't be completed.
+The ContentActivity-specific types aren't supported by the processContent or processContentAsync APIs.
 Required.
                           [Content <IMicrosoftGraphContentBase>]: contentBase
                             [(Any) <Object>]: This indicates any property can be added to this object.
@@ -13550,8 +14088,7 @@ Non-empty for contact, privateDL and mailbox members.
 ReadOnly.
                     [Type <String>]: recipientType
                   [Notes <String>]: Notes about the distribution list.
-                  [PersonIdentifier <String>]: The unique identifier of the distribution list in the mailbox.
-Read-only.
+                  [PersonId <String>]: 
                   [SingleValueExtendedProperties <IMicrosoftGraphSingleValueLegacyExtendedProperty[]>]: The collection of single-value extended properties defined for the distribution list.
 Read-only.
                 [Drive <IMicrosoftGraphDrive>]: drive
@@ -14932,20 +15469,6 @@ For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
                       [Id <String>]: The unique identifier for an entity.
 Read-only.
                       [Error <IMicrosoftGraphPublicError>]: publicError
-                        [(Any) <Object>]: This indicates any property can be added to this object.
-                        [Code <String>]: Represents the error code.
-                        [Details <IMicrosoftGraphPublicErrorDetail[]>]: Details of the error.
-                          [Code <String>]: The error code.
-                          [Message <String>]: The error message.
-                          [Target <String>]: The target of the error.
-                        [InnerError <IMicrosoftGraphPublicInnerError>]: publicInnerError
-                          [(Any) <Object>]: This indicates any property can be added to this object.
-                          [Code <String>]: The error code.
-                          [Details <IMicrosoftGraphPublicErrorDetail[]>]: A collection of error details.
-                          [Message <String>]: The error message.
-                          [Target <String>]: The target of the error.
-                        [Message <String>]: A non-localized message for the developer.
-                        [Target <String>]: The target of the error.
                       [PercentageComplete <Int32?>]: A value between 0 and 100 that indicates the progress of the operation.
                       [ResourceId <String>]: A unique identifier for the result.
                       [Type <String>]: Type of the operation.
@@ -15319,8 +15842,8 @@ Requires $select to retrieve.
 This property can be specified during group creation or update.
 However, for cloud security groups, it's immutable once set.
 This property can be updated only in delegated scenarios where the caller requires both the Microsoft Graph permission and a supported administrator role.
-See Key differences from Microsoft 365 group labeling to learn more about managing this property for Microsoft 365 vs.
-cloud security groups.
+To learn more about managing this property for Microsoft 365 vs.
+cloud security groups, see Key differences from Microsoft 365 group labeling.
                     [DisplayName <String>]: The display name of the label.
 Read-only.
                     [LabelId <String>]: The unique identifier of the label.
@@ -15456,6 +15979,15 @@ Read-only.
                   [Description <String>]: An optional description for the group.
 Returned by default.
 Supports $filter (eq, ne, not, ge, le, startsWith) and $search.
+                  [DisableNesting <Boolean?>]: Indicates whether other groups can be added as members of this group.
+The default value is false.
+When set to true, other groups can't be added as members.
+You can set this property only for security groups that have isAssignableToRole set to false.
+The property is read-only for Microsoft 365 groups and groups that have isAssignableToRole set to true.
+Not nullable.
+Requires $select to retrieve.
+Supports $filter (eq).
+The least privileged permission to read or write this property is Group-NestingSupport.ReadWrite.All.
                   [DisplayName <String>]: The display name for the group.
 Required.
 Maximum length is 256 characters.
@@ -15782,8 +16314,13 @@ Returns the plannerPlans owned by the group.
 Read-only.
                       [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
                         [(Any) <Object>]: This indicates any property can be added to this object.
+                        [IsArchived <Boolean?>]: Read-only.
+Indicates whether the entity is archived.
                         [Justification <String>]: Read-only.
 Reason why the entity was archived or unarchived.
+                        [ModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                        [ModifiedDateTime <DateTime?>]: Read-only.
+Date and time at which the entity's archive status changed.
                         [StatusChangedBy <IMicrosoftGraphIdentitySet>]: identitySet
                         [StatusChangedDateTime <DateTime?>]: Read-only.
 Date and time at which the entity's archive status changed.
@@ -16115,6 +16652,297 @@ Read-only.
 Nullable.
                       [Title <String>]: Required.
 Title of the plan.
+                    [PlansV2 <IMicrosoftGraphPlan[]>]: Read-only.
+Nullable.
+The collection of Planner Graph V4 plans owned by the group.
+                      [Id <String>]: The unique identifier for an entity.
+Read-only.
+                      [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
+                      [Buckets <IMicrosoftGraphBucket[]>]: The collection of buckets in the plan.
+Read-only.
+Nullable.
+                        [Id <String>]: The unique identifier for an entity.
+Read-only.
+                        [Capabilities <IMicrosoftGraphBucketCapability>]: bucketCapability
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                          [Extensions <Boolean?>]: Indicates whether custom extension fields are enabled for the bucket.
+                        [CreationInfo <IMicrosoftGraphCreationInfo>]: creationInfo
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                          [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                          [CreatedDateTime <DateTime?>]: Date and time the entity was created.
+                          [ExternalId <String>]: Identifier of the entity in an external system, if it originated outside Planner.
+                          [ExternalUrl <String>]: URL of the entity in the external system, if applicable.
+                          [ExternalVersion <String>]: Version of the entity in the external system, if applicable.
+                          [ScenarioId <String>]: Identifier of the scenario or workflow that created the entity.
+                          [Scope <String>]: Scope the entity was created in.
+                        [DisplayName <String>]: Title of the bucket.
+                        [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                        [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                        [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                        [PlanId <String>]: ID of the plan that contains the bucket.
+Immutable after creation.
+                      [Calendar <IMicrosoftGraphPlanCalendar>]: planCalendar
+                        [(Any) <Object>]: This indicates any property can be added to this object.
+                        [TimeZone <String>]: Time zone the plan's calendar is expressed in.
+                        [WorkDayDefaults <IMicrosoftGraphWorkDayDefaults>]: workDayDefaults
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                          [EndTime <String>]: Default end time of the working day.
+                          [StartTime <String>]: Default start time of the working day.
+                      [Capabilities <IMicrosoftGraphPlanCapability>]: planCapability
+                        [(Any) <Object>]: This indicates any property can be added to this object.
+                        [Calendar <Boolean?>]: Indicates whether calendar features are enabled for the plan.
+                        [CustomFields <Boolean?>]: Indicates whether custom fields are enabled for the plan.
+                        [Extensions <Boolean?>]: Indicates whether custom extension fields are enabled for the plan.
+                        [Goals <Boolean?>]: Indicates whether goals are enabled for the plan.
+                        [Undo <Boolean?>]: Indicates whether undo is enabled for the plan.
+                      [Container <IMicrosoftGraphPlanContainer>]: planContainer
+                        [(Any) <Object>]: This indicates any property can be added to this object.
+                        [ContainerId <String>]: ID of the container (group ID, user ID, or Teams channel ID).
+                        [ContainerType <String>]: plannerContainerType
+                      [ContentSensitivityLabelAssignment <IMicrosoftGraphContentSensitivityLabelAssignment>]: contentSensitivityLabelAssignment
+                      [Contexts <IMicrosoftGraphPlanContextLink[]>]: The collection of context links describing where the plan is surfaced.
+Read-only.
+Nullable.
+                        [Id <String>]: The unique identifier for an entity.
+Read-only.
+                        [AssociationType <String>]: Describes how the plan is associated with the surface.
+                        [CustomLinkText <String>]: Custom text used to render the link, if provided.
+                        [DisplayAs <String>]: plannerPlanContextType
+                        [DisplayNameSegments <String[]>]: Display name segments used to render where the plan is surfaced.
+                        [IsActive <Boolean?>]: Indicates whether the context link is currently active.
+                        [IsCreation <Boolean?>]: Indicates whether this context link represents the original creation surface for the plan.
+                        [Key <String>]: Identifier for the context the plan is surfaced in.
+                        [OwnerAppId <String>]: Application ID of the app that owns the surface the plan is linked from.
+                        [WebUrl <String>]: URL of the surface where the plan is displayed.
+                      [CreationInfo <IMicrosoftGraphCreationInfo>]: creationInfo
+                      [CustomFieldDefinitions <IMicrosoftGraphCustomFieldDefinition[]>]: The collection of custom field definitions in the plan.
+Read-only.
+Nullable.
+                        [Id <String>]: The unique identifier for an entity.
+Read-only.
+                        [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
+                        [ChoiceOptions <IMicrosoftGraphCustomChoiceOption[]>]: The collection of selectable choice options for a single-choice or multiple-choice custom field.
+Read-only.
+Nullable.
+                          [Id <String>]: The unique identifier for an entity.
+Read-only.
+                          [DisplayName <String>]: Display text of the choice option.
+                          [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                        [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                        [DeletedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                        [DisplayName <String>]: Name of the custom field.
+                        [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                        [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                        [PlanId <String>]: ID of the plan the custom field is defined on.
+Required, and immutable after creation.
+                        [RollupType <String>]: customFieldRollupType
+                        [ValueType <String>]: customFieldValueType
+                      [Dependencies <IMicrosoftGraphDependency[]>]: The collection of dependencies between items in the plan.
+Read-only.
+Nullable.
+                        [Id <String>]: The unique identifier for an entity.
+Read-only.
+                        [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
+                        [Constraint <String>]: dependencyType
+                        [CreationInfo <IMicrosoftGraphCreationInfo>]: creationInfo
+                        [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                        [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                        [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                        [SourceItemId <String>]: ID of the source item in the dependency.
+                        [TargetItemId <String>]: ID of the target item in the dependency.
+                      [DisplayName <String>]: Title of the plan.
+                      [Duration <Int32?>]: Duration of the plan, in days.
+                      [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                      [Goals <IMicrosoftGraphGoal[]>]: The collection of goals in the plan.
+Read-only.
+Nullable.
+                        [Id <String>]: The unique identifier for an entity.
+Read-only.
+                        [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
+                        [Capabilities <IMicrosoftGraphGoalCapability>]: goalCapability
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                        [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                        [DisplayName <String>]: Title of the goal.
+                        [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                        [FinishDate <DateTime?>]: Date the goal is targeted to finish.
+                        [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                        [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                        [Notes <IMicrosoftGraphItemBody>]: itemBody
+                        [PlanId <String>]: ID of the plan that contains the goal.
+Required, and immutable after creation.
+                        [Priority <Int32?>]: Priority of the goal.
+                        [StartDate <DateTime?>]: Date the goal starts.
+                        [Status <String>]: plannerGoalStatus
+                        [Tasks <IMicrosoftGraphTask[]>]: The collection of tasks associated with the goal.
+Read-only.
+Nullable.
+                          [Id <String>]: The unique identifier for an entity.
+Read-only.
+                          [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
+                          [BucketId <String>]: ID of the bucket that the task belongs to.
+                          [Capabilities <IMicrosoftGraphTaskCapability>]: taskCapability
+                            [(Any) <Object>]: This indicates any property can be added to this object.
+                            [AssignedPriorityForTaskPersonalView <Boolean?>]: Indicates whether assigned priority is shown in the task's personal view.
+                            [Dependencies <Boolean?>]: Indicates whether dependencies are enabled for the task.
+                            [History <Boolean?>]: Indicates whether history tracking is enabled for the task.
+                          [Checklist <IMicrosoftGraphChecklistItemV4[]>]: The collection of checklist items on the task.
+Read-only.
+Nullable.
+                            [Id <String>]: The unique identifier for an entity.
+Read-only.
+                            [Capabilities <IMicrosoftGraphChecklistCapability>]: checklistCapability
+                              [(Any) <Object>]: This indicates any property can be added to this object.
+                              [Extensions <Boolean?>]: Indicates whether custom extension fields are enabled for the checklist item.
+                            [CompletedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                            [CompletedDateTime <DateTime?>]: Date and time the checklist item was checked.
+                            [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                            [DisplayName <String>]: Title of the checklist item.
+                            [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                            [IsChecked <Boolean?>]: Indicates whether the checklist item is checked (completed).
+                            [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                            [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                          [CompletedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                          [CompletedDateTime <DateTime?>]: Date and time the task was completed.
+                          [CreationInfo <IMicrosoftGraphCreationInfo>]: creationInfo
+                          [CustomFieldValues <IMicrosoftGraphCustomFieldValue[]>]: The collection of custom field values set on the task.
+Read-only.
+Nullable.
+                            [Id <String>]: The unique identifier for an entity.
+Read-only.
+                            [CustomFieldDefinitionId <String>]: ID of the customFieldDefinition this value is for.
+Immutable after creation.
+                            [Value <String>]: The value of the custom field, formatted according to the field's valueType.
+                          [DisplayName <String>]: Title of the task.
+                          [DueDateTime <IMicrosoftGraphDateWithOptionalTime>]: dateWithOptionalTime
+                            [(Any) <Object>]: This indicates any property can be added to this object.
+                            [Date <DateTime?>]: The date component of the value.
+                            [IsTimeSpecified <Boolean?>]: Indicates whether a specific time (not just a date) was provided.
+                            [Time <String>]: The optional time-of-day component of the value.
+                            [TimeZone <String>]: Time zone the time value is expressed in, if time is set.
+                          [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                          [FinishDateTime <IMicrosoftGraphDateWithOptionalTime>]: dateWithOptionalTime
+                          [GoalIds <String[]>]: IDs of the goals that the task is associated with.
+                          [HasChat <Boolean?>]: Indicates whether the task has an associated chat.
+                          [HasChildren <Boolean?>]: Indicates whether the task has subtasks.
+                          [IsCritical <Boolean?>]: Indicates whether the task is on the critical path, as computed from its dependencies.
+                          [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                          [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                          [Links <IMicrosoftGraphContentLink[]>]: The collection of content links attached to the task.
+Read-only.
+Nullable.
+                            [Id <String>]: The unique identifier for an entity.
+Read-only.
+                            [Capabilities <IMicrosoftGraphContentLinkCapability>]: contentLinkCapability
+                              [(Any) <Object>]: This indicates any property can be added to this object.
+                              [Extensions <Boolean?>]: Indicates whether custom extension fields are enabled for the content link.
+                            [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                            [DisplayName <String>]: Display label for the link.
+                            [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                            [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                            [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                            [LinkType <String>]: contentLinkType
+                            [WebUrl <String>]: URL the link points to.
+                          [Messages <IMicrosoftGraphPlannerChatMessage[]>]: The collection of chat messages associated with the task.
+Read-only.
+Nullable.
+                            [Id <String>]: The unique identifier for an entity.
+Read-only.
+                            [Content <String>]: Body content of the chat message.
+                            [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                            [DeletedTime <DateTime?>]: Date and time the message was deleted.
+                            [EditedTime <DateTime?>]: Date and time the message was last edited.
+                            [IsDeleted <Boolean?>]: Indicates whether the message was deleted.
+                            [IsEdited <Boolean?>]: Indicates whether the message was edited after it was sent.
+                            [MessageType <String>]: plannerChatMessageType
+                            [ParentEntityId <String>]: ID of the task or plan the message belongs to.
+                            [Properties <IMicrosoftGraphChatMessageProperties>]: chatMessageProperties
+                              [(Any) <Object>]: This indicates any property can be added to this object.
+                              [Mentions <IMicrosoftGraphChatMention[]>]: Collection of @mentions in the message.
+                                [Index <Int32?>]: Character position of the mention within the message content.
+                                [Mentioned <String>]: Identifier of the mentioned user or application.
+                                [Type <String>]: chatMentionType
+                              [Reactions <IMicrosoftGraphChatReaction[]>]: Collection of reactions applied to the message.
+                                [Key <String>]: Identifier of the reaction (for example, an emoji key).
+                                [Users <IMicrosoftGraphCreationTimestamp[]>]: Users who applied the reaction, and when.
+                                  [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                                  [CreatedDateTime <DateTime?>]: Date and time the action occurred.
+                            [ThreadType <String>]: plannerChatThreadType
+                          [Notes <IMicrosoftGraphItemBody>]: itemBody
+                          [ParentTaskId <String>]: ID of the parent task, if this task is a subtask.
+                          [PercentComplete <Int32?>]: Percentage of the task's completion, ranging from 0 to 100.
+                          [PersonalView <IMicrosoftGraphTaskPersonalView>]: taskPersonalView
+                            [(Any) <Object>]: This indicates any property can be added to this object.
+                            [IsOnMyDay <Boolean?>]: Indicates whether the task is included in the user's My Day view.
+                          [PlanId <String>]: ID of the plan that contains the task.
+Immutable after creation.
+                          [PlanView <IMicrosoftGraphTaskPlanView>]: taskPlanView
+                            [(Any) <Object>]: This indicates any property can be added to this object.
+                            [AppliedCategoryIds <String[]>]: IDs of the categories applied to the task within this plan.
+                          [Priority <Int32?>]: Priority of the task.
+Supported values range from 0 (urgent) to 10 (low).
+                          [Recurrence <IMicrosoftGraphPlannerTaskRecurrence>]: plannerTaskRecurrence
+                          [StartDateTime <IMicrosoftGraphDateWithOptionalTime>]: dateWithOptionalTime
+                          [Status <String>]: plannerTaskStatus
+                          [UserAssignments <IMicrosoftGraphUserAssignment[]>]: The collection of user assignments on the task.
+Read-only.
+Nullable.
+                            [Id <String>]: The unique identifier for an entity.
+Read-only.
+                            [AssignedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                            [AssignedDateTime <DateTime?>]: Date and time the assignment was made.
+                            [Capabilities <IMicrosoftGraphUserAssignmentCapability>]: userAssignmentCapability
+                              [(Any) <Object>]: This indicates any property can be added to this object.
+                              [Extensions <Boolean?>]: Indicates whether custom extension fields are enabled for the user assignment.
+                            [User <IMicrosoftGraphIdentity>]: identity
+                      [HasChat <Boolean?>]: Indicates whether the plan has an associated chat.
+                      [HistoryItems <IMicrosoftGraphHistoryItem[]>]: The collection of history (audit) items for the plan.
+Read-only.
+Nullable.
+                        [Id <String>]: The unique identifier for an entity.
+Read-only.
+                        [Actor <IMicrosoftGraphIdentitySet>]: identitySet
+                        [EntityId <String>]: ID of the entity the history item describes.
+                        [EntityType <String>]: historyEntityType
+                        [EventType <String>]: historyEventType
+                        [NewData <String>]: Serialized representation of the entity state after the change.
+                        [OldData <String>]: Serialized representation of the entity state before the change.
+                        [PlanId <String>]: ID of the plan the change occurred in.
+                      [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                      [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                      [Links <IMicrosoftGraphContentLink[]>]: The collection of content links attached to the plan.
+Read-only.
+Nullable.
+                      [PlanView <IMicrosoftGraphPlanView>]: planView
+                        [(Any) <Object>]: This indicates any property can be added to this object.
+                        [Categories <IMicrosoftGraphCategoryDefinition[]>]: 
+                          [Id <String>]: The unique identifier for an entity.
+Read-only.
+                          [Capabilities <IMicrosoftGraphCategoryDefinitionCapability>]: categoryDefinitionCapability
+                            [(Any) <Object>]: This indicates any property can be added to this object.
+                            [Extensions <Boolean?>]: Indicates whether custom extension fields are enabled for the category definition.
+                          [DisplayName <String>]: Name of the category.
+                          [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                      [SharedWithContainers <IMicrosoftGraphPlannerSharedWithContainer[]>]: The list of containers (for example, additional groups or channels) that the plan is shared with.
+                      [Tasks <IMicrosoftGraphTask[]>]: The collection of tasks in the plan.
+Read-only.
+Nullable.
                   [PreferredDataLocation <String>]: The preferred data location for the Microsoft 365 group.
 By default, the group inherits the group creator's preferred data location.
 To set this property, the calling app must be granted the Directory.ReadWrite.All permission and the user be assigned at least one of the following Microsoft Entra roles:  User Account Administrator Directory Writer  Exchange Administrator  SharePoint Administrator  For more information about this property, see OneDrive Online Multi-Geo and Create a Microsoft 365 group with a specific PDL.
@@ -16218,6 +17046,10 @@ Read-only.
 Currently, only shared channels are supported.
 Read-only.
 Nullable.
+                        [PlansV2 <IMicrosoftGraphPlan[]>]: Read-only.
+Nullable.
+The collection of Planner Graph V4 plans owned by the Teams channel.
+Currently, only shared channels are supported.
                       [SharedWithTeams <IMicrosoftGraphSharedWithChannelTeamInfo[]>]: A collection of teams with which a channel is shared.
                         [DisplayName <String>]: The name of the team.
                         [Team <IMicrosoftGraphTeam>]: team
@@ -16657,6 +17489,15 @@ Read-Only.
 Read-Only.
 The possible values are Active, ActiveWithError, Disabled, and Error.
                 [LicenseDetails <IMicrosoftGraphLicenseDetails[]>]: 
+                [Lifecycle <IMicrosoftGraphIdentityGovernanceUserIdentityLifecycle>]: userIdentityLifecycle
+                  [(Any) <Object>]: This indicates any property can be added to this object.
+                  [ComplianceIssues <IMicrosoftGraphIdentityGovernanceComplianceIssue[]>]: The collection of compliance issues that describe why the identity is currently non-compliant with its governing policy.
+                  [EffectiveGoverningPolicy <IMicrosoftGraphIdentityGovernanceLifecyclePolicy>]: lifecyclePolicy
+                  [LastAttestationDateTime <DateTime?>]: The date and time when the identity was last attested.
+This value can be null if the identity hasn't yet been attested.
+                  [Id <String>]: The unique identifier for an entity.
+Read-only.
+                  [ComplianceState <String>]: complianceState
                 [Mail <String>]: The SMTP address for the user, for example, admin@contoso.com.
 Changes to this property also update the user's proxyAddresses collection to include the value as an SMTP address.
 This property can't contain accent characters.
@@ -17624,6 +18465,7 @@ Read-only.
                         [Title <String>]: 
                       [Text <String>]: 
                       [Title <String>]: 
+                    [RecapUrl <String>]: 
                     [Viewpoint <IMicrosoftGraphCallAiInsightViewPoint>]: callAiInsightViewPoint
                       [(Any) <Object>]: This indicates any property can be added to this object.
                       [MentionEvents <IMicrosoftGraphMentionEvent[]>]: 
@@ -18157,6 +18999,9 @@ Returns the plannerPlans that the user marked as favorites.
 Nullable.
 Returns the plannerTasks to be shown in the My Day view of the user.
                   [Plans <IMicrosoftGraphPlannerPlan[]>]: 
+                  [PlansV2 <IMicrosoftGraphPlan[]>]: Read-only.
+Nullable.
+The collection of Planner Graph V4 plans associated with the user.
                   [RecentPlanReferences <IMicrosoftGraphPlannerRecentPlanReferenceCollection>]: plannerRecentPlanReferenceCollection
                     [(Any) <Object>]: This indicates any property can be added to this object.
                   [RecentPlans <IMicrosoftGraphPlannerPlan[]>]: Read-only.
@@ -18168,6 +19013,9 @@ Returns the plannerPlans contained by the plannerRosters the user is a member.
                   [Tasks <IMicrosoftGraphPlannerTask[]>]: Read-only.
 Nullable.
 Returns the plannerTasks assigned to the user.
+                  [TasksV2 <IMicrosoftGraphTask[]>]: Read-only.
+Nullable.
+The collection of Planner Graph V4 tasks assigned to the user.
                 [PostalCode <String>]: The postal code for the user's postal address.
 The postal code is specific to the user's country/region.
 In the United States of America, this attribute contains the ZIP code.
@@ -18188,9 +19036,9 @@ This attribute returns an empty string.Requires $select to retrieve.
                   [Id <String>]: The unique identifier for an entity.
 Read-only.
                   [Activity <String>]: The supplemental information to a user's availability.
-Possible values are available, away, beRightBack, busy, doNotDisturb, offline, outOfOffice, presenceUnknown.
+Possible values are Available, Away, BeRightBack, Busy, DoNotDisturb, Offline, OutOfOffice, PresenceUnknown.
                   [Availability <String>]: The base presence information for a user.
-Possible values are available, away, beRightBack, busy, doNotDisturb, focusing, inACall, inAMeeting, offline, presenting, presenceUnknown.
+Possible values are Available, Away, BeRightBack, Busy, DoNotDisturb, Focusing, InACall, InAMeeting, Offline, Presenting, PresenceUnknown.
                   [OutOfOfficeSettings <IMicrosoftGraphOutOfOfficeSettings>]: outOfOfficeSettings
                     [(Any) <Object>]: This indicates any property can be added to this object.
                     [IsOutOfOffice <Boolean?>]: True if either:It is currently in the out of office time window configured on the Outlook or Teams client.There is currently an event on the user's calendar that's marked as Show as Out of OfficeOtherwise, false.
@@ -18795,6 +19643,8 @@ Read-only.
                     [Colleagues <IMicrosoftGraphRelatedPerson[]>]: Colleagues that are associated with this position.
                       [DisplayName <String>]: Name of the person.
                       [Relationship <String>]: personRelationship
+                      [RelationshipLabel <String>]: Information (free-text) describing the relationship between the user and the related person.
+This property provides additional context beyond the predefined relationship values and can be used by clients, including AI-powered experiences, to better understand and reason about the relationship.
                       [UserId <String>]: The user's directory object ID (Microsoft Entra ID or CID).
                       [UserPrincipalName <String>]: Email address or reference to person within the organization.
                     [Detail <IMicrosoftGraphPositionDetail>]: positionDetail
@@ -19355,9 +20205,9 @@ Read-only.
 Nullable.
                 [TransitiveReports <IMicrosoftGraphDirectoryObject[]>]: The transitive reports for a user.
 Read-only.
-                [UsageLocation <String>]: A two-letter country code (ISO standard 3166).
-Required for users that are assigned licenses due to legal requirements to check for availability of services in countries.
- Examples include: US, JP, and GB.
+                [UsageLocation <String>]: A two-letter country/region code (ISO standard 3166).
+Required for users that are assigned licenses due to legal requirements to check for availability of services in countries/regions.
+Examples include: US, JP, and GB.
 Not nullable.
 Supports $filter (eq, ne, not, ge, le, in, startsWith, and eq on null values).
                 [UsageRights <IMicrosoftGraphUsageRight[]>]: Represents the usage rights a user has been granted.
@@ -20026,6 +20876,7 @@ INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
   [VulnerabilityId <String>]: The unique identifier of vulnerability
   [WhoisHistoryRecordId <String>]: The unique identifier of whoisHistoryRecord
   [WhoisRecordId <String>]: The unique identifier of whoisRecord
+  [WorkbookId <String>]: The unique identifier of workbook
   [WorkspaceId <String>]: The unique identifier of workspace
   [ZoneId <String>]: The unique identifier of zone
 
@@ -20614,6 +21465,10 @@ Supports $expand.
                     [AppRoles <IMicrosoftGraphAppRole[]>]: The roles exposed by the application, which this service principal represents.
 For more information, see the appRoles property definition on the application entity.
 Not nullable.
+App roles and exposed delegated permission scopes (publishedPermissionScopes) share a default limit of 700 permission definitions per service principal, including definitions inherited from the application and definitions added directly to the service principal.
+Enabled and disabled definitions both count.
+This limit counts definitions, not app role assignments.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
                       [AllowedMemberTypes <String[]>]: Specifies whether this app role can be assigned to users and groups (by setting to ['User']), to other application's (by setting to ['Application'], or both (by setting to ['User', 'Application']).
 App roles supporting assignment to other applications' service principals are also known as application permissions.
 The 'Application' value is only supported for app roles defined on application entities.
@@ -20842,6 +21697,104 @@ Read-only.
                       [SkuPartNumber <String>]: Unique SKU display name.
 Equal to the skuPartNumber on the related subscribedSku object; for example, AAD_Premium.
 Read-only.
+                    [Lifecycle <IMicrosoftGraphIdentityGovernanceIdentityLifecycle>]: identityLifecycle
+                      [(Any) <Object>]: This indicates any property can be added to this object.
+                      [Id <String>]: The unique identifier for an entity.
+Read-only.
+                      [ComplianceIssues <IMicrosoftGraphIdentityGovernanceComplianceIssue[]>]: The collection of compliance issues that describe why the identity is currently non-compliant with its governing policy.
+                        [Id <String>]: The unique identifier for an entity.
+Read-only.
+                        [Description <String>]: A human-readable description of the compliance issue.
+                        [GoverningPolicyReferenceId <String>]: The identifier of the lifecycle policy that generated the compliance issue.
+                        [IssueCode <String>]: A code that identifies the type of compliance issue.
+                        [RuleType <String>]: The type of rule that generated the compliance issue, so callers can identify which rule caused non-compliance.
+                      [EffectiveGoverningPolicy <IMicrosoftGraphIdentityGovernanceLifecyclePolicy>]: lifecyclePolicy
+                        [(Any) <Object>]: This indicates any property can be added to this object.
+                        [Id <String>]: The unique identifier for an entity.
+Read-only.
+                        [CreatedBy <IMicrosoftGraphDirectoryObject>]: directoryObject
+                        [CreatedDateTime <DateTime?>]: The date and time when the policy was created.
+                        [Description <String>]: The description of the policy.
+                        [DisplayName <String>]: The display name of the policy.
+                        [EnforcementAction <IMicrosoftGraphIdentityGovernanceLifecyclePolicyEnforcementAction>]: lifecyclePolicyEnforcementAction
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                        [GracePeriodInDays <Int32?>]: The number of days after an identity becomes non-compliant before the enforcement action is applied.
+                        [IsEnabled <Boolean?>]: Indicates whether the policy is enabled and actively evaluated.
+                        [LastModifiedBy <IMicrosoftGraphDirectoryObject>]: directoryObject
+                        [LastModifiedDateTime <DateTime?>]: The date and time when the policy was last modified.
+                        [NotificationSchedule <IMicrosoftGraphIdentityGovernanceLifecyclePolicyNotificationSettings>]: lifecyclePolicyNotificationSettings
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                          [AdditionalFallbackRecipients <String[]>]: The email addresses used when no targeted notification recipient has a valid email address.
+These addresses aren't copied on every notification or used alongside a valid targeted recipient.
+                          [OffsetsAfterNonComplianceInDays <Int32[]>]: The offsets, in days after an identity becomes non-compliant, at which notifications are sent.
+                        [PolicySource <String>]: lifecyclePolicySource
+                        [Report <IMicrosoftGraphIdentityGovernanceLifecyclePolicyReport>]: lifecyclePolicyReport
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                          [Id <String>]: The unique identifier for an entity.
+Read-only.
+                          [PolicyVersion <Int32?>]: The version of the lifecycle policy represented by the report.
+                          [ScopeProcessing <IMicrosoftGraphIdentityGovernanceLifecyclePolicyScopeProcessing>]: lifecyclePolicyScopeProcessing
+                            [(Any) <Object>]: This indicates any property can be added to this object.
+                            [CurrentStartedDateTime <DateTime?>]: The date and time when the current scope-processing operation started.
+                            [CurrentStatus <String>]: lifecyclePolicyScopeProcessingStatus
+                            [LastSuccessfulProcessingDateTime <DateTime?>]: The date and time when scope processing last completed successfully.
+                            [LatestAttempt <IMicrosoftGraphIdentityGovernanceLifecyclePolicyScopeProcessingAttempt>]: lifecyclePolicyScopeProcessingAttempt
+                              [(Any) <Object>]: This indicates any property can be added to this object.
+                              [CompletedDateTime <DateTime?>]: The date and time when the attempt completed.
+                              [Error <IMicrosoftGraphPublicError>]: publicError
+                                [(Any) <Object>]: This indicates any property can be added to this object.
+                                [Code <String>]: Represents the error code.
+                                [Details <IMicrosoftGraphPublicErrorDetail[]>]: Details of the error.
+                                  [Code <String>]: The error code.
+                                  [Message <String>]: The error message.
+                                  [Target <String>]: The target of the error.
+                                [InnerError <IMicrosoftGraphPublicInnerError>]: publicInnerError
+                                  [(Any) <Object>]: This indicates any property can be added to this object.
+                                  [Code <String>]: The error code.
+                                  [Details <IMicrosoftGraphPublicErrorDetail[]>]: A collection of error details.
+                                  [Message <String>]: The error message.
+                                  [Target <String>]: The target of the error.
+                                [Message <String>]: A non-localized message for the developer.
+                                [Target <String>]: The target of the error.
+                              [StartedDateTime <DateTime?>]: The date and time when the attempt started.
+                              [Status <String>]: lifecyclePolicyScopeProcessingAttemptStatus
+                          [Subjects <IMicrosoftGraphIdentityGovernanceLifecyclePolicySubjectReport[]>]: The processing results for subjects included in the report.
+                            [Id <String>]: The unique identifier for an entity.
+Read-only.
+                            [Compliance <IMicrosoftGraphIdentityGovernanceLifecyclePolicySubjectCompliance>]: lifecyclePolicySubjectCompliance
+                              [(Any) <Object>]: This indicates any property can be added to this object.
+                              [EvaluatedDateTime <DateTime?>]: The date and time when the subject's compliance was evaluated.
+                              [Status <String>]: lifecyclePolicyComplianceStatus
+                            [EffectivePolicy <IMicrosoftGraphIdentityGovernanceLifecyclePolicyReference>]: lifecyclePolicyReference
+                              [(Any) <Object>]: This indicates any property can be added to this object.
+                              [Id <String>]: The unique identifier of the referenced lifecycle policy.
+                              [Version <Int32?>]: The version of the referenced lifecycle policy.
+                            [Enforcement <IMicrosoftGraphIdentityGovernanceLifecyclePolicySubjectEnforcement>]: lifecyclePolicySubjectEnforcement
+                              [(Any) <Object>]: This indicates any property can be added to this object.
+                              [IsLocked <Boolean?>]: Indicates whether enforcement is locked.
+                              [IsTerminal <Boolean?>]: Indicates whether enforcement reached a terminal state.
+                              [LastAction <String>]: lifecyclePolicyEnforcementActionState
+                              [LastActionDateTime <DateTime?>]: The date and time when the last enforcement action completed.
+                              [NextAction <String>]: lifecyclePolicyNextEnforcementAction
+                              [NextActionDateTime <DateTime?>]: The date and time when the next enforcement action is scheduled.
+                              [Status <String>]: lifecyclePolicyEnforcementStatus
+                            [Relationship <String>]: lifecyclePolicyRelationship
+                            [Subject <IMicrosoftGraphIdentityGovernanceLifecyclePolicySubjectReference>]: lifecyclePolicySubjectReference
+                              [(Any) <Object>]: This indicates any property can be added to this object.
+                              [Id <String>]: The unique identifier of the subject.
+                          [SubjectsInScopeCount <Int32?>]: The number of subjects currently in scope for the policy.
+                        [Rules <IMicrosoftGraphIdentityGovernanceLifecyclePolicyRule[]>]: The collection of inline compliance rules evaluated for the policy.
+Rules are combined with AND logic.
+A maximum of 10 rules are allowed per policy.
+                          [Id <String>]: The unique identifier for an entity.
+Read-only.
+                          [IsEnabled <Boolean?>]: Indicates whether the rule is enabled and evaluated as part of its policy.
+                        [Scope <IMicrosoftGraphSubjectSet>]: subjectSet
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                        [VersionNumber <Int32?>]: The version number of the policy, which increments each time the policy is updated.
+                        [Versions <IMicrosoftGraphIdentityGovernanceLifecyclePolicy[]>]: The collection of previous versions of the policy.
+                      [LastAttestationDateTime <DateTime?>]: The date and time when the identity was last attested.
+This value can be null if the identity hasn't yet been attested.
                     [LoginUrl <String>]: Specifies the URL where the service provider redirects the user to Microsoft Entra ID to authenticate.
 Microsoft Entra ID uses the URL to launch the application from Microsoft 365 or the Microsoft Entra My Apps.
 When blank, Microsoft Entra ID performs IdP-initiated sign-on for applications configured with SAML-based single sign-on.
@@ -20947,6 +21900,9 @@ For applications that aren't SAML, don't write or otherwise rely on this propert
 For more information, see the oauth2PermissionScopes property on the application entity's api property.
 Not nullable.
 Note: This property is named oauth2PermissionScopes in v1.0.
+These scopes and appRoles share a default limit of 700 permission definitions per service principal.
+Enabled and disabled definitions both count.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
                       [AdminConsentDescription <String>]: A description of the delegated permissions, intended to be read by an administrator granting the permission on behalf of all users.
 This text appears in tenant-wide admin consent experiences.
                       [AdminConsentDisplayName <String>]: The permission's title, intended to be read by an administrator granting the permission on behalf of all users.
@@ -21483,6 +22439,69 @@ Supports $filter (eq, not, ge, le).
 For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
 Read-only.
 Supports $filter (eq, ne, not, ge, le, and eq on null values) and $orderby.
+                        [CloudLicensing <IMicrosoftGraphCloudLicensingDeviceCloudLicensing>]: deviceCloudLicensing
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                          [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: 
+                            [Id <String>]: The unique identifier for an entity.
+Read-only.
+                            [Allotment <IMicrosoftGraphCloudLicensingAllotment>]: allotment
+                              [(Any) <Object>]: This indicates any property can be added to this object.
+                              [Id <String>]: The unique identifier for an entity.
+Read-only.
+                              [AllottedUnits <Int32?>]: The number of licenses contained within the allotment.
+Not nullable.
+Read-only.
+                              [AssignableTo <String>]: assigneeTypes
+                              [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: The list of license assignments that consume licenses from this allotment.
+Not nullable.
+                              [ConsumedUnits <Int32?>]: The number of licenses that are currently consumed by assignments from this allotment.
+Not nullable.
+Read-only.
+                              [ExternalServiceIdentifier <String>]: 
+                              [Services <IMicrosoftGraphCloudLicensingService[]>]: The list of services that might be enabled or disabled for assignments from this allotment.
+Not nullable.
+Read-only.
+                                [AssignableTo <String>]: assigneeTypes
+                                [PlanId <String>]: The unique identifier of the service plan that is equal to the servicePlanId property on the related servicePlanInfo objects.
+                                [PlanName <String>]: The name of the service plan that is equal to the servicePlanName property on the related servicePlanInfo objects.
+                              [SkuId <String>]: Unique identifier (GUID) for the service SKU that is equal to the skuId property on the related subscribedSku object.
+Read-only.
+Supports $filter.
+                              [SkuPartNumber <String>]: Unique SKU display name that is equal to the skuPartNumber on the related subscribedSku object; for example, AAD_Premium.
+Read-only.
+                              [Subscriptions <IMicrosoftGraphCloudLicensingSubscription[]>]: Basic information about the subscriptions that supports this allotment.
+                                [NextLifecycleDate <DateTime?>]: The date on which the current state transitions to the next state.
+                                [StartDate <DateTime?>]: The date when the subscription started.
+                                [State <String>]: subscriptionState
+                                [SubscriptionId <String>]: Identifier for the subscription object.
+                                [Tags <String>]: subscriptionTags
+                              [WaitingMembers <IMicrosoftGraphCloudLicensingWaitingMember[]>]: List of over-assigned users who are in the waiting room for an allotment due to license capacity limits.
+                                [Id <String>]: The unique identifier for an entity.
+Read-only.
+                                [Allotment <IMicrosoftGraphCloudLicensingAllotment>]: allotment
+                                [AssignedTo <IMicrosoftGraphDirectoryObject>]: directoryObject
+                                [WaitingSinceDateTime <DateTime?>]: Indicates the moment when the user or device first waited for this license.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
+For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
+                            [AssignedTo <IMicrosoftGraphDirectoryObject>]: directoryObject
+                            [DisabledServicePlanIds <String[]>]: The list of disabled service plans for this assignment.
+Not nullable.
+                          [UsageRights <IMicrosoftGraphCloudLicensingUsageRight[]>]: 
+                            [Id <String>]: The unique identifier for an entity.
+Read-only.
+                            [Allotments <IMicrosoftGraphCloudLicensingAllotment[]>]: The set of allotments associated with the assignments that combine to form this usageRight.
+                            [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: The set of assignments that combine to form this usageRight, including both direct assignments and assignments inherited through group membership.
+                            [ExternalServiceIdentifier <String>]: 
+                            [Services <IMicrosoftGraphCloudLicensingService[]>]: Information about the services associated with the usageRight.
+Not nullable.
+Read-only.
+Supports $filter on the planId property.
+                            [SkuId <String>]: Unique identifier (GUID) for the service SKU that is equal to the skuId property on the related subscribedSku object.
+Read-only.
+Supports $filter.
+                            [SkuPartNumber <String>]: Unique SKU display name that is equal to the skuPartNumber on the related subscribedSku object; for example, AAD_Premium.
+Read-only.
+                          [WaitingMembers <IMicrosoftGraphCloudLicensingWaitingMember[]>]: 
                         [Commands <IMicrosoftGraphCommand[]>]: Set of commands sent to this device.
                           [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -22412,6 +23431,8 @@ For example, in the access reviews decisions API, this property might record the
 For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
                           [DisplayName <String>]: The name of the reaction.
                           [ReactionContentUrl <String>]: The hosted content URL for the custom reaction type.
+                          [ReactionId <String>]: The service-issued identifier for a custom emoji reaction.
+The identifier is scoped to the tenant.
                           [ReactionType <String>]: The reaction type.
 Supported values include Unicode characters, custom, and some backward-compatible reaction types, such as like, angry, sad, laugh, heart, and surprised.
                           [User <IMicrosoftGraphChatMessageReactionIdentitySet>]: chatMessageReactionIdentitySet
@@ -22615,64 +23636,6 @@ For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
 Read-only.
 Supports $filter.
                       [UsageRight <IMicrosoftGraphCloudLicensingUsageRight>]: usageRight
-                        [(Any) <Object>]: This indicates any property can be added to this object.
-                        [Id <String>]: The unique identifier for an entity.
-Read-only.
-                        [Allotments <IMicrosoftGraphCloudLicensingAllotment[]>]: The set of allotments associated with the assignments that combine to form this usageRight.
-                          [Id <String>]: The unique identifier for an entity.
-Read-only.
-                          [AllottedUnits <Int32?>]: The number of licenses contained within the allotment.
-Not nullable.
-Read-only.
-                          [AssignableTo <String>]: assigneeTypes
-                          [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: The list of license assignments that consume licenses from this allotment.
-Not nullable.
-                            [Id <String>]: The unique identifier for an entity.
-Read-only.
-                            [Allotment <IMicrosoftGraphCloudLicensingAllotment>]: allotment
-                            [AssignedTo <IMicrosoftGraphDirectoryObject>]: directoryObject
-                            [DisabledServicePlanIds <String[]>]: The list of disabled service plans for this assignment.
-Not nullable.
-                          [ConsumedUnits <Int32?>]: The number of licenses that are currently consumed by assignments from this allotment.
-Not nullable.
-Read-only.
-                          [ExternalServiceIdentifier <String>]: 
-                          [Services <IMicrosoftGraphCloudLicensingService[]>]: The list of services that might be enabled or disabled for assignments from this allotment.
-Not nullable.
-Read-only.
-                            [AssignableTo <String>]: assigneeTypes
-                            [PlanId <String>]: The unique identifier of the service plan that is equal to the servicePlanId property on the related servicePlanInfo objects.
-                            [PlanName <String>]: The name of the service plan that is equal to the servicePlanName property on the related servicePlanInfo objects.
-                          [SkuId <String>]: Unique identifier (GUID) for the service SKU that is equal to the skuId property on the related subscribedSku object.
-Read-only.
-Supports $filter.
-                          [SkuPartNumber <String>]: Unique SKU display name that is equal to the skuPartNumber on the related subscribedSku object; for example, AAD_Premium.
-Read-only.
-                          [Subscriptions <IMicrosoftGraphCloudLicensingSubscription[]>]: Basic information about the subscriptions that supports this allotment.
-                            [NextLifecycleDate <DateTime?>]: The date on which the current state transitions to the next state.
-                            [StartDate <DateTime?>]: The date when the subscription started.
-                            [State <String>]: subscriptionState
-                            [SubscriptionId <String>]: Identifier for the subscription object.
-                            [Tags <String>]: subscriptionTags
-                          [WaitingMembers <IMicrosoftGraphCloudLicensingWaitingMember[]>]: List of over-assigned users who are in the waiting room for an allotment due to license capacity limits.
-                            [Id <String>]: The unique identifier for an entity.
-Read-only.
-                            [Allotment <IMicrosoftGraphCloudLicensingAllotment>]: allotment
-                            [AssignedTo <IMicrosoftGraphDirectoryObject>]: directoryObject
-                            [WaitingSinceDateTime <DateTime?>]: Indicates the moment when the user or device first waited for this license.
-The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
-For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
-                        [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: The set of assignments that combine to form this usageRight, including both direct assignments and assignments inherited through group membership.
-                        [ExternalServiceIdentifier <String>]: 
-                        [Services <IMicrosoftGraphCloudLicensingService[]>]: Information about the services associated with the usageRight.
-Not nullable.
-Read-only.
-Supports $filter on the planId property.
-                        [SkuId <String>]: Unique identifier (GUID) for the service SKU that is equal to the skuId property on the related subscribedSku object.
-Read-only.
-Supports $filter.
-                        [SkuPartNumber <String>]: Unique SKU display name that is equal to the skuPartNumber on the related subscribedSku object; for example, AAD_Premium.
-Read-only.
                     [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: 
                     [UsageRights <IMicrosoftGraphCloudLicensingUsageRight[]>]: 
                     [WaitingMembers <IMicrosoftGraphCloudLicensingWaitingMember[]>]: 
@@ -22841,8 +23804,6 @@ Read-only.
                     [Assignments <IMicrosoftGraphCloudPcPoolAssignment[]>]: The collection of assignments that grant user or service principal identities access to this pool.
                       [Id <String>]: The unique identifier for an entity.
 Read-only.
-                    [Capabilities <IMicrosoftGraphCloudPcPoolCapabilityConfiguration>]: cloudPcPoolCapabilityConfiguration
-                      [(Any) <Object>]: This indicates any property can be added to this object.
                     [CloudPcConfiguration <IMicrosoftGraphCloudPcConfiguration>]: cloudPcConfiguration
                       [(Any) <Object>]: This indicates any property can be added to this object.
                       [ImageDisplayName <String>]: The display name of the image.
@@ -23008,7 +23969,8 @@ Currently contacts is the only recognized contacts folder.
                   [Contacts <IMicrosoftGraphContact[]>]: The user's contacts.
 Read-only.
 Nullable.
-                  [Country <String>]: The country or region where the user is located; for example, US or UK.
+                  [Country <String>]: The ISO 3166-1 alpha-2 location code associated with the user; for example, US or GB.
+The property name is part of the Microsoft Graph API contract.
 Maximum length is 128 characters.
 Supports $filter (eq, ne, not, ge, le, in, startsWith, and eq on null values).
                   [CreatedDateTime <DateTime?>]: The date and time the user was created in ISO 8601 format and UTC.
@@ -23075,7 +24037,9 @@ Read-only.
                               [Value <String>]: 
                           [ContentEntries <IMicrosoftGraphProcessContentMetadataBase[]>]: A collection of content entries to be processed.
 Each entry contains the content itself and its metadata.
-Use conversation metadata for content like prompts and responses, file metadata for files, and content activity metadata for enforcement result status entries.
+Use conversation metadata for content like prompts and responses and file metadata for files.
+For the ContentActivity API only, use content activity metadata for DLP enforcement results or evaluation incomplete activity metadata when policy evaluation couldn't be completed.
+The ContentActivity-specific types aren't supported by the processContent or processContentAsync APIs.
 Required.
                             [Content <IMicrosoftGraphContentBase>]: contentBase
                               [(Any) <Object>]: This indicates any property can be added to this object.
@@ -23212,8 +24176,7 @@ Non-empty for contact, privateDL and mailbox members.
 ReadOnly.
                       [Type <String>]: recipientType
                     [Notes <String>]: Notes about the distribution list.
-                    [PersonIdentifier <String>]: The unique identifier of the distribution list in the mailbox.
-Read-only.
+                    [PersonId <String>]: 
                     [SingleValueExtendedProperties <IMicrosoftGraphSingleValueLegacyExtendedProperty[]>]: The collection of single-value extended properties defined for the distribution list.
 Read-only.
                   [Drive <IMicrosoftGraphDrive>]: drive
@@ -24594,20 +25557,6 @@ For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
                         [Id <String>]: The unique identifier for an entity.
 Read-only.
                         [Error <IMicrosoftGraphPublicError>]: publicError
-                          [(Any) <Object>]: This indicates any property can be added to this object.
-                          [Code <String>]: Represents the error code.
-                          [Details <IMicrosoftGraphPublicErrorDetail[]>]: Details of the error.
-                            [Code <String>]: The error code.
-                            [Message <String>]: The error message.
-                            [Target <String>]: The target of the error.
-                          [InnerError <IMicrosoftGraphPublicInnerError>]: publicInnerError
-                            [(Any) <Object>]: This indicates any property can be added to this object.
-                            [Code <String>]: The error code.
-                            [Details <IMicrosoftGraphPublicErrorDetail[]>]: A collection of error details.
-                            [Message <String>]: The error message.
-                            [Target <String>]: The target of the error.
-                          [Message <String>]: A non-localized message for the developer.
-                          [Target <String>]: The target of the error.
                         [PercentageComplete <Int32?>]: A value between 0 and 100 that indicates the progress of the operation.
                         [ResourceId <String>]: A unique identifier for the result.
                         [Type <String>]: Type of the operation.
@@ -24981,8 +25930,8 @@ Requires $select to retrieve.
 This property can be specified during group creation or update.
 However, for cloud security groups, it's immutable once set.
 This property can be updated only in delegated scenarios where the caller requires both the Microsoft Graph permission and a supported administrator role.
-See Key differences from Microsoft 365 group labeling to learn more about managing this property for Microsoft 365 vs.
-cloud security groups.
+To learn more about managing this property for Microsoft 365 vs.
+cloud security groups, see Key differences from Microsoft 365 group labeling.
                       [DisplayName <String>]: The display name of the label.
 Read-only.
                       [LabelId <String>]: The unique identifier of the label.
@@ -25118,6 +26067,15 @@ Read-only.
                     [Description <String>]: An optional description for the group.
 Returned by default.
 Supports $filter (eq, ne, not, ge, le, startsWith) and $search.
+                    [DisableNesting <Boolean?>]: Indicates whether other groups can be added as members of this group.
+The default value is false.
+When set to true, other groups can't be added as members.
+You can set this property only for security groups that have isAssignableToRole set to false.
+The property is read-only for Microsoft 365 groups and groups that have isAssignableToRole set to true.
+Not nullable.
+Requires $select to retrieve.
+Supports $filter (eq).
+The least privileged permission to read or write this property is Group-NestingSupport.ReadWrite.All.
                     [DisplayName <String>]: The display name for the group.
 Required.
 Maximum length is 256 characters.
@@ -25444,8 +26402,13 @@ Returns the plannerPlans owned by the group.
 Read-only.
                         [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
                           [(Any) <Object>]: This indicates any property can be added to this object.
+                          [IsArchived <Boolean?>]: Read-only.
+Indicates whether the entity is archived.
                           [Justification <String>]: Read-only.
 Reason why the entity was archived or unarchived.
+                          [ModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                          [ModifiedDateTime <DateTime?>]: Read-only.
+Date and time at which the entity's archive status changed.
                           [StatusChangedBy <IMicrosoftGraphIdentitySet>]: identitySet
                           [StatusChangedDateTime <DateTime?>]: Read-only.
 Date and time at which the entity's archive status changed.
@@ -25777,6 +26740,297 @@ Read-only.
 Nullable.
                         [Title <String>]: Required.
 Title of the plan.
+                      [PlansV2 <IMicrosoftGraphPlan[]>]: Read-only.
+Nullable.
+The collection of Planner Graph V4 plans owned by the group.
+                        [Id <String>]: The unique identifier for an entity.
+Read-only.
+                        [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
+                        [Buckets <IMicrosoftGraphBucket[]>]: The collection of buckets in the plan.
+Read-only.
+Nullable.
+                          [Id <String>]: The unique identifier for an entity.
+Read-only.
+                          [Capabilities <IMicrosoftGraphBucketCapability>]: bucketCapability
+                            [(Any) <Object>]: This indicates any property can be added to this object.
+                            [Extensions <Boolean?>]: Indicates whether custom extension fields are enabled for the bucket.
+                          [CreationInfo <IMicrosoftGraphCreationInfo>]: creationInfo
+                            [(Any) <Object>]: This indicates any property can be added to this object.
+                            [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                            [CreatedDateTime <DateTime?>]: Date and time the entity was created.
+                            [ExternalId <String>]: Identifier of the entity in an external system, if it originated outside Planner.
+                            [ExternalUrl <String>]: URL of the entity in the external system, if applicable.
+                            [ExternalVersion <String>]: Version of the entity in the external system, if applicable.
+                            [ScenarioId <String>]: Identifier of the scenario or workflow that created the entity.
+                            [Scope <String>]: Scope the entity was created in.
+                          [DisplayName <String>]: Title of the bucket.
+                          [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                            [(Any) <Object>]: This indicates any property can be added to this object.
+                          [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                          [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                          [PlanId <String>]: ID of the plan that contains the bucket.
+Immutable after creation.
+                        [Calendar <IMicrosoftGraphPlanCalendar>]: planCalendar
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                          [TimeZone <String>]: Time zone the plan's calendar is expressed in.
+                          [WorkDayDefaults <IMicrosoftGraphWorkDayDefaults>]: workDayDefaults
+                            [(Any) <Object>]: This indicates any property can be added to this object.
+                            [EndTime <String>]: Default end time of the working day.
+                            [StartTime <String>]: Default start time of the working day.
+                        [Capabilities <IMicrosoftGraphPlanCapability>]: planCapability
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                          [Calendar <Boolean?>]: Indicates whether calendar features are enabled for the plan.
+                          [CustomFields <Boolean?>]: Indicates whether custom fields are enabled for the plan.
+                          [Extensions <Boolean?>]: Indicates whether custom extension fields are enabled for the plan.
+                          [Goals <Boolean?>]: Indicates whether goals are enabled for the plan.
+                          [Undo <Boolean?>]: Indicates whether undo is enabled for the plan.
+                        [Container <IMicrosoftGraphPlanContainer>]: planContainer
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                          [ContainerId <String>]: ID of the container (group ID, user ID, or Teams channel ID).
+                          [ContainerType <String>]: plannerContainerType
+                        [ContentSensitivityLabelAssignment <IMicrosoftGraphContentSensitivityLabelAssignment>]: contentSensitivityLabelAssignment
+                        [Contexts <IMicrosoftGraphPlanContextLink[]>]: The collection of context links describing where the plan is surfaced.
+Read-only.
+Nullable.
+                          [Id <String>]: The unique identifier for an entity.
+Read-only.
+                          [AssociationType <String>]: Describes how the plan is associated with the surface.
+                          [CustomLinkText <String>]: Custom text used to render the link, if provided.
+                          [DisplayAs <String>]: plannerPlanContextType
+                          [DisplayNameSegments <String[]>]: Display name segments used to render where the plan is surfaced.
+                          [IsActive <Boolean?>]: Indicates whether the context link is currently active.
+                          [IsCreation <Boolean?>]: Indicates whether this context link represents the original creation surface for the plan.
+                          [Key <String>]: Identifier for the context the plan is surfaced in.
+                          [OwnerAppId <String>]: Application ID of the app that owns the surface the plan is linked from.
+                          [WebUrl <String>]: URL of the surface where the plan is displayed.
+                        [CreationInfo <IMicrosoftGraphCreationInfo>]: creationInfo
+                        [CustomFieldDefinitions <IMicrosoftGraphCustomFieldDefinition[]>]: The collection of custom field definitions in the plan.
+Read-only.
+Nullable.
+                          [Id <String>]: The unique identifier for an entity.
+Read-only.
+                          [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
+                          [ChoiceOptions <IMicrosoftGraphCustomChoiceOption[]>]: The collection of selectable choice options for a single-choice or multiple-choice custom field.
+Read-only.
+Nullable.
+                            [Id <String>]: The unique identifier for an entity.
+Read-only.
+                            [DisplayName <String>]: Display text of the choice option.
+                            [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                          [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                          [DeletedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                          [DisplayName <String>]: Name of the custom field.
+                          [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                          [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                          [PlanId <String>]: ID of the plan the custom field is defined on.
+Required, and immutable after creation.
+                          [RollupType <String>]: customFieldRollupType
+                          [ValueType <String>]: customFieldValueType
+                        [Dependencies <IMicrosoftGraphDependency[]>]: The collection of dependencies between items in the plan.
+Read-only.
+Nullable.
+                          [Id <String>]: The unique identifier for an entity.
+Read-only.
+                          [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
+                          [Constraint <String>]: dependencyType
+                          [CreationInfo <IMicrosoftGraphCreationInfo>]: creationInfo
+                          [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                          [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                          [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                          [SourceItemId <String>]: ID of the source item in the dependency.
+                          [TargetItemId <String>]: ID of the target item in the dependency.
+                        [DisplayName <String>]: Title of the plan.
+                        [Duration <Int32?>]: Duration of the plan, in days.
+                        [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                        [Goals <IMicrosoftGraphGoal[]>]: The collection of goals in the plan.
+Read-only.
+Nullable.
+                          [Id <String>]: The unique identifier for an entity.
+Read-only.
+                          [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
+                          [Capabilities <IMicrosoftGraphGoalCapability>]: goalCapability
+                            [(Any) <Object>]: This indicates any property can be added to this object.
+                          [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                          [DisplayName <String>]: Title of the goal.
+                          [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                          [FinishDate <DateTime?>]: Date the goal is targeted to finish.
+                          [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                          [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                          [Notes <IMicrosoftGraphItemBody>]: itemBody
+                          [PlanId <String>]: ID of the plan that contains the goal.
+Required, and immutable after creation.
+                          [Priority <Int32?>]: Priority of the goal.
+                          [StartDate <DateTime?>]: Date the goal starts.
+                          [Status <String>]: plannerGoalStatus
+                          [Tasks <IMicrosoftGraphTask[]>]: The collection of tasks associated with the goal.
+Read-only.
+Nullable.
+                            [Id <String>]: The unique identifier for an entity.
+Read-only.
+                            [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
+                            [BucketId <String>]: ID of the bucket that the task belongs to.
+                            [Capabilities <IMicrosoftGraphTaskCapability>]: taskCapability
+                              [(Any) <Object>]: This indicates any property can be added to this object.
+                              [AssignedPriorityForTaskPersonalView <Boolean?>]: Indicates whether assigned priority is shown in the task's personal view.
+                              [Dependencies <Boolean?>]: Indicates whether dependencies are enabled for the task.
+                              [History <Boolean?>]: Indicates whether history tracking is enabled for the task.
+                            [Checklist <IMicrosoftGraphChecklistItemV4[]>]: The collection of checklist items on the task.
+Read-only.
+Nullable.
+                              [Id <String>]: The unique identifier for an entity.
+Read-only.
+                              [Capabilities <IMicrosoftGraphChecklistCapability>]: checklistCapability
+                                [(Any) <Object>]: This indicates any property can be added to this object.
+                                [Extensions <Boolean?>]: Indicates whether custom extension fields are enabled for the checklist item.
+                              [CompletedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                              [CompletedDateTime <DateTime?>]: Date and time the checklist item was checked.
+                              [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                              [DisplayName <String>]: Title of the checklist item.
+                              [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                              [IsChecked <Boolean?>]: Indicates whether the checklist item is checked (completed).
+                              [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                              [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                            [CompletedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                            [CompletedDateTime <DateTime?>]: Date and time the task was completed.
+                            [CreationInfo <IMicrosoftGraphCreationInfo>]: creationInfo
+                            [CustomFieldValues <IMicrosoftGraphCustomFieldValue[]>]: The collection of custom field values set on the task.
+Read-only.
+Nullable.
+                              [Id <String>]: The unique identifier for an entity.
+Read-only.
+                              [CustomFieldDefinitionId <String>]: ID of the customFieldDefinition this value is for.
+Immutable after creation.
+                              [Value <String>]: The value of the custom field, formatted according to the field's valueType.
+                            [DisplayName <String>]: Title of the task.
+                            [DueDateTime <IMicrosoftGraphDateWithOptionalTime>]: dateWithOptionalTime
+                              [(Any) <Object>]: This indicates any property can be added to this object.
+                              [Date <DateTime?>]: The date component of the value.
+                              [IsTimeSpecified <Boolean?>]: Indicates whether a specific time (not just a date) was provided.
+                              [Time <String>]: The optional time-of-day component of the value.
+                              [TimeZone <String>]: Time zone the time value is expressed in, if time is set.
+                            [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                            [FinishDateTime <IMicrosoftGraphDateWithOptionalTime>]: dateWithOptionalTime
+                            [GoalIds <String[]>]: IDs of the goals that the task is associated with.
+                            [HasChat <Boolean?>]: Indicates whether the task has an associated chat.
+                            [HasChildren <Boolean?>]: Indicates whether the task has subtasks.
+                            [IsCritical <Boolean?>]: Indicates whether the task is on the critical path, as computed from its dependencies.
+                            [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                            [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                            [Links <IMicrosoftGraphContentLink[]>]: The collection of content links attached to the task.
+Read-only.
+Nullable.
+                              [Id <String>]: The unique identifier for an entity.
+Read-only.
+                              [Capabilities <IMicrosoftGraphContentLinkCapability>]: contentLinkCapability
+                                [(Any) <Object>]: This indicates any property can be added to this object.
+                                [Extensions <Boolean?>]: Indicates whether custom extension fields are enabled for the content link.
+                              [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                              [DisplayName <String>]: Display label for the link.
+                              [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                              [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                              [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                              [LinkType <String>]: contentLinkType
+                              [WebUrl <String>]: URL the link points to.
+                            [Messages <IMicrosoftGraphPlannerChatMessage[]>]: The collection of chat messages associated with the task.
+Read-only.
+Nullable.
+                              [Id <String>]: The unique identifier for an entity.
+Read-only.
+                              [Content <String>]: Body content of the chat message.
+                              [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                              [DeletedTime <DateTime?>]: Date and time the message was deleted.
+                              [EditedTime <DateTime?>]: Date and time the message was last edited.
+                              [IsDeleted <Boolean?>]: Indicates whether the message was deleted.
+                              [IsEdited <Boolean?>]: Indicates whether the message was edited after it was sent.
+                              [MessageType <String>]: plannerChatMessageType
+                              [ParentEntityId <String>]: ID of the task or plan the message belongs to.
+                              [Properties <IMicrosoftGraphChatMessageProperties>]: chatMessageProperties
+                                [(Any) <Object>]: This indicates any property can be added to this object.
+                                [Mentions <IMicrosoftGraphChatMention[]>]: Collection of @mentions in the message.
+                                  [Index <Int32?>]: Character position of the mention within the message content.
+                                  [Mentioned <String>]: Identifier of the mentioned user or application.
+                                  [Type <String>]: chatMentionType
+                                [Reactions <IMicrosoftGraphChatReaction[]>]: Collection of reactions applied to the message.
+                                  [Key <String>]: Identifier of the reaction (for example, an emoji key).
+                                  [Users <IMicrosoftGraphCreationTimestamp[]>]: Users who applied the reaction, and when.
+                                    [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                                    [CreatedDateTime <DateTime?>]: Date and time the action occurred.
+                              [ThreadType <String>]: plannerChatThreadType
+                            [Notes <IMicrosoftGraphItemBody>]: itemBody
+                            [ParentTaskId <String>]: ID of the parent task, if this task is a subtask.
+                            [PercentComplete <Int32?>]: Percentage of the task's completion, ranging from 0 to 100.
+                            [PersonalView <IMicrosoftGraphTaskPersonalView>]: taskPersonalView
+                              [(Any) <Object>]: This indicates any property can be added to this object.
+                              [IsOnMyDay <Boolean?>]: Indicates whether the task is included in the user's My Day view.
+                            [PlanId <String>]: ID of the plan that contains the task.
+Immutable after creation.
+                            [PlanView <IMicrosoftGraphTaskPlanView>]: taskPlanView
+                              [(Any) <Object>]: This indicates any property can be added to this object.
+                              [AppliedCategoryIds <String[]>]: IDs of the categories applied to the task within this plan.
+                            [Priority <Int32?>]: Priority of the task.
+Supported values range from 0 (urgent) to 10 (low).
+                            [Recurrence <IMicrosoftGraphPlannerTaskRecurrence>]: plannerTaskRecurrence
+                            [StartDateTime <IMicrosoftGraphDateWithOptionalTime>]: dateWithOptionalTime
+                            [Status <String>]: plannerTaskStatus
+                            [UserAssignments <IMicrosoftGraphUserAssignment[]>]: The collection of user assignments on the task.
+Read-only.
+Nullable.
+                              [Id <String>]: The unique identifier for an entity.
+Read-only.
+                              [AssignedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                              [AssignedDateTime <DateTime?>]: Date and time the assignment was made.
+                              [Capabilities <IMicrosoftGraphUserAssignmentCapability>]: userAssignmentCapability
+                                [(Any) <Object>]: This indicates any property can be added to this object.
+                                [Extensions <Boolean?>]: Indicates whether custom extension fields are enabled for the user assignment.
+                              [User <IMicrosoftGraphIdentity>]: identity
+                        [HasChat <Boolean?>]: Indicates whether the plan has an associated chat.
+                        [HistoryItems <IMicrosoftGraphHistoryItem[]>]: The collection of history (audit) items for the plan.
+Read-only.
+Nullable.
+                          [Id <String>]: The unique identifier for an entity.
+Read-only.
+                          [Actor <IMicrosoftGraphIdentitySet>]: identitySet
+                          [EntityId <String>]: ID of the entity the history item describes.
+                          [EntityType <String>]: historyEntityType
+                          [EventType <String>]: historyEventType
+                          [NewData <String>]: Serialized representation of the entity state after the change.
+                          [OldData <String>]: Serialized representation of the entity state before the change.
+                          [PlanId <String>]: ID of the plan the change occurred in.
+                        [LastModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+                        [LastModifiedDateTime <DateTime?>]: Date and time the entity was last modified.
+The value is represented in ISO 8601 format and is always in UTC time.
+Read-only.
+                        [Links <IMicrosoftGraphContentLink[]>]: The collection of content links attached to the plan.
+Read-only.
+Nullable.
+                        [PlanView <IMicrosoftGraphPlanView>]: planView
+                          [(Any) <Object>]: This indicates any property can be added to this object.
+                          [Categories <IMicrosoftGraphCategoryDefinition[]>]: 
+                            [Id <String>]: The unique identifier for an entity.
+Read-only.
+                            [Capabilities <IMicrosoftGraphCategoryDefinitionCapability>]: categoryDefinitionCapability
+                              [(Any) <Object>]: This indicates any property can be added to this object.
+                              [Extensions <Boolean?>]: Indicates whether custom extension fields are enabled for the category definition.
+                            [DisplayName <String>]: Name of the category.
+                            [Extensions <IMicrosoftGraphExtensionFieldCollection>]: extensionFieldCollection
+                        [SharedWithContainers <IMicrosoftGraphPlannerSharedWithContainer[]>]: The list of containers (for example, additional groups or channels) that the plan is shared with.
+                        [Tasks <IMicrosoftGraphTask[]>]: The collection of tasks in the plan.
+Read-only.
+Nullable.
                     [PreferredDataLocation <String>]: The preferred data location for the Microsoft 365 group.
 By default, the group inherits the group creator's preferred data location.
 To set this property, the calling app must be granted the Directory.ReadWrite.All permission and the user be assigned at least one of the following Microsoft Entra roles:  User Account Administrator Directory Writer  Exchange Administrator  SharePoint Administrator  For more information about this property, see OneDrive Online Multi-Geo and Create a Microsoft 365 group with a specific PDL.
@@ -25880,6 +27134,10 @@ Read-only.
 Currently, only shared channels are supported.
 Read-only.
 Nullable.
+                          [PlansV2 <IMicrosoftGraphPlan[]>]: Read-only.
+Nullable.
+The collection of Planner Graph V4 plans owned by the Teams channel.
+Currently, only shared channels are supported.
                         [SharedWithTeams <IMicrosoftGraphSharedWithChannelTeamInfo[]>]: A collection of teams with which a channel is shared.
                           [DisplayName <String>]: The name of the team.
                           [Team <IMicrosoftGraphTeam>]: team
@@ -26319,6 +27577,15 @@ Read-Only.
 Read-Only.
 The possible values are Active, ActiveWithError, Disabled, and Error.
                   [LicenseDetails <IMicrosoftGraphLicenseDetails[]>]: 
+                  [Lifecycle <IMicrosoftGraphIdentityGovernanceUserIdentityLifecycle>]: userIdentityLifecycle
+                    [(Any) <Object>]: This indicates any property can be added to this object.
+                    [ComplianceIssues <IMicrosoftGraphIdentityGovernanceComplianceIssue[]>]: The collection of compliance issues that describe why the identity is currently non-compliant with its governing policy.
+                    [EffectiveGoverningPolicy <IMicrosoftGraphIdentityGovernanceLifecyclePolicy>]: lifecyclePolicy
+                    [LastAttestationDateTime <DateTime?>]: The date and time when the identity was last attested.
+This value can be null if the identity hasn't yet been attested.
+                    [Id <String>]: The unique identifier for an entity.
+Read-only.
+                    [ComplianceState <String>]: complianceState
                   [Mail <String>]: The SMTP address for the user, for example, admin@contoso.com.
 Changes to this property also update the user's proxyAddresses collection to include the value as an SMTP address.
 This property can't contain accent characters.
@@ -27286,6 +28553,7 @@ Read-only.
                           [Title <String>]: 
                         [Text <String>]: 
                         [Title <String>]: 
+                      [RecapUrl <String>]: 
                       [Viewpoint <IMicrosoftGraphCallAiInsightViewPoint>]: callAiInsightViewPoint
                         [(Any) <Object>]: This indicates any property can be added to this object.
                         [MentionEvents <IMicrosoftGraphMentionEvent[]>]: 
@@ -27819,6 +29087,9 @@ Returns the plannerPlans that the user marked as favorites.
 Nullable.
 Returns the plannerTasks to be shown in the My Day view of the user.
                     [Plans <IMicrosoftGraphPlannerPlan[]>]: 
+                    [PlansV2 <IMicrosoftGraphPlan[]>]: Read-only.
+Nullable.
+The collection of Planner Graph V4 plans associated with the user.
                     [RecentPlanReferences <IMicrosoftGraphPlannerRecentPlanReferenceCollection>]: plannerRecentPlanReferenceCollection
                       [(Any) <Object>]: This indicates any property can be added to this object.
                     [RecentPlans <IMicrosoftGraphPlannerPlan[]>]: Read-only.
@@ -27830,6 +29101,9 @@ Returns the plannerPlans contained by the plannerRosters the user is a member.
                     [Tasks <IMicrosoftGraphPlannerTask[]>]: Read-only.
 Nullable.
 Returns the plannerTasks assigned to the user.
+                    [TasksV2 <IMicrosoftGraphTask[]>]: Read-only.
+Nullable.
+The collection of Planner Graph V4 tasks assigned to the user.
                   [PostalCode <String>]: The postal code for the user's postal address.
 The postal code is specific to the user's country/region.
 In the United States of America, this attribute contains the ZIP code.
@@ -27850,9 +29124,9 @@ This attribute returns an empty string.Requires $select to retrieve.
                     [Id <String>]: The unique identifier for an entity.
 Read-only.
                     [Activity <String>]: The supplemental information to a user's availability.
-Possible values are available, away, beRightBack, busy, doNotDisturb, offline, outOfOffice, presenceUnknown.
+Possible values are Available, Away, BeRightBack, Busy, DoNotDisturb, Offline, OutOfOffice, PresenceUnknown.
                     [Availability <String>]: The base presence information for a user.
-Possible values are available, away, beRightBack, busy, doNotDisturb, focusing, inACall, inAMeeting, offline, presenting, presenceUnknown.
+Possible values are Available, Away, BeRightBack, Busy, DoNotDisturb, Focusing, InACall, InAMeeting, Offline, Presenting, PresenceUnknown.
                     [OutOfOfficeSettings <IMicrosoftGraphOutOfOfficeSettings>]: outOfOfficeSettings
                       [(Any) <Object>]: This indicates any property can be added to this object.
                       [IsOutOfOffice <Boolean?>]: True if either:It is currently in the out of office time window configured on the Outlook or Teams client.There is currently an event on the user's calendar that's marked as Show as Out of OfficeOtherwise, false.
@@ -28457,6 +29731,8 @@ Read-only.
                       [Colleagues <IMicrosoftGraphRelatedPerson[]>]: Colleagues that are associated with this position.
                         [DisplayName <String>]: Name of the person.
                         [Relationship <String>]: personRelationship
+                        [RelationshipLabel <String>]: Information (free-text) describing the relationship between the user and the related person.
+This property provides additional context beyond the predefined relationship values and can be used by clients, including AI-powered experiences, to better understand and reason about the relationship.
                         [UserId <String>]: The user's directory object ID (Microsoft Entra ID or CID).
                         [UserPrincipalName <String>]: Email address or reference to person within the organization.
                       [Detail <IMicrosoftGraphPositionDetail>]: positionDetail
@@ -29017,9 +30293,9 @@ Read-only.
 Nullable.
                   [TransitiveReports <IMicrosoftGraphDirectoryObject[]>]: The transitive reports for a user.
 Read-only.
-                  [UsageLocation <String>]: A two-letter country code (ISO standard 3166).
-Required for users that are assigned licenses due to legal requirements to check for availability of services in countries.
- Examples include: US, JP, and GB.
+                  [UsageLocation <String>]: A two-letter country/region code (ISO standard 3166).
+Required for users that are assigned licenses due to legal requirements to check for availability of services in countries/regions.
+Examples include: US, JP, and GB.
 Not nullable.
 Supports $filter (eq, ne, not, ge, le, in, startsWith, and eq on null values).
                   [UsageRights <IMicrosoftGraphUsageRight[]>]: Represents the usage rights a user has been granted.
