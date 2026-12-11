@@ -75,25 +75,6 @@ This cmdlet has the following aliases,
 Cancel one or more workflow runs that are currently in queued or inProgress status.
 Currently limited to canceling one run per request.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Identity.Governance
-
-$params = @{
-	scope = @{
-		"@odata.type" = "#microsoft.graph.identityGovernance.cancelRunsScope"
-		runs = @(
-			@{
-				id = "8cdf25a8-c9d2-423e-a03d-3f39f03c3e97"
-			}
-		)
-	}
-}
-
-Stop-MgIdentityGovernanceLifecycleWorkflowProcessing -WorkflowId $workflowId -BodyParameter $params
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -592,6 +573,7 @@ INPUTOBJECT `<IIdentityGovernanceIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.governance/stop-mgidentitygovernancelifecycleworkflowprocessing)
 - [](https://learn.microsoft.com/graph/api/identitygovernance-workflow-cancelprocessing?view=graph-rest-1.0)
+
 
 
 
