@@ -579,7 +579,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-ASSIGNEDBY <IMicrosoftGraphIdentitySet>: identitySet
+ASSIGNEDBY `<IMicrosoftGraphIdentitySet>`: identitySet
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Application <IMicrosoftGraphIdentity>]: identity
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -591,7 +591,7 @@ For example, in the access reviews decisions API, this property might record the
   [Device <IMicrosoftGraphIdentity>]: identity
   [User <IMicrosoftGraphIdentity>]: identity
 
-BODYPARAMETER <IMicrosoftGraphUserAssignment>: userAssignment
+BODYPARAMETER `<IMicrosoftGraphUserAssignment>`: userAssignment
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -612,11 +612,11 @@ For example, in the access reviews decisions API, this property might record the
     [Extensions <Boolean?>]: Indicates whether custom extension fields are enabled for the user assignment.
   [User <IMicrosoftGraphIdentity>]: identity
 
-CAPABILITIES <IMicrosoftGraphUserAssignmentCapability>: userAssignmentCapability
+CAPABILITIES `<IMicrosoftGraphUserAssignmentCapability>`: userAssignmentCapability
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Extensions <Boolean?>]: Indicates whether custom extension fields are enabled for the user assignment.
 
-INPUTOBJECT <IPlannerIdentity>: Identity Parameter
+INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
   [BucketId <String>]: The unique identifier of bucket
   [ChecklistItemV4Id <String>]: The unique identifier of checklistItemV4
   [ContentLinkId <String>]: The unique identifier of contentLink
@@ -642,7 +642,7 @@ INPUTOBJECT <IPlannerIdentity>: Identity Parameter
   [UserAssignmentId <String>]: The unique identifier of userAssignment
   [UserId <String>]: The unique identifier of user
 
-USER <IMicrosoftGraphIdentity>: identity
+USER `<IMicrosoftGraphIdentity>`: identity
   [(Any) <Object>]: This indicates any property can be added to this object.
   [DisplayName <String>]: The display name of the identity.
 For drive items, the display name might not always be available or up to date.
@@ -654,3 +654,25 @@ For example, in the access reviews decisions API, this property might record the
 ## RELATED LINKS
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/new-mgbetaplannertaskv2userassignment)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
