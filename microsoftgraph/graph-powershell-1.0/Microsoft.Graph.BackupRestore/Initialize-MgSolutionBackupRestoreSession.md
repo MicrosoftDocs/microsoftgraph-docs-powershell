@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.BackupRestore-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.backuprestore/initialize-mgsolutionbackuprestoresession
 Locale: en-US
 Module Name: Microsoft.Graph.BackupRestore
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Initialize-MgSolutionBackupRestoreSession
 ---
@@ -16,9 +16,6 @@ title: Initialize-MgSolutionBackupRestoreSession
 Activate a draft restoreSessionBase object.
 The following points apply to restoring a protection unit:
 
-> [!NOTE]
-> To view the beta release of this cmdlet, view [Initialize-MgBetaSolutionBackupRestoreSession](/powershell/module/Microsoft.Graph.Beta.BackupRestore/Initialize-MgBetaSolutionBackupRestoreSession?view=graph-powershell-beta)
-
 ## SYNTAX
 
 ### Activate (Default)
@@ -28,6 +25,7 @@ Initialize-MgSolutionBackupRestoreSession -RestoreSessionBaseId <string>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### ActivateViaIdentity
@@ -37,6 +35,7 @@ Initialize-MgSolutionBackupRestoreSession -InputObject <IBackupRestoreIdentity>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

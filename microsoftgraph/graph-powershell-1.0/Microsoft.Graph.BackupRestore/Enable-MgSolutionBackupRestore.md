@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.BackupRestore-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.backuprestore/enable-mgsolutionbackuprestore
 Locale: en-US
 Module Name: Microsoft.Graph.BackupRestore
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Enable-MgSolutionBackupRestore
 ---
@@ -15,9 +15,6 @@ title: Enable-MgSolutionBackupRestore
 
 Enable the Microsoft 365 Backup Storage service for a tenant.
 
-> [!NOTE]
-> To view the beta release of this cmdlet, view [Enable-MgBetaSolutionBackupRestore](/powershell/module/Microsoft.Graph.Beta.BackupRestore/Enable-MgBetaSolutionBackupRestore?view=graph-powershell-beta)
-
 ## SYNTAX
 
 ### EnableExpanded (Default)
@@ -27,6 +24,7 @@ Enable-MgSolutionBackupRestore [-ResponseHeadersVariable <string>]
  [-AdditionalProperties <hashtable>] [-AppOwnerTenantId <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Enable
@@ -37,6 +35,7 @@ Enable-MgSolutionBackupRestore
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
