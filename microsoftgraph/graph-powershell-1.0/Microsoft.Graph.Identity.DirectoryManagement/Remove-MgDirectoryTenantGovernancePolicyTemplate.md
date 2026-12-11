@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/remove-mgdirectorytenantgovernancepolicytemplate
 Locale: en-US
 Module Name: Microsoft.Graph.Identity.DirectoryManagement
-ms.date: 10/02/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Remove-MgDirectoryTenantGovernancePolicyTemplate
 ---
@@ -13,7 +13,8 @@ title: Remove-MgDirectoryTenantGovernancePolicyTemplate
 
 ## SYNOPSIS
 
-Delete navigation property governancePolicyTemplates for directory
+Delete a tenantGovernancePolicyTemplate object.
+You can't delete the default template or templates currently used by active relationships.
 
 > [!NOTE]
 > To view the beta release of this cmdlet, view [Remove-MgBetaDirectoryTenantGovernancePolicyTemplate](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/Remove-MgBetaDirectoryTenantGovernancePolicyTemplate?view=graph-powershell-beta)
@@ -27,6 +28,7 @@ Remove-MgDirectoryTenantGovernancePolicyTemplate -TenantGovernancePolicyTemplate
  [-IfMatch <string>] [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### DeleteViaIdentity
@@ -36,6 +38,7 @@ Remove-MgDirectoryTenantGovernancePolicyTemplate -InputObject <IIdentityDirector
  [-IfMatch <string>] [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -45,7 +48,8 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Delete navigation property governancePolicyTemplates for directory
+Delete a tenantGovernancePolicyTemplate object.
+You can't delete the default template or templates currently used by active relationships.
 
 ## PARAMETERS
 
@@ -426,6 +430,7 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 ## RELATED LINKS
 
 - [Remove-MgDirectoryTenantGovernancePolicyTemplate](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/remove-mgdirectorytenantgovernancepolicytemplate)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/tenantgovernanceservices-delete-governancepolicytemplates?view=graph-rest-1.0)
 
 
 
