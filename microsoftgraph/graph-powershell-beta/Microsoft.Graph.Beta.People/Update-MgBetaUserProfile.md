@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.People-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.people/update-mgbetauserprofile
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.People
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaUserProfile
 ---
@@ -34,7 +34,7 @@ Update-MgBetaUserProfile -UserId <string> [-ResponseHeadersVariable <string>]
  [-WebAccounts <IMicrosoftGraphWebAccount[]>] [-Websites <IMicrosoftGraphPersonWebsite[]>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Update
@@ -44,6 +44,7 @@ Update-MgBetaUserProfile -UserId <string> -BodyParameter <IMicrosoftGraphProfile
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### UpdateViaIdentityExpanded
@@ -63,7 +64,7 @@ Update-MgBetaUserProfile -InputObject <IPeopleIdentity> [-ResponseHeadersVariabl
  [-WebAccounts <IMicrosoftGraphWebAccount[]>] [-Websites <IMicrosoftGraphPersonWebsite[]>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### UpdateViaIdentity
@@ -73,6 +74,7 @@ Update-MgBetaUserProfile -InputObject <IPeopleIdentity> -BodyParameter <IMicroso
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -84,11 +86,21 @@ This cmdlet has the following aliases,
 
 Update the navigation property profile in users
 
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
+
 ## PARAMETERS
 
 ### -Account
 
-
+.
 To construct, see NOTES section for ACCOUNT properties and create a hash table.
 
 ```yaml
@@ -1173,7 +1185,7 @@ Read-only.
   [ThumbnailUrl <String>]: URL referencing a thumbnail of the award or honor.
   [WebUrl <String>]: URL referencing the award or honor.
 
-BODYPARAMETER `<IMicrosoftGraphProfile>`: profile
+BODYPARAMETER <IMicrosoftGraphProfile>: profile
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -1493,6 +1505,8 @@ Read-only.
     [Colleagues <IMicrosoftGraphRelatedPerson[]>]: Colleagues that are associated with this position.
       [DisplayName <String>]: Name of the person.
       [Relationship <String>]: personRelationship
+      [RelationshipLabel <String>]: Information (free-text) describing the relationship between the user and the related person.
+This property provides additional context beyond the predefined relationship values and can be used by clients, including AI-powered experiences, to better understand and reason about the relationship.
       [UserId <String>]: The user's directory object ID (Microsoft Entra ID or CID).
       [UserPrincipalName <String>]: Email address or reference to person within the organization.
     [Detail <IMicrosoftGraphPositionDetail>]: positionDetail
@@ -1756,7 +1770,7 @@ Read-only.
   [DisplayName <String>]: The name or label a user has associated with a particular email address.
   [Type <String>]: emailType
 
-INPUTOBJECT `<IPeopleIdentity>`: Identity Parameter
+INPUTOBJECT <IPeopleIdentity>: Identity Parameter
   [ActivityStatisticsId <String>]: The unique identifier of activityStatistics
   [EducationalActivityId <String>]: The unique identifier of educationalActivity
   [ItemAddressId <String>]: The unique identifier of itemAddress
@@ -2047,6 +2061,8 @@ Read-only.
   [Colleagues <IMicrosoftGraphRelatedPerson[]>]: Colleagues that are associated with this position.
     [DisplayName <String>]: Name of the person.
     [Relationship <String>]: personRelationship
+    [RelationshipLabel <String>]: Information (free-text) describing the relationship between the user and the related person.
+This property provides additional context beyond the predefined relationship values and can be used by clients, including AI-powered experiences, to better understand and reason about the relationship.
     [UserId <String>]: The user's directory object ID (Microsoft Entra ID or CID).
     [UserPrincipalName <String>]: Email address or reference to person within the organization.
   [Detail <IMicrosoftGraphPositionDetail>]: positionDetail
@@ -2146,6 +2162,8 @@ Allowed values in the collection are: askMeAbout, ableToMentor, wantsToLearn, wa
   [Colleagues <IMicrosoftGraphRelatedPerson[]>]: Lists people that also worked on the project.
     [DisplayName <String>]: Name of the person.
     [Relationship <String>]: personRelationship
+    [RelationshipLabel <String>]: Information (free-text) describing the relationship between the user and the related person.
+This property provides additional context beyond the predefined relationship values and can be used by clients, including AI-powered experiences, to better understand and reason about the relationship.
     [UserId <String>]: The user's directory object ID (Microsoft Entra ID or CID).
     [UserPrincipalName <String>]: Email address or reference to person within the organization.
   [Detail <IMicrosoftGraphPositionDetail>]: positionDetail
@@ -2321,27 +2339,4 @@ Read-only.
 
 ## RELATED LINKS
 
-- [Update-MgBetaUserProfile](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.people/update-mgbetauserprofile)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.people/update-mgbetauserprofile)
