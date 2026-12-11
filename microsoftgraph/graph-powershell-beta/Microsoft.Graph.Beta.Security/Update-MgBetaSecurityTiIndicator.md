@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Security-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/update-mgbetasecuritytiindicator
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Security
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaSecurityTiIndicator
 ---
@@ -41,7 +41,7 @@ Update-MgBetaSecurityTiIndicator -TiIndicatorId <string> [-ResponseHeadersVariab
  [-TargetProduct <string>] [-ThreatType <string>] [-TlpLevel <string>] [-Url <string>]
  [-UserAgent <string>] [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Update
@@ -51,6 +51,7 @@ Update-MgBetaSecurityTiIndicator -TiIndicatorId <string> -BodyParameter <IMicros
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### UpdateViaIdentityExpanded
@@ -77,7 +78,7 @@ Update-MgBetaSecurityTiIndicator -InputObject <ISecurityIdentity>
  [-TargetProduct <string>] [-ThreatType <string>] [-TlpLevel <string>] [-Url <string>]
  [-UserAgent <string>] [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### UpdateViaIdentity
@@ -87,7 +88,7 @@ Update-MgBetaSecurityTiIndicator -InputObject <ISecurityIdentity>
  -BodyParameter <IMicrosoftGraphTiIndicator> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -99,18 +100,9 @@ This cmdlet has the following aliases,
 
 Update the properties of a tiIndicator object.
 
-**Permissions**
-
-| Permission type | Permissions (from least to most privileged) |
-| --------------- | ------------------------------------------  |
-| Delegated (work or school account) | ThreatIndicators.ReadWrite.OwnedBy,  |
-| Delegated (personal Microsoft account) | Not supported |
-| Application | ThreatIndicators.ReadWrite.OwnedBy,  |
-
 ## EXAMPLES
-### Example 1: Request without Prefer header
 
-```powershell
+### EXAMPLE 1
 
 Import-Module Microsoft.Graph.Beta.Security
 
@@ -120,12 +112,7 @@ $params = @{
 
 Update-MgBetaSecurityTiIndicator -TiIndicatorId $tiIndicatorId -BodyParameter $params
 
-```
-This example will request without prefer header
-
-### Example 2: Request with Prefer header
-
-```powershell
+### EXAMPLE 2
 
 Import-Module Microsoft.Graph.Beta.Security
 
@@ -136,10 +123,6 @@ $params = @{
 }
 
 Update-MgBetaSecurityTiIndicator -TiIndicatorId $tiIndicatorId -BodyParameter $params
-
-```
-This example will request with prefer header
-
 
 ## PARAMETERS
 
@@ -437,7 +420,7 @@ HelpMessage: ''
 
 ### -DomainName
 
-
+.
 
 ```yaml
 Type: System.String
@@ -464,7 +447,7 @@ HelpMessage: ''
 
 ### -EmailEncoding
 
-
+.
 
 ```yaml
 Type: System.String
@@ -491,7 +474,7 @@ HelpMessage: ''
 
 ### -EmailLanguage
 
-
+.
 
 ```yaml
 Type: System.String
@@ -518,7 +501,7 @@ HelpMessage: ''
 
 ### -EmailRecipient
 
-
+.
 
 ```yaml
 Type: System.String
@@ -545,7 +528,7 @@ HelpMessage: ''
 
 ### -EmailSenderAddress
 
-
+.
 
 ```yaml
 Type: System.String
@@ -572,7 +555,7 @@ HelpMessage: ''
 
 ### -EmailSenderName
 
-
+.
 
 ```yaml
 Type: System.String
@@ -599,7 +582,7 @@ HelpMessage: ''
 
 ### -EmailSourceDomain
 
-
+.
 
 ```yaml
 Type: System.String
@@ -626,7 +609,7 @@ HelpMessage: ''
 
 ### -EmailSourceIPAddress
 
-
+.
 
 ```yaml
 Type: System.String
@@ -653,7 +636,7 @@ HelpMessage: ''
 
 ### -EmailSubject
 
-
+.
 
 ```yaml
 Type: System.String
@@ -680,7 +663,7 @@ HelpMessage: ''
 
 ### -EmailXMailer
 
-
+.
 
 ```yaml
 Type: System.String
@@ -765,7 +748,7 @@ HelpMessage: ''
 
 ### -FileCompileDateTime
 
-
+.
 
 ```yaml
 Type: System.DateTime
@@ -792,7 +775,7 @@ HelpMessage: ''
 
 ### -FileCreatedDateTime
 
-
+.
 
 ```yaml
 Type: System.DateTime
@@ -846,7 +829,7 @@ HelpMessage: ''
 
 ### -FileHashValue
 
-
+.
 
 ```yaml
 Type: System.String
@@ -873,7 +856,7 @@ HelpMessage: ''
 
 ### -FileMutexName
 
-
+.
 
 ```yaml
 Type: System.String
@@ -900,7 +883,7 @@ HelpMessage: ''
 
 ### -FileName
 
-
+.
 
 ```yaml
 Type: System.String
@@ -927,7 +910,7 @@ HelpMessage: ''
 
 ### -FilePacker
 
-
+.
 
 ```yaml
 Type: System.String
@@ -954,7 +937,7 @@ HelpMessage: ''
 
 ### -FilePath
 
-
+.
 
 ```yaml
 Type: System.String
@@ -981,7 +964,7 @@ HelpMessage: ''
 
 ### -FileSize
 
-
+.
 
 ```yaml
 Type: System.Int64
@@ -1008,7 +991,7 @@ HelpMessage: ''
 
 ### -FileType
 
-
+.
 
 ```yaml
 Type: System.String
@@ -1325,7 +1308,7 @@ HelpMessage: ''
 
 ### -NetworkCidrBlock
 
-
+.
 
 ```yaml
 Type: System.String
@@ -1352,7 +1335,7 @@ HelpMessage: ''
 
 ### -NetworkDestinationAsn
 
-
+.
 
 ```yaml
 Type: System.Int64
@@ -1379,7 +1362,7 @@ HelpMessage: ''
 
 ### -NetworkDestinationCidrBlock
 
-
+.
 
 ```yaml
 Type: System.String
@@ -1406,7 +1389,7 @@ HelpMessage: ''
 
 ### -NetworkDestinationIPv4
 
-
+.
 
 ```yaml
 Type: System.String
@@ -1433,7 +1416,7 @@ HelpMessage: ''
 
 ### -NetworkDestinationIPv6
 
-
+.
 
 ```yaml
 Type: System.String
@@ -1460,7 +1443,7 @@ HelpMessage: ''
 
 ### -NetworkDestinationPort
 
-
+.
 
 ```yaml
 Type: System.Int32
@@ -1487,7 +1470,7 @@ HelpMessage: ''
 
 ### -NetworkIPv4
 
-
+.
 
 ```yaml
 Type: System.String
@@ -1514,7 +1497,7 @@ HelpMessage: ''
 
 ### -NetworkIPv6
 
-
+.
 
 ```yaml
 Type: System.String
@@ -1541,7 +1524,7 @@ HelpMessage: ''
 
 ### -NetworkPort
 
-
+.
 
 ```yaml
 Type: System.Int32
@@ -1568,7 +1551,7 @@ HelpMessage: ''
 
 ### -NetworkProtocol
 
-
+.
 
 ```yaml
 Type: System.Int32
@@ -1595,7 +1578,7 @@ HelpMessage: ''
 
 ### -NetworkSourceAsn
 
-
+.
 
 ```yaml
 Type: System.Int64
@@ -1622,7 +1605,7 @@ HelpMessage: ''
 
 ### -NetworkSourceCidrBlock
 
-
+.
 
 ```yaml
 Type: System.String
@@ -1649,7 +1632,7 @@ HelpMessage: ''
 
 ### -NetworkSourceIPv4
 
-
+.
 
 ```yaml
 Type: System.String
@@ -1676,7 +1659,7 @@ HelpMessage: ''
 
 ### -NetworkSourceIPv6
 
-
+.
 
 ```yaml
 Type: System.String
@@ -1703,7 +1686,7 @@ HelpMessage: ''
 
 ### -NetworkSourcePort
 
-
+.
 
 ```yaml
 Type: System.Int32
@@ -2013,7 +1996,7 @@ HelpMessage: ''
 
 ### -Url
 
-
+.
 
 ```yaml
 Type: System.String
@@ -2040,7 +2023,7 @@ HelpMessage: ''
 
 ### -UserAgent
 
-
+.
 
 ```yaml
 Type: System.String
@@ -2121,7 +2104,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphTiIndicator>`: tiIndicator
+BODYPARAMETER <IMicrosoftGraphTiIndicator>: tiIndicator
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -2211,7 +2194,7 @@ Required.
   [Url <String>]: 
   [UserAgent <String>]: 
 
-INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
+INPUTOBJECT <ISecurityIdentity>: Identity Parameter
   [ActivityId <String>]: The unique identifier of activity
   [AggregatedEnvironmentKind <String>]: The unique identifier of aggregatedEnvironment
   [AlertId <String>]: The unique identifier of alert
@@ -2326,33 +2309,12 @@ INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
   [VulnerabilityId <String>]: The unique identifier of vulnerability
   [WhoisHistoryRecordId <String>]: The unique identifier of whoisHistoryRecord
   [WhoisRecordId <String>]: The unique identifier of whoisRecord
+  [WorkbookId <String>]: The unique identifier of workbook
   [WorkspaceId <String>]: The unique identifier of workspace
   [ZoneId <String>]: The unique identifier of zone
 
 
 ## RELATED LINKS
 
-- [Update-MgBetaSecurityTiIndicator](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/update-mgbetasecuritytiindicator)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/tiindicator-update?view=graph-rest-beta)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/update-mgbetasecuritytiindicator)
+- [](https://learn.microsoft.com/graph/api/tiindicator-update?view=graph-rest-beta)

@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Security-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/invoke-mgbetaprocesssecuritydatasecurityandgovernancecontentasync
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Security
-ms.date: 10/02/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Invoke-MgBetaProcessSecurityDataSecurityAndGovernanceContentAsync
 ---
@@ -14,9 +14,6 @@ title: Invoke-MgBetaProcessSecurityDataSecurityAndGovernanceContentAsync
 ## SYNOPSIS
 
 Invoke action processContentAsync
-
-> [!NOTE]
-> To view the v1.0 release of this cmdlet, view [Invoke-MgProcessSecurityDataSecurityAndGovernanceContentAsync](/powershell/module/Microsoft.Graph.Security/Invoke-MgProcessSecurityDataSecurityAndGovernanceContentAsync?view=graph-powershell-1.0)
 
 ## SYNTAX
 
@@ -28,7 +25,7 @@ Invoke-MgBetaProcessSecurityDataSecurityAndGovernanceContentAsync
  [-ProcessContentRequests <IMicrosoftGraphProcessContentBatchRequest[]>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Process
@@ -39,6 +36,7 @@ Invoke-MgBetaProcessSecurityDataSecurityAndGovernanceContentAsync
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -50,13 +48,15 @@ This cmdlet has the following aliases,
 
 Invoke action processContentAsync
 
-**Permissions**
+## EXAMPLES
 
-| Permission type | Permissions (from least to most privileged) |
-| --------------- | ------------------------------------------  |
-| Delegated (work or school account) | Content.Process.All,  |
-| Delegated (personal Microsoft account) | Not supported |
-| Application | Content.Process.All,  |
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -83,7 +83,7 @@ HelpMessage: ''
 
 ### -Body
 
-
+.
 To construct, see NOTES section for BODY properties and create a hash table.
 
 ```yaml
@@ -211,7 +211,7 @@ HelpMessage: ''
 
 ### -ProcessContentRequests
 
-
+.
 To construct, see NOTES section for PROCESSCONTENTREQUESTS properties and create a hash table.
 
 ```yaml
@@ -368,7 +368,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODY `<IPaths15Nzuf0SecurityDatasecurityandgovernanceMicrosoftGraphProcesscontentasyncPostRequestbodyContentApplicationJsonSchema>`: .
+BODY <IPaths15Nzuf0SecurityDatasecurityandgovernanceMicrosoftGraphProcesscontentasyncPostRequestbodyContentApplicationJsonSchema>: .
   [(Any) <Object>]: This indicates any property can be added to this object.
   [ProcessContentRequests <IMicrosoftGraphProcessContentBatchRequest[]>]: 
     [ContentToProcess <IMicrosoftGraphProcessContentRequest>]: processContentRequest
@@ -380,7 +380,9 @@ BODY `<IPaths15Nzuf0SecurityDatasecurityandgovernanceMicrosoftGraphProcessconten
           [Value <String>]: 
       [ContentEntries <IMicrosoftGraphProcessContentMetadataBase[]>]: A collection of content entries to be processed.
 Each entry contains the content itself and its metadata.
-Use conversation metadata for content like prompts and responses, file metadata for files, and content activity metadata for enforcement result status entries.
+Use conversation metadata for content like prompts and responses and file metadata for files.
+For the ContentActivity API only, use content activity metadata for DLP enforcement results or evaluation incomplete activity metadata when policy evaluation couldn't be completed.
+The ContentActivity-specific types aren't supported by the processContent or processContentAsync APIs.
 Required.
         [Content <IMicrosoftGraphContentBase>]: contentBase
           [(Any) <Object>]: This indicates any property can be added to this object.
@@ -439,7 +441,9 @@ PROCESSCONTENTREQUESTS <IMicrosoftGraphProcessContentBatchRequest[]>: .
         [Value <String>]: 
     [ContentEntries <IMicrosoftGraphProcessContentMetadataBase[]>]: A collection of content entries to be processed.
 Each entry contains the content itself and its metadata.
-Use conversation metadata for content like prompts and responses, file metadata for files, and content activity metadata for enforcement result status entries.
+Use conversation metadata for content like prompts and responses and file metadata for files.
+For the ContentActivity API only, use content activity metadata for DLP enforcement results or evaluation incomplete activity metadata when policy evaluation couldn't be completed.
+The ContentActivity-specific types aren't supported by the processContent or processContentAsync APIs.
 Required.
       [Content <IMicrosoftGraphContentBase>]: contentBase
         [(Any) <Object>]: This indicates any property can be added to this object.
@@ -491,27 +495,4 @@ The general type of the device (for example, 'Managed', 'Unmanaged').
 
 ## RELATED LINKS
 
-- [Invoke-MgBetaProcessSecurityDataSecurityAndGovernanceContentAsync](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/invoke-mgbetaprocesssecuritydatasecurityandgovernancecontentasync)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/invoke-mgbetaprocesssecuritydatasecurityandgovernancecontentasync)

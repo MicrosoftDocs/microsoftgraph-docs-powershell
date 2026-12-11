@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Security-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/update-mgbetasecuritycasemanagementcase
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Security
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaSecurityCaseManagementCase
 ---
@@ -29,6 +29,7 @@ Update-MgBetaSecurityCaseManagementCase -CaseId <string> [-ResponseHeadersVariab
  [-Tasks <IMicrosoftGraphSecurityCaseManagementTask[]>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Update
@@ -38,7 +39,7 @@ Update-MgBetaSecurityCaseManagementCase -CaseId <string>
  -BodyParameter <IMicrosoftGraphSecurityCaseManagementCase> [-ResponseHeadersVariable <string>]
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### UpdateViaIdentityExpanded
@@ -54,6 +55,7 @@ Update-MgBetaSecurityCaseManagementCase -InputObject <ISecurityIdentity>
  [-Tasks <IMicrosoftGraphSecurityCaseManagementTask[]>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### UpdateViaIdentity
@@ -63,7 +65,7 @@ Update-MgBetaSecurityCaseManagementCase -InputObject <ISecurityIdentity>
  -BodyParameter <IMicrosoftGraphSecurityCaseManagementCase> [-ResponseHeadersVariable <string>]
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -75,13 +77,45 @@ This cmdlet has the following aliases,
 
 Update the properties of a microsoft.graph.security.caseManagement.case object.
 
-**Permissions**
+## EXAMPLES
 
-| Permission type | Permissions (from least to most privileged) |
-| --------------- | ------------------------------------------  |
-| Delegated (work or school account) | CaseManagement.ReadWrite.All,  |
-| Delegated (personal Microsoft account) | Not supported |
-| Application | CaseManagement.ReadWrite.All,  |
+### EXAMPLE 1
+
+Import-Module Microsoft.Graph.Beta.Security
+
+$params = @{
+	"@odata.type" = "#microsoft.graph.security.caseManagement.genericCase"
+	displayName = "Case MS-001"
+	status = "Open"
+	description = "Investigating potential credential compromise."
+	assignedTo = "john.doe@contoso.com"
+	priority = "high"
+	dueDateTime = "2026-06-29T17:54:43Z"
+	closingNotes = "Follow up with the account owner."
+	customFields = @{
+		"Customer impact" = @{
+			"@odata.type" = "#microsoft.graph.security.caseManagement.customFieldStringValue"
+			value = "Multiple executive mailboxes affected"
+		}
+	}
+}
+
+Update-MgBetaSecurityCaseManagementCase -CaseId $caseId -BodyParameter $params
+
+### EXAMPLE 2
+
+Import-Module Microsoft.Graph.Beta.Security
+
+$params = @{
+	"@odata.type" = "#microsoft.graph.security.caseManagement.incidentCase"
+	displayName = "Incident Case MS-002"
+	status = "InProgress"
+	classification = "truePositive"
+	determination = "phishing"
+	severity = "high"
+}
+
+Update-MgBetaSecurityCaseManagementCase -CaseId $caseId -BodyParameter $params
 
 ## PARAMETERS
 
@@ -809,7 +843,7 @@ The maximum file size is 100 MB.
     [ResourceType <String>]: attachmentOriginType
   [ScanResult <String>]: attachmentScanResult
 
-BODYPARAMETER `<IMicrosoftGraphSecurityCaseManagementCase>`: case
+BODYPARAMETER <IMicrosoftGraphSecurityCaseManagementCase>: case
   [(Any) <Object>]: This indicates any property can be added to this object.
   [CreatedBy <String>]: The user or service that created the resource.
   [CreatedDateTime <DateTime?>]: The date and time when the resource was created.
@@ -884,7 +918,7 @@ Supports $filter.
     [Priority <String>]: caseTaskPriority
     [Status <String>]: taskStatus
 
-INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
+INPUTOBJECT <ISecurityIdentity>: Identity Parameter
   [ActivityId <String>]: The unique identifier of activity
   [AggregatedEnvironmentKind <String>]: The unique identifier of aggregatedEnvironment
   [AlertId <String>]: The unique identifier of alert
@@ -999,6 +1033,7 @@ INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
   [VulnerabilityId <String>]: The unique identifier of vulnerability
   [WhoisHistoryRecordId <String>]: The unique identifier of whoisHistoryRecord
   [WhoisRecordId <String>]: The unique identifier of whoisRecord
+  [WorkbookId <String>]: The unique identifier of workbook
   [WorkspaceId <String>]: The unique identifier of workspace
   [ZoneId <String>]: The unique identifier of zone
 
@@ -1037,28 +1072,5 @@ Supports $filter.
 
 ## RELATED LINKS
 
-- [Update-MgBetaSecurityCaseManagementCase](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/update-mgbetasecuritycasemanagementcase)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/security-casemanagement-case-update?view=graph-rest-beta)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/update-mgbetasecuritycasemanagementcase)
+- [](https://learn.microsoft.com/graph/api/security-casemanagement-case-update?view=graph-rest-beta)

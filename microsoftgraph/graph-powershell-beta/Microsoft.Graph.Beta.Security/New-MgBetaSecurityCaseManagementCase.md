@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Security-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecuritycasemanagementcase
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Security
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgBetaSecurityCaseManagementCase
 ---
@@ -29,6 +29,7 @@ New-MgBetaSecurityCaseManagementCase [-ResponseHeadersVariable <string>]
  [-Tasks <IMicrosoftGraphSecurityCaseManagementTask[]>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Create
@@ -38,6 +39,7 @@ New-MgBetaSecurityCaseManagementCase -BodyParameter <IMicrosoftGraphSecurityCase
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -49,13 +51,43 @@ This cmdlet has the following aliases,
 
 Create a case object in case management.
 
-**Permissions**
+## EXAMPLES
 
-| Permission type | Permissions (from least to most privileged) |
-| --------------- | ------------------------------------------  |
-| Delegated (work or school account) | CaseManagement.ReadWrite.All,  |
-| Delegated (personal Microsoft account) | Not supported |
-| Application | CaseManagement.ReadWrite.All,  |
+### EXAMPLE 1
+
+Import-Module Microsoft.Graph.Beta.Security
+
+$params = @{
+	"@odata.type" = "#microsoft.graph.security.caseManagement.genericCase"
+	displayName = "Security Breach Investigation"
+	status = "active"
+	description = "Investigating potential credential compromise."
+	assignedTo = "john.doe@contoso.com"
+	priority = "high"
+	customFields = @{
+		"Customer impact" = @{
+			"@odata.type" = "#microsoft.graph.security.caseManagement.customFieldStringValue"
+			value = "Executive mailbox affected"
+		}
+		"Affected users" = @{
+			"@odata.type" = "#microsoft.graph.security.caseManagement.customFieldNumberValue"
+			value = 
+		}
+		"Review date" = @{
+			"@odata.type" = "#microsoft.graph.security.caseManagement.customFieldDateTimeValue"
+			valueDateTime = "2026-06-15T09:00:00Z"
+		}
+		"Affected services" = @{
+			"@odata.type" = "#microsoft.graph.security.caseManagement.customFieldOptionsValue"
+			values = @(
+			"Exchange Online"
+		"Microsoft Teams"
+	)
+}
+}
+}
+
+New-MgBetaSecurityCaseManagementCase -BodyParameter $params
 
 ## PARAMETERS
 
@@ -640,7 +672,7 @@ The maximum file size is 100 MB.
     [ResourceType <String>]: attachmentOriginType
   [ScanResult <String>]: attachmentScanResult
 
-BODYPARAMETER `<IMicrosoftGraphSecurityCaseManagementCase>`: case
+BODYPARAMETER <IMicrosoftGraphSecurityCaseManagementCase>: case
   [(Any) <Object>]: This indicates any property can be added to this object.
   [CreatedBy <String>]: The user or service that created the resource.
   [CreatedDateTime <DateTime?>]: The date and time when the resource was created.
@@ -750,28 +782,5 @@ Supports $filter.
 
 ## RELATED LINKS
 
-- [New-MgBetaSecurityCaseManagementCase](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecuritycasemanagementcase)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/security-casemanagementroot-post-cases?view=graph-rest-beta)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecuritycasemanagementcase)
+- [](https://learn.microsoft.com/graph/api/security-casemanagementroot-post-cases?view=graph-rest-beta)

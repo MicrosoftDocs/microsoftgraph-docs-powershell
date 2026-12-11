@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Security-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/update-mgbetasecurityauditlog
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Security
-ms.date: 10/02/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaSecurityAuditLog
 ---
@@ -14,9 +14,6 @@ title: Update-MgBetaSecurityAuditLog
 ## SYNOPSIS
 
 Update the navigation property auditLog in security
-
-> [!NOTE]
-> To view the v1.0 release of this cmdlet, view [Update-MgSecurityAuditLog](/powershell/module/Microsoft.Graph.Security/Update-MgSecurityAuditLog?view=graph-powershell-1.0)
 
 ## SYNTAX
 
@@ -28,6 +25,7 @@ Update-MgBetaSecurityAuditLog [-ResponseHeadersVariable <string>]
  [-Queries <IMicrosoftGraphSecurityAuditLogQuery[]>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Update
@@ -37,6 +35,7 @@ Update-MgBetaSecurityAuditLog -BodyParameter <IMicrosoftGraphSecurityAuditCoreRo
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -47,6 +46,16 @@ This cmdlet has the following aliases,
 ## DESCRIPTION
 
 Update the navigation property auditLog in security
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -286,7 +295,7 @@ HelpMessage: ''
 
 ### -Queries
 
-
+.
 To construct, see NOTES section for QUERIES properties and create a hash table.
 
 ```yaml
@@ -380,7 +389,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphSecurityAuditCoreRoot>`: Root entity for the audit log API.
+BODYPARAMETER <IMicrosoftGraphSecurityAuditCoreRoot>: Root entity for the audit log API.
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -392,7 +401,8 @@ Read-only.
     [FilterEndDateTime <DateTime?>]: The end date of the date range in the query.
     [FilterStartDateTime <DateTime?>]: The start date of the date range in the query.
     [IPAddressFilters <String[]>]: The IP address of the device that was used when the activity was logged.
-    [KeywordFilter <String>]: Free text field to search non-indexed properties of the audit log.
+    [KeywordFilter <String>]: Free text to match against the non-indexed content of each record: the workload-specific properties inside auditData, including its AppAccessContext object.
+The indexed common-schema properties, such as the operation name, aren't matched by keyword; use their own filters, such as operationFilters, for those.
     [ObjectIdFilters <String[]>]: For SharePoint and OneDrive for Business activity, the full path name of the file or folder accessed by the user.
 For Exchange admin audit logging, the name of the object that was modified by the cmdlet.
     [OperationFilters <String[]>]: The name of the user or admin activity.
@@ -435,7 +445,8 @@ Read-only.
   [FilterEndDateTime <DateTime?>]: The end date of the date range in the query.
   [FilterStartDateTime <DateTime?>]: The start date of the date range in the query.
   [IPAddressFilters <String[]>]: The IP address of the device that was used when the activity was logged.
-  [KeywordFilter <String>]: Free text field to search non-indexed properties of the audit log.
+  [KeywordFilter <String>]: Free text to match against the non-indexed content of each record: the workload-specific properties inside auditData, including its AppAccessContext object.
+The indexed common-schema properties, such as the operation name, aren't matched by keyword; use their own filters, such as operationFilters, for those.
   [ObjectIdFilters <String[]>]: For SharePoint and OneDrive for Business activity, the full path name of the file or folder accessed by the user.
 For Exchange admin audit logging, the name of the object that was modified by the cmdlet.
   [OperationFilters <String[]>]: The name of the user or admin activity.
@@ -473,27 +484,4 @@ It indicates that the 'user' who performed the activity was an application with 
 
 ## RELATED LINKS
 
-- [Update-MgBetaSecurityAuditLog](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/update-mgbetasecurityauditlog)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/update-mgbetasecurityauditlog)

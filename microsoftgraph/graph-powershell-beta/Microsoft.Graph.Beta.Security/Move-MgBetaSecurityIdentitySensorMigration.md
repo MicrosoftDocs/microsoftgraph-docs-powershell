@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Security-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/move-mgbetasecurityidentitysensormigration
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Security
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Move-MgBetaSecurityIdentitySensorMigration
 ---
@@ -25,6 +25,7 @@ Move-MgBetaSecurityIdentitySensorMigration [-ResponseHeadersVariable <string>]
  [-AdditionalProperties <hashtable>] [-SensorIds <string[]>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Migrate
@@ -35,6 +36,7 @@ Move-MgBetaSecurityIdentitySensorMigration
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -47,13 +49,20 @@ This cmdlet has the following aliases,
 Migrate the specified sensors to the unified security portal.
 This action initiates the migration process for one or more Microsoft Defender for Identity sensors.
 
-**Permissions**
+## EXAMPLES
 
-| Permission type | Permissions (from least to most privileged) |
-| --------------- | ------------------------------------------  |
-| Delegated (work or school account) | SecurityIdentitiesMigration.ReadWrite.All,  |
-| Delegated (personal Microsoft account) | Not supported |
-| Application | SecurityIdentitiesMigration.ReadWrite.All,  |
+### EXAMPLE 1
+
+Import-Module Microsoft.Graph.Beta.Security
+
+$params = @{
+	sensorIds = @(
+	"fdce0c43-15e8-e322-7656-aff297505af5"
+"a1b2c3d4-e5f6-7890-abcd-ef1234567890"
+)
+}
+
+Move-MgBetaSecurityIdentitySensorMigration -BodyParameter $params
 
 ## PARAMETERS
 
@@ -80,7 +89,7 @@ HelpMessage: ''
 
 ### -BodyParameter
 
-
+.
 To construct, see NOTES section for BODYPARAMETER properties and create a hash table.
 
 ```yaml
@@ -293,7 +302,7 @@ HelpMessage: ''
 
 ### -SensorIds
 
-
+.
 
 ```yaml
 Type: System.String[]
@@ -364,35 +373,12 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IPathsX2WxgdSecurityIdentitiesSensormigrationMicrosoftGraphSecurityMigratePostRequestbodyContentApplicationJsonSchema>`: .
+BODYPARAMETER <IPathsX2WxgdSecurityIdentitiesSensormigrationMicrosoftGraphSecurityMigratePostRequestbodyContentApplicationJsonSchema>: .
   [(Any) <Object>]: This indicates any property can be added to this object.
   [SensorIds <String[]>]:
 
 
 ## RELATED LINKS
 
-- [Move-MgBetaSecurityIdentitySensorMigration](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/move-mgbetasecurityidentitysensormigration)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/security-sensormigration-migrate?view=graph-rest-beta)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/move-mgbetasecurityidentitysensormigration)
+- [](https://learn.microsoft.com/graph/api/security-sensormigration-migrate?view=graph-rest-beta)

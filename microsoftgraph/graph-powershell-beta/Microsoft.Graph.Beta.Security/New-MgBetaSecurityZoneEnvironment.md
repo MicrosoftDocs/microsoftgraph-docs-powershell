@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Security-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecurityzoneenvironment
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Security
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgBetaSecurityZoneEnvironment
 ---
@@ -22,10 +22,10 @@ You can create up to 1,000 environments per zone.
 
 ```
 New-MgBetaSecurityZoneEnvironment -ZoneId <string> [-ResponseHeadersVariable <string>]
- [-AdditionalProperties <hashtable>] [-Id <string>] [-Kind <string>] [-Break]
+ [-AdditionalProperties <hashtable>] [-Id <string>] [-Kind <EnvironmentKind>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Create
@@ -35,7 +35,7 @@ New-MgBetaSecurityZoneEnvironment -ZoneId <string>
  -BodyParameter <IMicrosoftGraphSecurityEnvironment> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### CreateViaIdentityExpanded
@@ -43,9 +43,9 @@ New-MgBetaSecurityZoneEnvironment -ZoneId <string>
 ```
 New-MgBetaSecurityZoneEnvironment -InputObject <ISecurityIdentity>
  [-ResponseHeadersVariable <string>] [-AdditionalProperties <hashtable>] [-Id <string>]
- [-Kind <string>] [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
+ [-Kind <EnvironmentKind>] [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### CreateViaIdentity
@@ -55,7 +55,7 @@ New-MgBetaSecurityZoneEnvironment -InputObject <ISecurityIdentity>
  -BodyParameter <IMicrosoftGraphSecurityEnvironment> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -67,6 +67,19 @@ This cmdlet has the following aliases,
 
 Create an environment object to attach it to a zone.
 You can create up to 1,000 environments per zone.
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+Import-Module Microsoft.Graph.Beta.Security
+
+$params = @{
+	kind = "azureSubscription"
+	id = "/subscriptions/d34fd44c-ebfa-4a9c-bceb-9eeafe72ac15"
+}
+
+New-MgBetaSecurityZoneEnvironment -ZoneId $zoneId -BodyParameter $params
 
 ## PARAMETERS
 
@@ -99,7 +112,7 @@ HelpMessage: ''
 
 ### -BodyParameter
 
-environment
+Represents a single cloud environment onboarded for security posture management.
 To construct, see NOTES section for BODYPARAMETER properties and create a hash table.
 
 ```yaml
@@ -289,10 +302,10 @@ HelpMessage: ''
 
 ### -Kind
 
-environmentKind
+The kind of cloud environment onboarded to security posture management.
 
 ```yaml
-Type: System.String
+Type: Microsoft.Graph.Beta.PowerShell.Support.EnvironmentKind
 DefaultValue: ''
 SupportsWildcards: false
 Aliases: []
@@ -482,13 +495,13 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphSecurityEnvironment>`: environment
+BODYPARAMETER <IMicrosoftGraphSecurityEnvironment>: Represents a single cloud environment onboarded for security posture management.
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
-  [Kind <String>]: environmentKind
+  [Kind <EnvironmentKind?>]: The kind of cloud environment onboarded to security posture management.
 
-INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
+INPUTOBJECT <ISecurityIdentity>: Identity Parameter
   [ActivityId <String>]: The unique identifier of activity
   [AggregatedEnvironmentKind <String>]: The unique identifier of aggregatedEnvironment
   [AlertId <String>]: The unique identifier of alert
@@ -603,34 +616,12 @@ INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
   [VulnerabilityId <String>]: The unique identifier of vulnerability
   [WhoisHistoryRecordId <String>]: The unique identifier of whoisHistoryRecord
   [WhoisRecordId <String>]: The unique identifier of whoisRecord
+  [WorkbookId <String>]: The unique identifier of workbook
   [WorkspaceId <String>]: The unique identifier of workspace
   [ZoneId <String>]: The unique identifier of zone
 
 
 ## RELATED LINKS
 
-- [New-MgBetaSecurityZoneEnvironment](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecurityzoneenvironment)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/security-zone-post-environments?view=graph-rest-beta)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecurityzoneenvironment)
+- [](https://learn.microsoft.com/graph/api/security-zone-post-environments?view=graph-rest-beta)

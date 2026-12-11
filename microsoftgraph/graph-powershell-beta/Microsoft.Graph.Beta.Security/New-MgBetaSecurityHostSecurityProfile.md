@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Security-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecurityhostsecurityprofile
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Security
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgBetaSecurityHostSecurityProfile
 ---
@@ -30,6 +30,7 @@ New-MgBetaSecurityHostSecurityProfile [-ResponseHeadersVariable <string>]
  [-VendorInformation <IMicrosoftGraphSecurityVendorInformation>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Create
@@ -39,6 +40,7 @@ New-MgBetaSecurityHostSecurityProfile -BodyParameter <IMicrosoftGraphHostSecurit
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -49,6 +51,16 @@ This cmdlet has the following aliases,
 ## DESCRIPTION
 
 Create new navigation property to hostSecurityProfiles for security
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -75,7 +87,7 @@ HelpMessage: ''
 
 ### -AzureSubscriptionId
 
-
+.
 
 ```yaml
 Type: System.String
@@ -96,7 +108,7 @@ HelpMessage: ''
 
 ### -AzureTenantId
 
-
+.
 
 ```yaml
 Type: System.String
@@ -182,7 +194,7 @@ HelpMessage: ''
 
 ### -FirstSeenDateTime
 
-
+.
 
 ```yaml
 Type: System.DateTime
@@ -203,7 +215,7 @@ HelpMessage: ''
 
 ### -Fqdn
 
-
+.
 
 ```yaml
 Type: System.String
@@ -309,7 +321,7 @@ HelpMessage: ''
 
 ### -IsAzureAdJoined
 
-
+.
 
 ```yaml
 Type: System.Management.Automation.SwitchParameter
@@ -330,7 +342,7 @@ HelpMessage: ''
 
 ### -IsAzureAdRegistered
 
-
+.
 
 ```yaml
 Type: System.Management.Automation.SwitchParameter
@@ -351,7 +363,7 @@ HelpMessage: ''
 
 ### -IsHybridAzureDomainJoined
 
-
+.
 
 ```yaml
 Type: System.Management.Automation.SwitchParameter
@@ -372,7 +384,7 @@ HelpMessage: ''
 
 ### -LastSeenDateTime
 
-
+.
 
 ```yaml
 Type: System.DateTime
@@ -393,7 +405,7 @@ HelpMessage: ''
 
 ### -LogonUsers
 
-
+.
 To construct, see NOTES section for LOGONUSERS properties and create a hash table.
 
 ```yaml
@@ -415,7 +427,7 @@ HelpMessage: ''
 
 ### -NetBiosName
 
-
+.
 
 ```yaml
 Type: System.String
@@ -436,7 +448,7 @@ HelpMessage: ''
 
 ### -NetworkInterfaces
 
-
+.
 To construct, see NOTES section for NETWORKINTERFACES properties and create a hash table.
 
 ```yaml
@@ -458,7 +470,7 @@ HelpMessage: ''
 
 ### -OS
 
-
+.
 
 ```yaml
 Type: System.String
@@ -479,7 +491,7 @@ HelpMessage: ''
 
 ### -OSVersion
 
-
+.
 
 ```yaml
 Type: System.String
@@ -500,7 +512,7 @@ HelpMessage: ''
 
 ### -ParentHost
 
-
+.
 
 ```yaml
 Type: System.String
@@ -584,7 +596,7 @@ HelpMessage: ''
 
 ### -RelatedHostIds
 
-
+.
 
 ```yaml
 Type: System.String[]
@@ -627,7 +639,7 @@ HelpMessage: ''
 
 ### -RiskScore
 
-
+.
 
 ```yaml
 Type: System.String
@@ -648,7 +660,7 @@ HelpMessage: ''
 
 ### -Tags
 
-
+.
 
 ```yaml
 Type: System.String[]
@@ -741,7 +753,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphHostSecurityProfile>`: hostSecurityProfile
+BODYPARAMETER <IMicrosoftGraphHostSecurityProfile>: hostSecurityProfile
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -809,7 +821,7 @@ NETWORKINTERFACES <IMicrosoftGraphNetworkInterface[]>: .
   [LocalIPV6Address <String>]: Last local (link-local or site-local) IPv6 address associated with this NIC.
   [MacAddress <String>]: MAC address of the NIC on this host.
 
-VENDORINFORMATION `<IMicrosoftGraphSecurityVendorInformation>`: securityVendorInformation
+VENDORINFORMATION <IMicrosoftGraphSecurityVendorInformation>: securityVendorInformation
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Provider <String>]: Specific provider (product/service - not vendor company); for example, WindowsDefenderATP.
   [ProviderVersion <String>]: Version of the provider or subprovider, if it exists, that generated the alert.
@@ -821,27 +833,4 @@ Required
 
 ## RELATED LINKS
 
-- [New-MgBetaSecurityHostSecurityProfile](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecurityhostsecurityprofile)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecurityhostsecurityprofile)

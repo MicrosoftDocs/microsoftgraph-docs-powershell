@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Security-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/update-mgbetasecurityhostsecurityprofile
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Security
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaSecurityHostSecurityProfile
 ---
@@ -31,6 +31,7 @@ Update-MgBetaSecurityHostSecurityProfile -HostSecurityProfileId <string>
  [-VendorInformation <IMicrosoftGraphSecurityVendorInformation>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Update
@@ -40,7 +41,7 @@ Update-MgBetaSecurityHostSecurityProfile -HostSecurityProfileId <string>
  -BodyParameter <IMicrosoftGraphHostSecurityProfile> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### UpdateViaIdentityExpanded
@@ -57,6 +58,7 @@ Update-MgBetaSecurityHostSecurityProfile -InputObject <ISecurityIdentity>
  [-VendorInformation <IMicrosoftGraphSecurityVendorInformation>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### UpdateViaIdentity
@@ -66,7 +68,7 @@ Update-MgBetaSecurityHostSecurityProfile -InputObject <ISecurityIdentity>
  -BodyParameter <IMicrosoftGraphHostSecurityProfile> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -77,6 +79,16 @@ This cmdlet has the following aliases,
 ## DESCRIPTION
 
 Update the navigation property hostSecurityProfiles in security
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -109,7 +121,7 @@ HelpMessage: ''
 
 ### -AzureSubscriptionId
 
-
+.
 
 ```yaml
 Type: System.String
@@ -136,7 +148,7 @@ HelpMessage: ''
 
 ### -AzureTenantId
 
-
+.
 
 ```yaml
 Type: System.String
@@ -234,7 +246,7 @@ HelpMessage: ''
 
 ### -FirstSeenDateTime
 
-
+.
 
 ```yaml
 Type: System.DateTime
@@ -261,7 +273,7 @@ HelpMessage: ''
 
 ### -Fqdn
 
-
+.
 
 ```yaml
 Type: System.String
@@ -434,7 +446,7 @@ HelpMessage: ''
 
 ### -IsAzureAdJoined
 
-
+.
 
 ```yaml
 Type: System.Management.Automation.SwitchParameter
@@ -461,7 +473,7 @@ HelpMessage: ''
 
 ### -IsAzureAdRegistered
 
-
+.
 
 ```yaml
 Type: System.Management.Automation.SwitchParameter
@@ -488,7 +500,7 @@ HelpMessage: ''
 
 ### -IsHybridAzureDomainJoined
 
-
+.
 
 ```yaml
 Type: System.Management.Automation.SwitchParameter
@@ -515,7 +527,7 @@ HelpMessage: ''
 
 ### -LastSeenDateTime
 
-
+.
 
 ```yaml
 Type: System.DateTime
@@ -542,7 +554,7 @@ HelpMessage: ''
 
 ### -LogonUsers
 
-
+.
 To construct, see NOTES section for LOGONUSERS properties and create a hash table.
 
 ```yaml
@@ -570,7 +582,7 @@ HelpMessage: ''
 
 ### -NetBiosName
 
-
+.
 
 ```yaml
 Type: System.String
@@ -597,7 +609,7 @@ HelpMessage: ''
 
 ### -NetworkInterfaces
 
-
+.
 To construct, see NOTES section for NETWORKINTERFACES properties and create a hash table.
 
 ```yaml
@@ -625,7 +637,7 @@ HelpMessage: ''
 
 ### -OS
 
-
+.
 
 ```yaml
 Type: System.String
@@ -652,7 +664,7 @@ HelpMessage: ''
 
 ### -OSVersion
 
-
+.
 
 ```yaml
 Type: System.String
@@ -679,7 +691,7 @@ HelpMessage: ''
 
 ### -ParentHost
 
-
+.
 
 ```yaml
 Type: System.String
@@ -769,7 +781,7 @@ HelpMessage: ''
 
 ### -RelatedHostIds
 
-
+.
 
 ```yaml
 Type: System.String[]
@@ -818,7 +830,7 @@ HelpMessage: ''
 
 ### -RiskScore
 
-
+.
 
 ```yaml
 Type: System.String
@@ -845,7 +857,7 @@ HelpMessage: ''
 
 ### -Tags
 
-
+.
 
 ```yaml
 Type: System.String[]
@@ -954,7 +966,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphHostSecurityProfile>`: hostSecurityProfile
+BODYPARAMETER <IMicrosoftGraphHostSecurityProfile>: hostSecurityProfile
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -1001,7 +1013,7 @@ Required
     [Vendor <String>]: Name of the alert vendor (for example, Microsoft, Dell, FireEye).
 Required
 
-INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
+INPUTOBJECT <ISecurityIdentity>: Identity Parameter
   [ActivityId <String>]: The unique identifier of activity
   [AggregatedEnvironmentKind <String>]: The unique identifier of aggregatedEnvironment
   [AlertId <String>]: The unique identifier of alert
@@ -1116,6 +1128,7 @@ INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
   [VulnerabilityId <String>]: The unique identifier of vulnerability
   [WhoisHistoryRecordId <String>]: The unique identifier of whoisHistoryRecord
   [WhoisRecordId <String>]: The unique identifier of whoisRecord
+  [WorkbookId <String>]: The unique identifier of workbook
   [WorkspaceId <String>]: The unique identifier of workspace
   [ZoneId <String>]: The unique identifier of zone
 
@@ -1140,7 +1153,7 @@ NETWORKINTERFACES <IMicrosoftGraphNetworkInterface[]>: .
   [LocalIPV6Address <String>]: Last local (link-local or site-local) IPv6 address associated with this NIC.
   [MacAddress <String>]: MAC address of the NIC on this host.
 
-VENDORINFORMATION `<IMicrosoftGraphSecurityVendorInformation>`: securityVendorInformation
+VENDORINFORMATION <IMicrosoftGraphSecurityVendorInformation>: securityVendorInformation
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Provider <String>]: Specific provider (product/service - not vendor company); for example, WindowsDefenderATP.
   [ProviderVersion <String>]: Version of the provider or subprovider, if it exists, that generated the alert.
@@ -1152,27 +1165,4 @@ Required
 
 ## RELATED LINKS
 
-- [Update-MgBetaSecurityHostSecurityProfile](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/update-mgbetasecurityhostsecurityprofile)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/update-mgbetasecurityhostsecurityprofile)

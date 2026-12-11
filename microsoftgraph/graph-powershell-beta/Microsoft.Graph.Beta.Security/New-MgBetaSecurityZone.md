@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Security-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecurityzone
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Security
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgBetaSecurityZone
 ---
@@ -28,6 +28,7 @@ New-MgBetaSecurityZone [-ResponseHeadersVariable <string>] [-AdditionalPropertie
  [-Modified <IMicrosoftGraphSecurityAuditInfo>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Create
@@ -37,6 +38,7 @@ New-MgBetaSecurityZone -BodyParameter <IMicrosoftGraphSecurityZone>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -48,6 +50,37 @@ This cmdlet has the following aliases,
 
 Create a new zone object.
 You can create up to 1,000 zones per tenant.
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+Import-Module Microsoft.Graph.Beta.Security
+
+$params = @{
+	displayName = "Production Zone"
+	description = "Zone for production environments"
+	environments = @(
+		@{
+			kind = "awsAccount"
+			id = "181994123251"
+		}
+		@{
+			kind = "awsAccount"
+			id = "326438728454"
+		}
+		@{
+			kind = "azureSubscription"
+			id = "/subscriptions/02687862-a843-4846-81f0-efe9ef244daa"
+		}
+		@{
+			kind = "gcpProject"
+			id = "69483221284"
+		}
+	)
+}
+
+New-MgBetaSecurityZone -BodyParameter $params
 
 ## PARAMETERS
 
@@ -99,7 +132,7 @@ HelpMessage: ''
 
 ### -BodyParameter
 
-zone
+A security zone grouping cloud environments under a common posture boundary.
 To construct, see NOTES section for BODYPARAMETER properties and create a hash table.
 
 ```yaml
@@ -164,7 +197,7 @@ HelpMessage: ''
 
 ### -Created
 
-auditInfo
+Captures who performed an action and when.
 To construct, see NOTES section for CREATED properties and create a hash table.
 
 ```yaml
@@ -342,7 +375,7 @@ HelpMessage: ''
 
 ### -Modified
 
-auditInfo
+Captures who performed an action and when.
 To construct, see NOTES section for MODIFIED properties and create a hash table.
 
 ```yaml
@@ -506,7 +539,7 @@ For example, $filter=aggregations/any(a: a/kind eq 'azureSubscription').
   [Count <Int32?>]: Number of environments of this type.
   [Kind <String>]: Environment type.
 
-BODYPARAMETER `<IMicrosoftGraphSecurityZone>`: zone
+BODYPARAMETER <IMicrosoftGraphSecurityZone>: A security zone grouping cloud environments under a common posture boundary.
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -516,7 +549,7 @@ Supports $filter (eq) on the kind property.
 For example, $filter=aggregations/any(a: a/kind eq 'azureSubscription').
     [Count <Int32?>]: Number of environments of this type.
     [Kind <String>]: Environment type.
-  [Created <IMicrosoftGraphSecurityAuditInfo>]: auditInfo
+  [Created <IMicrosoftGraphSecurityAuditInfo>]: Captures who performed an action and when.
     [(Any) <Object>]: This indicates any property can be added to this object.
     [By <String>]: Display name of the user or application that performed the action.
     [DateTime <DateTime?>]: Timestamp of the action.
@@ -534,10 +567,10 @@ For example, $filter=displayName eq 'Production Zone' or $orderby=displayName as
 Supports $expand.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [Kind <String>]: environmentKind
-  [Modified <IMicrosoftGraphSecurityAuditInfo>]: auditInfo
+    [Kind <EnvironmentKind?>]: The kind of cloud environment onboarded to security posture management.
+  [Modified <IMicrosoftGraphSecurityAuditInfo>]: Captures who performed an action and when.
 
-CREATED `<IMicrosoftGraphSecurityAuditInfo>`: auditInfo
+CREATED <IMicrosoftGraphSecurityAuditInfo>: Captures who performed an action and when.
   [(Any) <Object>]: This indicates any property can be added to this object.
   [By <String>]: Display name of the user or application that performed the action.
   [DateTime <DateTime?>]: Timestamp of the action.
@@ -548,9 +581,9 @@ ENVIRONMENTS <IMicrosoftGraphSecurityEnvironment[]>: Collection of attached envi
 Supports $expand.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
-  [Kind <String>]: environmentKind
+  [Kind <EnvironmentKind?>]: The kind of cloud environment onboarded to security posture management.
 
-MODIFIED `<IMicrosoftGraphSecurityAuditInfo>`: auditInfo
+MODIFIED <IMicrosoftGraphSecurityAuditInfo>: Captures who performed an action and when.
   [(Any) <Object>]: This indicates any property can be added to this object.
   [By <String>]: Display name of the user or application that performed the action.
   [DateTime <DateTime?>]: Timestamp of the action.
@@ -560,28 +593,5 @@ For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
 
 ## RELATED LINKS
 
-- [New-MgBetaSecurityZone](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecurityzone)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/security-security-post-zones?view=graph-rest-beta)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecurityzone)
+- [](https://learn.microsoft.com/graph/api/security-security-post-zones?view=graph-rest-beta)
