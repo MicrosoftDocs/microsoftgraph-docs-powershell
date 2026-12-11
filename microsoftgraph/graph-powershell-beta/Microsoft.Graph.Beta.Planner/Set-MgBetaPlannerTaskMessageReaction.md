@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Planner-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/set-mgbetaplannertaskmessagereaction
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Planner
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Set-MgBetaPlannerTaskMessageReaction
 ---
@@ -25,6 +25,7 @@ Set-MgBetaPlannerTaskMessageReaction -PlannerTaskChatMessageId <string> -Planner
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Set
@@ -35,6 +36,7 @@ Set-MgBetaPlannerTaskMessageReaction -PlannerTaskChatMessageId <string> -Planner
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### SetViaIdentityExpanded
@@ -45,6 +47,7 @@ Set-MgBetaPlannerTaskMessageReaction -InputObject <IPlannerIdentity>
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### SetViaIdentity
@@ -55,6 +58,7 @@ Set-MgBetaPlannerTaskMessageReaction -InputObject <IPlannerIdentity>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -67,9 +71,8 @@ This cmdlet has the following aliases,
 Set a reaction to a plannerTaskChatMessage for the current user.
 
 ## EXAMPLES
-### Example 1: Code snippet
 
-```powershell
+### EXAMPLE 1
 
 Import-Module Microsoft.Graph.Beta.Planner
 
@@ -78,10 +81,6 @@ $params = @{
 }
 
 Set-MgBetaPlannerTaskMessageReaction -PlannerTaskId $plannerTaskId -PlannerTaskChatMessageId $plannerTaskChatMessageId -BodyParameter $params
-
-```
-This example shows how to use the Set-MgBetaPlannerTaskMessageReaction Cmdlet.
-
 
 ## PARAMETERS
 
@@ -114,7 +113,7 @@ HelpMessage: ''
 
 ### -BodyParameter
 
-
+.
 To construct, see NOTES section for BODYPARAMETER properties and create a hash table.
 
 ```yaml
@@ -414,7 +413,7 @@ HelpMessage: ''
 
 ### -ReactionType
 
-
+.
 
 ```yaml
 Type: System.String
@@ -517,13 +516,24 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IPathsZqcqtxPlannerTasksPlannertaskIdMessagesPlannertaskchatmessageIdMicrosoftGraphSetreactionPostRequestbodyContentApplicationJsonSchema>`: .
+BODYPARAMETER <IPathsZqcqtxPlannerTasksPlannertaskIdMessagesPlannertaskchatmessageIdMicrosoftGraphSetreactionPostRequestbodyContentApplicationJsonSchema>: .
   [(Any) <Object>]: This indicates any property can be added to this object.
   [ReactionType <String>]: 
 
-INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
+INPUTOBJECT <IPlannerIdentity>: Identity Parameter
+  [BucketId <String>]: The unique identifier of bucket
+  [ChecklistItemV4Id <String>]: The unique identifier of checklistItemV4
+  [ContentLinkId <String>]: The unique identifier of contentLink
+  [CustomFieldDefinitionId <String>]: The unique identifier of customFieldDefinition
+  [CustomFieldValueId <String>]: The unique identifier of customFieldValue
+  [DependencyId <String>]: The unique identifier of dependency
+  [GoalId <String>]: The unique identifier of goal
   [GroupId <String>]: The unique identifier of group
+  [HistoryItemId <String>]: The unique identifier of historyItem
+  [PlanContextLinkId <String>]: The unique identifier of planContextLink
+  [PlanId <String>]: The unique identifier of plan
   [PlannerBucketId <String>]: The unique identifier of plannerBucket
+  [PlannerChatMessageId <String>]: The unique identifier of plannerChatMessage
   [PlannerDeltaId <String>]: The unique identifier of plannerDelta
   [PlannerGoalId <String>]: The unique identifier of plannerGoal
   [PlannerHistoryItemId <String>]: The unique identifier of plannerHistoryItem
@@ -532,32 +542,12 @@ INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
   [PlannerRosterMemberId <String>]: The unique identifier of plannerRosterMember
   [PlannerTaskChatMessageId <String>]: The unique identifier of plannerTaskChatMessage
   [PlannerTaskId <String>]: The unique identifier of plannerTask
+  [TaskId <String>]: The unique identifier of task
+  [UserAssignmentId <String>]: The unique identifier of userAssignment
   [UserId <String>]: The unique identifier of user
 
 
 ## RELATED LINKS
 
-- [Set-MgBetaPlannerTaskMessageReaction](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/set-mgbetaplannertaskmessagereaction)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/plannertaskchatmessage-setreaction?view=graph-rest-beta)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/set-mgbetaplannertaskmessagereaction)
+- [](https://learn.microsoft.com/graph/api/plannertaskchatmessage-setreaction?view=graph-rest-beta)

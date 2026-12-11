@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Planner-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/new-mgbetaplannertaskmessage
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Planner
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgBetaPlannerTaskMessage
 ---
@@ -27,7 +27,7 @@ New-MgBetaPlannerTaskMessage -PlannerTaskId <string> [-ResponseHeadersVariable <
  [-ParentEntityId <string>] [-Reactions <IMicrosoftGraphPlannerTaskChatReaction[]>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Create
@@ -37,7 +37,7 @@ New-MgBetaPlannerTaskMessage -PlannerTaskId <string>
  -BodyParameter <IMicrosoftGraphPlannerTaskChatMessage> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### CreateViaIdentityExpanded
@@ -50,7 +50,7 @@ New-MgBetaPlannerTaskMessage -InputObject <IPlannerIdentity> [-ResponseHeadersVa
  [-ParentEntityId <string>] [-Reactions <IMicrosoftGraphPlannerTaskChatReaction[]>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### CreateViaIdentity
@@ -60,7 +60,7 @@ New-MgBetaPlannerTaskMessage -InputObject <IPlannerIdentity>
  -BodyParameter <IMicrosoftGraphPlannerTaskChatMessage> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -73,9 +73,8 @@ This cmdlet has the following aliases,
 Create a new plannerTaskChatMessage on a plannerTask.
 
 ## EXAMPLES
-### Example 1: Create a message
 
-```powershell
+### EXAMPLE 1
 
 Import-Module Microsoft.Graph.Beta.Planner
 
@@ -85,12 +84,7 @@ $params = @{
 
 New-MgBetaPlannerTaskMessage -PlannerTaskId $plannerTaskId -BodyParameter $params
 
-```
-This example will create a message
-
-### Example 2: Create a message with mentions
-
-```powershell
+### EXAMPLE 2
 
 Import-Module Microsoft.Graph.Beta.Planner
 
@@ -106,10 +100,6 @@ $params = @{
 }
 
 New-MgBetaPlannerTaskMessage -PlannerTaskId $plannerTaskId -BodyParameter $params
-
-```
-This example will create a message with mentions
-
 
 ## PARAMETERS
 
@@ -298,7 +288,7 @@ HelpMessage: ''
 
 ### -DeletedDateTime
 
-
+.
 
 ```yaml
 Type: System.DateTime
@@ -325,7 +315,7 @@ HelpMessage: ''
 
 ### -EditedDateTime
 
-
+.
 
 ```yaml
 Type: System.DateTime
@@ -747,7 +737,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphPlannerTaskChatMessage>`: plannerTaskChatMessage
+BODYPARAMETER <IMicrosoftGraphPlannerTaskChatMessage>: plannerTaskChatMessage
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -783,7 +773,7 @@ The timestamp type represents date and time information using ISO 8601 format an
 For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
     [ReactionType <String>]: The type of reaction, such as like, heart, or emoji characters.
 
-CREATEDBY `<IMicrosoftGraphIdentitySet>`: identitySet
+CREATEDBY <IMicrosoftGraphIdentitySet>: identitySet
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Application <IMicrosoftGraphIdentity>]: identity
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -795,9 +785,20 @@ For example, in the access reviews decisions API, this property might record the
   [Device <IMicrosoftGraphIdentity>]: identity
   [User <IMicrosoftGraphIdentity>]: identity
 
-INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
+INPUTOBJECT <IPlannerIdentity>: Identity Parameter
+  [BucketId <String>]: The unique identifier of bucket
+  [ChecklistItemV4Id <String>]: The unique identifier of checklistItemV4
+  [ContentLinkId <String>]: The unique identifier of contentLink
+  [CustomFieldDefinitionId <String>]: The unique identifier of customFieldDefinition
+  [CustomFieldValueId <String>]: The unique identifier of customFieldValue
+  [DependencyId <String>]: The unique identifier of dependency
+  [GoalId <String>]: The unique identifier of goal
   [GroupId <String>]: The unique identifier of group
+  [HistoryItemId <String>]: The unique identifier of historyItem
+  [PlanContextLinkId <String>]: The unique identifier of planContextLink
+  [PlanId <String>]: The unique identifier of plan
   [PlannerBucketId <String>]: The unique identifier of plannerBucket
+  [PlannerChatMessageId <String>]: The unique identifier of plannerChatMessage
   [PlannerDeltaId <String>]: The unique identifier of plannerDelta
   [PlannerGoalId <String>]: The unique identifier of plannerGoal
   [PlannerHistoryItemId <String>]: The unique identifier of plannerHistoryItem
@@ -806,6 +807,8 @@ INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
   [PlannerRosterMemberId <String>]: The unique identifier of plannerRosterMember
   [PlannerTaskChatMessageId <String>]: The unique identifier of plannerTaskChatMessage
   [PlannerTaskId <String>]: The unique identifier of plannerTask
+  [TaskId <String>]: The unique identifier of task
+  [UserAssignmentId <String>]: The unique identifier of userAssignment
   [UserId <String>]: The unique identifier of user
 
 MENTIONS <IMicrosoftGraphPlannerTaskChatMention[]>: The list of mentions in the message.
@@ -834,27 +837,5 @@ For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
 
 ## RELATED LINKS
 
-- [New-MgBetaPlannerTaskMessage](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/new-mgbetaplannertaskmessage)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/plannertask-post-messages?view=graph-rest-beta)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/new-mgbetaplannertaskmessage)
+- [](https://learn.microsoft.com/graph/api/plannertask-post-messages?view=graph-rest-beta)
