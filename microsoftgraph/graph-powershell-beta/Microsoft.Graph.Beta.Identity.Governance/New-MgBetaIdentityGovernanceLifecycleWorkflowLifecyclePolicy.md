@@ -56,16 +56,6 @@ This cmdlet has the following aliases,
 Create a new lifecyclePolicy object in the lifecycle workflows container.
 A policy is created for a specific subject type and takes effect according to its priority order.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -989,6 +979,7 @@ Read-only.
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/new-mgbetaidentitygovernancelifecycleworkflowlifecyclepolicy)
 - [](https://learn.microsoft.com/graph/api/identitygovernance-lifecycleworkflowscontainer-post-lifecyclepolicies?view=graph-rest-beta)
+
 
 
 
