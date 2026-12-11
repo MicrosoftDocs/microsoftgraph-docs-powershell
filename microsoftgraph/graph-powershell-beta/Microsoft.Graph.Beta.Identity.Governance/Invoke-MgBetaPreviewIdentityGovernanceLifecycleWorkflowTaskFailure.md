@@ -50,20 +50,6 @@ Validate the tasks configured in a workflow to check for configuration errors.
 This action identifies any tasks that would fail during execution, allowing you to fix issues before running the workflow.
 Returns an empty collection if no task failures are detected.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Beta.Identity.Governance
-
-Invoke-MgBetaPreviewIdentityGovernanceLifecycleWorkflowTaskFailure -WorkflowId $workflowId
-
-### EXAMPLE 2
-
-Import-Module Microsoft.Graph.Beta.Identity.Governance
-
-Invoke-MgBetaPreviewIdentityGovernanceLifecycleWorkflowTaskFailure -WorkflowId $workflowId
-
 ## PARAMETERS
 
 ### -Break
@@ -475,6 +461,7 @@ INPUTOBJECT `<IIdentityGovernanceIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/invoke-mgbetapreviewidentitygovernancelifecycleworkflowtaskfailure)
 - [](https://learn.microsoft.com/graph/api/identitygovernance-workflow-previewtaskfailures?view=graph-rest-beta)
+
 
 
 
