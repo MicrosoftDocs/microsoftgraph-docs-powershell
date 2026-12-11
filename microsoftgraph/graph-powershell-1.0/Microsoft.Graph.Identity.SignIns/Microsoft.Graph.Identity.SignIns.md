@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Identity.SignIns
-Module Guid: dea788ee-e0c2-4af7-bac0-cb1bdae43f68
+Module Guid: 3f80ed66-bd5b-4dd1-9288-00d641410291
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.identity.signins/?view=graph-powershell-1.0
 Help Version: 1.0.0.0
 Locale: en-US
@@ -437,6 +437,12 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Get-MgUserAuthenticationPlatformCredentialMethodDevice](Get-MgUserAuthenticationPlatformCredentialMethodDevice.md)
 
+### [Get-MgUserAuthenticationResourceAccountKeyAuthenticationMethod](Get-MgUserAuthenticationResourceAccountKeyAuthenticationMethod.md)
+
+### [Get-MgUserAuthenticationResourceAccountKeyAuthenticationMethodCount](Get-MgUserAuthenticationResourceAccountKeyAuthenticationMethodCount.md)
+
+### [Get-MgUserAuthenticationResourceAccountKeyAuthenticationMethodDevice](Get-MgUserAuthenticationResourceAccountKeyAuthenticationMethodDevice.md)
+
 ### [Get-MgUserAuthenticationSoftwareOathMethod](Get-MgUserAuthenticationSoftwareOathMethod.md)
 
 ### [Get-MgUserAuthenticationSoftwareOathMethodCount](Get-MgUserAuthenticationSoftwareOathMethodCount.md)
@@ -782,6 +788,8 @@ Microsoft Graph PowerShell Cmdlets
 ### [Remove-MgUserAuthenticationPhoneMethod](Remove-MgUserAuthenticationPhoneMethod.md)
 
 ### [Remove-MgUserAuthenticationPlatformCredentialMethod](Remove-MgUserAuthenticationPlatformCredentialMethod.md)
+
+### [Remove-MgUserAuthenticationResourceAccountKeyAuthenticationMethod](Remove-MgUserAuthenticationResourceAccountKeyAuthenticationMethod.md)
 
 ### [Remove-MgUserAuthenticationSoftwareOathMethod](Remove-MgUserAuthenticationSoftwareOathMethod.md)
 
