@@ -330,7 +330,7 @@ HelpMessage: ''
 
 ### -DriveProtectionUnitsBulkAdditionJobs
 
-.
+
 To construct, see NOTES section for DRIVEPROTECTIONUNITSBULKADDITIONJOBS properties and create a hash table.
 
 ```yaml
@@ -477,7 +477,7 @@ HelpMessage: ''
 
 ### -IsEnabled
 
-.
+
 
 ```yaml
 Type: System.Management.Automation.SwitchParameter
