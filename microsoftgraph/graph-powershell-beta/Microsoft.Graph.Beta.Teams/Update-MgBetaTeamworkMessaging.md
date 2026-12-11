@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Teams-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/update-mgbetateamworkmessaging
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Teams
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaTeamworkMessaging
 ---
@@ -24,7 +24,7 @@ Update-MgBetaTeamworkMessaging [-ResponseHeadersVariable <string>]
  [-AdditionalProperties <hashtable>] [-CustomEmojis <IMicrosoftGraphTeamworkCustomEmoji[]>]
  [-Id <string>] [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Update
@@ -34,6 +34,7 @@ Update-MgBetaTeamworkMessaging -BodyParameter <IMicrosoftGraphTeamworkMessaging>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -382,6 +383,8 @@ BODYPARAMETER `<IMicrosoftGraphTeamworkMessaging>`: teamworkMessaging
   [Id <String>]: The unique identifier for an entity.
 Read-only.
   [CustomEmojis <IMicrosoftGraphTeamworkCustomEmoji[]>]: The collection of custom emojis available in organization messaging.
+    [Id <String>]: The unique identifier for an entity.
+Read-only.
     [ContentBytes <String>]: The base64-encoded image content of the emoji.
 Supported formats include PNG and GIF.
     [CreatedBy <IMicrosoftGraphCustomEmojiFromIdentitySet>]: customEmojiFromIdentitySet
@@ -403,6 +406,8 @@ Key.
 Must be unique and must not conflict with existing emoji names.
 
 CUSTOMEMOJIS <IMicrosoftGraphTeamworkCustomEmoji[]>: The collection of custom emojis available in organization messaging.
+  [Id <String>]: The unique identifier for an entity.
+Read-only.
   [ContentBytes <String>]: The base64-encoded image content of the emoji.
 Supported formats include PNG and GIF.
   [CreatedBy <IMicrosoftGraphCustomEmojiFromIdentitySet>]: customEmojiFromIdentitySet

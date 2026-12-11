@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Beta.Teams
-Module Guid: 3ac330de-4ce9-4e72-a7e6-d5d8969afbe6
+Module Guid: 83e2c93c-d877-4d46-a490-3769c19fb0a7
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.beta.teams/?view=graph-powershell-beta
 Help Version: 1.0.0.0
 Locale: en-US
@@ -353,6 +353,8 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Get-MgBetaGroupTeamChannelPlannerPlanUsageRights](Get-MgBetaGroupTeamChannelPlannerPlanUsageRights.md)
 
+### [Get-MgBetaGroupTeamChannelPlannerPlanV2](Get-MgBetaGroupTeamChannelPlannerPlanV2.md)
+
 ### [Get-MgBetaGroupTeamChannelRetainedMessage](Get-MgBetaGroupTeamChannelRetainedMessage.md)
 
 ### [Get-MgBetaGroupTeamChannelSharedWithTeam](Get-MgBetaGroupTeamChannelSharedWithTeam.md)
@@ -518,6 +520,8 @@ Microsoft Graph PowerShell Cmdlets
 ### [Get-MgBetaGroupTeamPrimaryChannelPlannerPlanTaskProgressTaskBoardFormat](Get-MgBetaGroupTeamPrimaryChannelPlannerPlanTaskProgressTaskBoardFormat.md)
 
 ### [Get-MgBetaGroupTeamPrimaryChannelPlannerPlanUsageRights](Get-MgBetaGroupTeamPrimaryChannelPlannerPlanUsageRights.md)
+
+### [Get-MgBetaGroupTeamPrimaryChannelPlannerPlanV2](Get-MgBetaGroupTeamPrimaryChannelPlannerPlanV2.md)
 
 ### [Get-MgBetaGroupTeamPrimaryChannelSharedWithTeam](Get-MgBetaGroupTeamPrimaryChannelSharedWithTeam.md)
 
@@ -705,6 +709,8 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Get-MgBetaTeamChannelPlannerPlanUsageRights](Get-MgBetaTeamChannelPlannerPlanUsageRights.md)
 
+### [Get-MgBetaTeamChannelPlannerPlanV2](Get-MgBetaTeamChannelPlannerPlanV2.md)
+
 ### [Get-MgBetaTeamChannelRetainedMessage](Get-MgBetaTeamChannelRetainedMessage.md)
 
 ### [Get-MgBetaTeamChannelSharedWithTeam](Get-MgBetaTeamChannelSharedWithTeam.md)
@@ -872,6 +878,8 @@ Microsoft Graph PowerShell Cmdlets
 ### [Get-MgBetaTeamPrimaryChannelPlannerPlanTaskProgressTaskBoardFormat](Get-MgBetaTeamPrimaryChannelPlannerPlanTaskProgressTaskBoardFormat.md)
 
 ### [Get-MgBetaTeamPrimaryChannelPlannerPlanUsageRights](Get-MgBetaTeamPrimaryChannelPlannerPlanUsageRights.md)
+
+### [Get-MgBetaTeamPrimaryChannelPlannerPlanV2](Get-MgBetaTeamPrimaryChannelPlannerPlanV2.md)
 
 ### [Get-MgBetaTeamPrimaryChannelSharedWithTeam](Get-MgBetaTeamPrimaryChannelSharedWithTeam.md)
 
@@ -1069,6 +1077,8 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Get-MgBetaTeamworkDeletedTeamChannelPlannerPlanUsageRights](Get-MgBetaTeamworkDeletedTeamChannelPlannerPlanUsageRights.md)
 
+### [Get-MgBetaTeamworkDeletedTeamChannelPlannerPlanV2](Get-MgBetaTeamworkDeletedTeamChannelPlannerPlanV2.md)
+
 ### [Get-MgBetaTeamworkDeletedTeamChannelRetainedMessage](Get-MgBetaTeamworkDeletedTeamChannelRetainedMessage.md)
 
 ### [Get-MgBetaTeamworkDeletedTeamChannelSharedWithTeam](Get-MgBetaTeamworkDeletedTeamChannelSharedWithTeam.md)
@@ -1105,6 +1115,8 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Get-MgBetaTeamworkMessagingCustomEmoji](Get-MgBetaTeamworkMessagingCustomEmoji.md)
 
+### [Get-MgBetaTeamworkMessagingCustomEmojiByDisplayName](Get-MgBetaTeamworkMessagingCustomEmojiByDisplayName.md)
+
 ### [Get-MgBetaTeamworkMessagingCustomEmojiCount](Get-MgBetaTeamworkMessagingCustomEmojiCount.md)
 
 ### [Get-MgBetaTeamworkTeamAppSetting](Get-MgBetaTeamworkTeamAppSetting.md)
@@ -1116,6 +1128,10 @@ Microsoft Graph PowerShell Cmdlets
 ### [Get-MgBetaTeamworkTeamTemplateDefinition](Get-MgBetaTeamworkTeamTemplateDefinition.md)
 
 ### [Get-MgBetaTeamworkTeamTemplateDefinitionCount](Get-MgBetaTeamworkTeamTemplateDefinitionCount.md)
+
+### [Get-MgBetaTeamworkTeamTemplateDefinitionTeamDefinitionChannelPlannerPlanV2](Get-MgBetaTeamworkTeamTemplateDefinitionTeamDefinitionChannelPlannerPlanV2.md)
+
+### [Get-MgBetaTeamworkTeamTemplateDefinitionTeamDefinitionPrimaryChannelPlannerPlanV2](Get-MgBetaTeamworkTeamTemplateDefinitionTeamDefinitionPrimaryChannelPlannerPlanV2.md)
 
 ### [Get-MgBetaTeamworkWorkforceIntegration](Get-MgBetaTeamworkWorkforceIntegration.md)
 
@@ -1262,6 +1278,16 @@ Microsoft Graph PowerShell Cmdlets
 ### [Invoke-MgBetaClockTeamScheduleTimeCardOut](Invoke-MgBetaClockTeamScheduleTimeCardOut.md)
 
 ### [Invoke-MgBetaDetermineTeamworkIfInteractionIsAllowed](Invoke-MgBetaDetermineTeamworkIfInteractionIsAllowed.md)
+
+### [Invoke-MgBetaExtendGroupTeamChannelPlannerPlanExpiry](Invoke-MgBetaExtendGroupTeamChannelPlannerPlanExpiry.md)
+
+### [Invoke-MgBetaExtendGroupTeamPrimaryChannelPlannerPlanExpiry](Invoke-MgBetaExtendGroupTeamPrimaryChannelPlannerPlanExpiry.md)
+
+### [Invoke-MgBetaExtendTeamChannelPlannerPlanExpiry](Invoke-MgBetaExtendTeamChannelPlannerPlanExpiry.md)
+
+### [Invoke-MgBetaExtendTeamPrimaryChannelPlannerPlanExpiry](Invoke-MgBetaExtendTeamPrimaryChannelPlannerPlanExpiry.md)
+
+### [Invoke-MgBetaExtendTeamworkDeletedTeamChannelPlannerPlanExpiry](Invoke-MgBetaExtendTeamworkDeletedTeamChannelPlannerPlanExpiry.md)
 
 ### [Invoke-MgBetaForwardChatMessageReplyToChat](Invoke-MgBetaForwardChatMessageReplyToChat.md)
 
@@ -2205,6 +2231,8 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Remove-MgBetaTeamworkMessagingCustomEmoji](Remove-MgBetaTeamworkMessagingCustomEmoji.md)
 
+### [Remove-MgBetaTeamworkMessagingCustomEmojiByDisplayName](Remove-MgBetaTeamworkMessagingCustomEmojiByDisplayName.md)
+
 ### [Remove-MgBetaTeamworkTeamAppSetting](Remove-MgBetaTeamworkTeamAppSetting.md)
 
 ### [Remove-MgBetaTeamworkTeamTemplate](Remove-MgBetaTeamworkTeamTemplate.md)
@@ -2864,6 +2892,8 @@ Microsoft Graph PowerShell Cmdlets
 ### [Update-MgBetaTeamworkMessaging](Update-MgBetaTeamworkMessaging.md)
 
 ### [Update-MgBetaTeamworkMessagingCustomEmoji](Update-MgBetaTeamworkMessagingCustomEmoji.md)
+
+### [Update-MgBetaTeamworkMessagingCustomEmojiByDisplayName](Update-MgBetaTeamworkMessagingCustomEmojiByDisplayName.md)
 
 ### [Update-MgBetaTeamworkTeamAppSetting](Update-MgBetaTeamworkTeamAppSetting.md)
 
