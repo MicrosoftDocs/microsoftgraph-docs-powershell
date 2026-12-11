@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Reports-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/update-mgbetareportcorrelationidentity
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Reports
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaReportCorrelationIdentity
 ---
@@ -28,6 +28,7 @@ Update-MgBetaReportCorrelationIdentity -CorrelatedIdentityId <string>
  [-TargetIdentity <IMicrosoftGraphIdentityInfo>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Update
@@ -38,6 +39,7 @@ Update-MgBetaReportCorrelationIdentity -CorrelatedIdentityId <string>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### UpdateViaIdentityExpanded
@@ -50,6 +52,7 @@ Update-MgBetaReportCorrelationIdentity -InputObject <IReportsIdentity>
  [-TargetIdentity <IMicrosoftGraphIdentityInfo>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### UpdateViaIdentity
@@ -59,7 +62,7 @@ Update-MgBetaReportCorrelationIdentity -InputObject <IReportsIdentity>
  -BodyParameter <IMicrosoftGraphCorrelatedIdentity> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -70,6 +73,16 @@ This cmdlet has the following aliases,
 ## DESCRIPTION
 
 Update the navigation property identities in reports
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -626,7 +639,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphCorrelatedIdentity>`: correlatedIdentity
+BODYPARAMETER <IMicrosoftGraphCorrelatedIdentity>: correlatedIdentity
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -651,12 +664,12 @@ Possible values include: uncorrelated, correlatedNotAssigned, correlatedAssigned
  Supports $filter (eq), $count.
   [TargetIdentity <IMicrosoftGraphIdentityInfo>]: identityInfo
 
-ERROR `<IMicrosoftGraphCorrelationError>`: correlationError
+ERROR <IMicrosoftGraphCorrelationError>: correlationError
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Code <String>]: The error code indicating why the correlation failed.
   [Message <String>]: A human-readable description of the error.
 
-INPUTOBJECT `<IReportsIdentity>`: Identity Parameter
+INPUTOBJECT <IReportsIdentity>: Identity Parameter
   [ActiveUsersMetricId <String>]: The unique identifier of activeUsersMetric
   [AggregationWindow <String>]: Usage: aggregationWindow='{aggregationWindow}'
   [AlertConfigurationId <String>]: The unique identifier of alertConfiguration
@@ -720,7 +733,7 @@ INPUTOBJECT `<IReportsIdentity>`: Identity Parameter
   [UserRequestsMetricId <String>]: The unique identifier of userRequestsMetric
   [UserSignUpMetricId <String>]: The unique identifier of userSignUpMetric
 
-SOURCEIDENTITY `<IMicrosoftGraphIdentityInfo>`: identityInfo
+SOURCEIDENTITY <IMicrosoftGraphIdentityInfo>: identityInfo
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Anchor <IMicrosoftGraphAttributeInfo>]: attributeInfo
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -731,7 +744,7 @@ SOURCEIDENTITY `<IMicrosoftGraphIdentityInfo>`: identityInfo
   [IdentityType <String>]: The type of identity, such as user.
   [MatchingProperty <IMicrosoftGraphAttributeInfo>]: attributeInfo
 
-TARGETIDENTITY `<IMicrosoftGraphIdentityInfo>`: identityInfo
+TARGETIDENTITY <IMicrosoftGraphIdentityInfo>: identityInfo
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Anchor <IMicrosoftGraphAttributeInfo>]: attributeInfo
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -745,27 +758,4 @@ TARGETIDENTITY `<IMicrosoftGraphIdentityInfo>`: identityInfo
 
 ## RELATED LINKS
 
-- [Update-MgBetaReportCorrelationIdentity](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/update-mgbetareportcorrelationidentity)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/update-mgbetareportcorrelationidentity)

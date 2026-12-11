@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Reports-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/enable-mgbetaadminreportsettingsharepointapiusagereport
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Reports
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Enable-MgBetaAdminReportSettingSharePointApiUsageReport
 ---
@@ -25,6 +25,7 @@ Enable-MgBetaAdminReportSettingSharePointApiUsageReport [-ResponseHeadersVariabl
  [-AdditionalProperties <hashtable>] [-Metric <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Enable
@@ -35,6 +36,7 @@ Enable-MgBetaAdminReportSettingSharePointApiUsageReport
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -46,6 +48,18 @@ This cmdlet has the following aliases,
 
 Enable a SharePoint API usage report metric for the tenant.
 After you enable a metric, SharePoint starts collecting and reporting data for that specific usage metric.
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+Import-Module Microsoft.Graph.Beta.Reports
+
+$params = @{
+	metric = "egressReport"
+}
+
+Enable-MgBetaAdminReportSettingSharePointApiUsageReport -BodyParameter $params
 
 ## PARAMETERS
 
@@ -72,7 +86,7 @@ HelpMessage: ''
 
 ### -BodyParameter
 
-
+.
 To construct, see NOTES section for BODYPARAMETER properties and create a hash table.
 
 ```yaml
@@ -200,7 +214,7 @@ HelpMessage: ''
 
 ### -Metric
 
-
+.
 
 ```yaml
 Type: System.String
@@ -356,35 +370,12 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IPaths1Ip676DAdminReportsettingsSharepointMicrosoftGraphEnableapiusagereportPostRequestbodyContentApplicationJsonSchema>`: .
+BODYPARAMETER <IPaths1Ip676DAdminReportsettingsSharepointMicrosoftGraphEnableapiusagereportPostRequestbodyContentApplicationJsonSchema>: .
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Metric <String>]:
 
 
 ## RELATED LINKS
 
-- [Enable-MgBetaAdminReportSettingSharePointApiUsageReport](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/enable-mgbetaadminreportsettingsharepointapiusagereport)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/sharepointreportsettings-enableapiusagereport?view=graph-rest-beta)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/enable-mgbetaadminreportsettingsharepointapiusagereport)
+- [](https://learn.microsoft.com/graph/api/sharepointreportsettings-enableapiusagereport?view=graph-rest-beta)

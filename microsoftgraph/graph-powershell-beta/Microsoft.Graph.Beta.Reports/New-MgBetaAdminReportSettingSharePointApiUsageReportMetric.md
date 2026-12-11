@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Reports-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/new-mgbetaadminreportsettingsharepointapiusagereportmetric
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Reports
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgBetaAdminReportSettingSharePointApiUsageReportMetric
 ---
@@ -24,7 +24,7 @@ New-MgBetaAdminReportSettingSharePointApiUsageReportMetric [-ResponseHeadersVari
  [-AdditionalProperties <hashtable>] [-Metric <string>] [-OnboardingStatus <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Create
@@ -34,7 +34,7 @@ New-MgBetaAdminReportSettingSharePointApiUsageReportMetric
  -BodyParameter <IMicrosoftGraphApiUsageReportEnablementStatus> [-ResponseHeadersVariable <string>]
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -45,6 +45,16 @@ This cmdlet has the following aliases,
 ## DESCRIPTION
 
 Create new navigation property to apiUsageReportMetrics for admin
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -200,7 +210,7 @@ HelpMessage: ''
 ### -Metric
 
 The name of the API usage report metric.
-The supported values are: egressReport, throttlingReport.
+The supported values are: egressReport, sharePointServicePrioritizationReport, throttlingReport.
 
 ```yaml
 Type: System.String
@@ -377,36 +387,13 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphApiUsageReportEnablementStatus>`: apiUsageReportEnablementStatus
+BODYPARAMETER <IMicrosoftGraphApiUsageReportEnablementStatus>: apiUsageReportEnablementStatus
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Metric <String>]: The name of the API usage report metric.
-The supported values are: egressReport, throttlingReport.
+The supported values are: egressReport, sharePointServicePrioritizationReport, throttlingReport.
   [OnboardingStatus <String>]: apiUsageReportOnboardingStatus
 
 
 ## RELATED LINKS
 
-- [New-MgBetaAdminReportSettingSharePointApiUsageReportMetric](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/new-mgbetaadminreportsettingsharepointapiusagereportmetric)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/new-mgbetaadminreportsettingsharepointapiusagereportmetric)

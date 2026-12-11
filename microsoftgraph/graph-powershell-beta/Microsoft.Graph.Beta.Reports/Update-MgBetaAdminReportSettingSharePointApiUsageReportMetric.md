@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Reports-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/update-mgbetaadminreportsettingsharepointapiusagereportmetric
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Reports
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaAdminReportSettingSharePointApiUsageReportMetric
 ---
@@ -25,7 +25,7 @@ Update-MgBetaAdminReportSettingSharePointApiUsageReportMetric
  [-AdditionalProperties <hashtable>] [-Metric <string>] [-OnboardingStatus <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Update
@@ -36,7 +36,7 @@ Update-MgBetaAdminReportSettingSharePointApiUsageReportMetric
  -BodyParameter <IMicrosoftGraphApiUsageReportEnablementStatus> [-ResponseHeadersVariable <string>]
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### UpdateViaIdentityExpanded
@@ -47,6 +47,7 @@ Update-MgBetaAdminReportSettingSharePointApiUsageReportMetric -InputObject <IRep
  [-OnboardingStatus <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### UpdateViaIdentity
@@ -56,7 +57,7 @@ Update-MgBetaAdminReportSettingSharePointApiUsageReportMetric -InputObject <IRep
  -BodyParameter <IMicrosoftGraphApiUsageReportEnablementStatus> [-ResponseHeadersVariable <string>]
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -67,6 +68,16 @@ This cmdlet has the following aliases,
 ## DESCRIPTION
 
 Update the navigation property apiUsageReportMetrics in admin
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -289,7 +300,7 @@ HelpMessage: ''
 ### -Metric
 
 The name of the API usage report metric.
-The supported values are: egressReport, throttlingReport.
+The supported values are: egressReport, sharePointServicePrioritizationReport, throttlingReport.
 
 ```yaml
 Type: System.String
@@ -482,13 +493,13 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphApiUsageReportEnablementStatus>`: apiUsageReportEnablementStatus
+BODYPARAMETER <IMicrosoftGraphApiUsageReportEnablementStatus>: apiUsageReportEnablementStatus
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Metric <String>]: The name of the API usage report metric.
-The supported values are: egressReport, throttlingReport.
+The supported values are: egressReport, sharePointServicePrioritizationReport, throttlingReport.
   [OnboardingStatus <String>]: apiUsageReportOnboardingStatus
 
-INPUTOBJECT `<IReportsIdentity>`: Identity Parameter
+INPUTOBJECT <IReportsIdentity>: Identity Parameter
   [ActiveUsersMetricId <String>]: The unique identifier of activeUsersMetric
   [AggregationWindow <String>]: Usage: aggregationWindow='{aggregationWindow}'
   [AlertConfigurationId <String>]: The unique identifier of alertConfiguration
@@ -555,27 +566,4 @@ INPUTOBJECT `<IReportsIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [Update-MgBetaAdminReportSettingSharePointApiUsageReportMetric](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/update-mgbetaadminreportsettingsharepointapiusagereportmetric)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/update-mgbetaadminreportsettingsharepointapiusagereportmetric)
