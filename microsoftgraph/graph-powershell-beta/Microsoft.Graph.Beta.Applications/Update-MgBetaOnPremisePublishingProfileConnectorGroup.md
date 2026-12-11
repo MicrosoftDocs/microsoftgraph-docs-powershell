@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Applications-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.applications/update-mgbetaonpremisepublishingprofileconnectorgroup
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Applications
-ms.date: 09/30/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaOnPremisePublishingProfileConnectorGroup
 ---
@@ -27,6 +27,7 @@ Update-MgBetaOnPremisePublishingProfileConnectorGroup -ConnectorGroupId <string>
  [-Name <string>] [-Region <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Update
@@ -37,6 +38,7 @@ Update-MgBetaOnPremisePublishingProfileConnectorGroup -ConnectorGroupId <string>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### UpdateViaIdentityExpanded
@@ -48,7 +50,7 @@ Update-MgBetaOnPremisePublishingProfileConnectorGroup -InputObject <IApplication
  [-IsDefault] [-Members <IMicrosoftGraphConnector[]>] [-Name <string>] [-Region <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### UpdateViaIdentity
@@ -58,7 +60,7 @@ Update-MgBetaOnPremisePublishingProfileConnectorGroup -InputObject <IApplication
  -BodyParameter <IMicrosoftGraphConnectorGroup> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -71,17 +73,15 @@ This cmdlet has the following aliases,
 Update the navigation property connectorGroups in onPremisesPublishingProfiles
 
 ## EXAMPLES
-### Example 1: Using the Update-MgBetaOnPremisePublishingProfileConnectorGroup Cmdlet
-```powershell
+
+### EXAMPLE 1
+
 Import-Module Microsoft.Graph.Beta.Applications
 $params = @{
 	Name = "name-value"
 	Region = "region-value"
 }
 Update-MgBetaOnPremisePublishingProfileConnectorGroup -OnPremisesPublishingProfileId $onPremisesPublishingProfileId -ConnectorGroupId $connectorGroupId -BodyParameter $params
-```
-This example shows how to use the Update-MgBetaOnPremisePublishingProfileConnectorGroup Cmdlet.
-To learn about permissions for this resource, see the [permissions reference](/graph/permissions-reference).
 
 ## PARAMETERS
 
@@ -114,7 +114,7 @@ HelpMessage: ''
 
 ### -Applications
 
-
+.
 To construct, see NOTES section for APPLICATIONS properties and create a hash table.
 
 ```yaml
@@ -415,7 +415,7 @@ HelpMessage: ''
 
 ### -Members
 
-
+.
 To construct, see NOTES section for MEMBERS properties and create a hash table.
 
 ```yaml
@@ -678,6 +678,9 @@ Both the client and the web API app must be registered in the same tenant.
     [Oauth2PermissionScopes <IMicrosoftGraphPermissionScope[]>]: The definition of the delegated permissions exposed by the web API represented by this application registration.
 These delegated permissions may be requested by a client application, and may be granted by users or administrators during consent.
 Delegated permissions are sometimes referred to as OAuth 2.0 scopes.
+These scopes and the application's appRoles share a default limit of 700 permission definitions per application.
+Enabled and disabled definitions both count.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
       [AdminConsentDescription <String>]: A description of the delegated permissions, intended to be read by an administrator granting the permission on behalf of all users.
 This text appears in tenant-wide admin consent experiences.
       [AdminConsentDisplayName <String>]: The permission's title, intended to be read by an administrator granting the permission on behalf of all users.
@@ -696,8 +699,8 @@ This text appears in consent experiences where the user is consenting only on be
 This text appears in consent experiences where the user is consenting only on behalf of themselves.
       [Value <String>]: Specifies the value to include in the scp (scope) claim in access tokens.
 Must not exceed 120 characters in length.
-Allowed characters are : ! # $ % & ' ( ) * + , - . / : ;  =  ? @ \[ \] ^ + _  {  } ~, and characters in the ranges 
- @ [ ] ^ + _  {  } ~, and characters in the ranges 0-9, A-Z and a-z.
+Allowed characters are : ! # $ % & ' ( ) * + , - .
+/ : ;  =  ? @ [ ] ^ + _  {  } ~, and characters in the ranges 0-9, A-Z and a-z.
 Any other character, including the space character, aren't allowed.
 May not begin with ..
     [PreAuthorizedApplications <IMicrosoftGraphPreAuthorizedApplication[]>]: Lists the client applications that are preauthorized with the specified delegated permissions to access this application's APIs.
@@ -870,6 +873,10 @@ Applications created before this date are not affected.
   [AppRoles <IMicrosoftGraphAppRole[]>]: The collection of roles defined for the application.
 With app role assignments, these roles can be assigned to users, groups, or service principals associated with other applications.
 Not nullable.
+App roles and exposed delegated permission scopes (api.oauth2PermissionScopes) share a default limit of 700 permission definitions per application.
+Enabled and disabled definitions both count.
+This limit is separate from the aggregate 1,200-entry application manifest limit and from app role assignment limits.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
     [AllowedMemberTypes <String[]>]: Specifies whether this app role can be assigned to users and groups (by setting to ['User']), to other application's (by setting to ['Application'], or both (by setting to ['User', 'Application']).
 App roles supporting assignment to other applications' service principals are also known as application permissions.
 The 'Application' value is only supported for app roles defined on application entities.
@@ -887,8 +894,8 @@ Must not be included in any POST or PATCH requests.
 Read-only.
     [Value <String>]: Specifies the value to include in the roles claim in ID tokens and access tokens authenticating an assigned user or service principal.
 Must not exceed 120 characters in length.
-Allowed characters are : ! # $ % & ' ( ) * + , - . / : ;  =  ? @ \[ \] ^ + _  {  } ~, and characters in the ranges 
- @ [ ] ^ + _  {  } ~, and characters in the ranges 0-9, A-Z, and a-z.
+Allowed characters are : ! # $ % & ' ( ) * + , - .
+/ : ;  =  ? @ [ ] ^ + _  {  } ~, and characters in the ranges 0-9, A-Z, and a-z.
 Any other character, including the space character, aren't allowed.
 May not begin with ..
   [AuthenticationBehaviors <IMicrosoftGraphAuthenticationBehaviors>]: authenticationBehaviors
@@ -1119,7 +1126,8 @@ For all new Application Proxy apps, the property is set to true by default.
 For all existing apps, the property is set to false.
     [IsContinuousAccessEvaluationEnabled <Boolean?>]: Indicates whether continuous access evaluation is enabled for Application Proxy application.
 For all Application Proxy apps, the property is set to true by default.
-    [IsDeviceAccessEnabled <Boolean?>]: 
+    [IsDeviceAccessEnabled <Boolean?>]: Indicates whether the Microsoft Entra Private Access application is accessible or available in device access mode.
+false by default.
     [IsDnsResolutionEnabled <Boolean?>]: Indicates Microsoft Entra Private Access should handle DNS resolution.
 false by default.
     [IsHttpOnlyCookieEnabled <Boolean?>]: Indicates if the HTTPOnly cookie flag should be set in the HTTP response headers.
@@ -1617,7 +1625,7 @@ Read-only.
     [RedirectUris <String[]>]: Specifies the URLs where user tokens are sent for sign-in or the redirect URIs where OAuth 2.0 authorization codes and access tokens are sent.
 Only available for applications that support the PersonalMicrosoftAccount signInAudience.
 
-BODYPARAMETER `<IMicrosoftGraphConnectorGroup>`: connectorGroup
+BODYPARAMETER <IMicrosoftGraphConnectorGroup>: connectorGroup
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -1636,6 +1644,9 @@ Both the client and the web API app must be registered in the same tenant.
       [Oauth2PermissionScopes <IMicrosoftGraphPermissionScope[]>]: The definition of the delegated permissions exposed by the web API represented by this application registration.
 These delegated permissions may be requested by a client application, and may be granted by users or administrators during consent.
 Delegated permissions are sometimes referred to as OAuth 2.0 scopes.
+These scopes and the application's appRoles share a default limit of 700 permission definitions per application.
+Enabled and disabled definitions both count.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
         [AdminConsentDescription <String>]: A description of the delegated permissions, intended to be read by an administrator granting the permission on behalf of all users.
 This text appears in tenant-wide admin consent experiences.
         [AdminConsentDisplayName <String>]: The permission's title, intended to be read by an administrator granting the permission on behalf of all users.
@@ -1654,8 +1665,8 @@ This text appears in consent experiences where the user is consenting only on be
 This text appears in consent experiences where the user is consenting only on behalf of themselves.
         [Value <String>]: Specifies the value to include in the scp (scope) claim in access tokens.
 Must not exceed 120 characters in length.
-Allowed characters are : ! # $ % & ' ( ) * + , - . / : ;  =  ? @ \[ \] ^ + _  {  } ~, and characters in the ranges 
- @ [ ] ^ + _  {  } ~, and characters in the ranges 0-9, A-Z and a-z.
+Allowed characters are : ! # $ % & ' ( ) * + , - .
+/ : ;  =  ? @ [ ] ^ + _  {  } ~, and characters in the ranges 0-9, A-Z and a-z.
 Any other character, including the space character, aren't allowed.
 May not begin with ..
       [PreAuthorizedApplications <IMicrosoftGraphPreAuthorizedApplication[]>]: Lists the client applications that are preauthorized with the specified delegated permissions to access this application's APIs.
@@ -1828,6 +1839,10 @@ Applications created before this date are not affected.
     [AppRoles <IMicrosoftGraphAppRole[]>]: The collection of roles defined for the application.
 With app role assignments, these roles can be assigned to users, groups, or service principals associated with other applications.
 Not nullable.
+App roles and exposed delegated permission scopes (api.oauth2PermissionScopes) share a default limit of 700 permission definitions per application.
+Enabled and disabled definitions both count.
+This limit is separate from the aggregate 1,200-entry application manifest limit and from app role assignment limits.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
       [AllowedMemberTypes <String[]>]: Specifies whether this app role can be assigned to users and groups (by setting to ['User']), to other application's (by setting to ['Application'], or both (by setting to ['User', 'Application']).
 App roles supporting assignment to other applications' service principals are also known as application permissions.
 The 'Application' value is only supported for app roles defined on application entities.
@@ -1845,8 +1860,8 @@ Must not be included in any POST or PATCH requests.
 Read-only.
       [Value <String>]: Specifies the value to include in the roles claim in ID tokens and access tokens authenticating an assigned user or service principal.
 Must not exceed 120 characters in length.
-Allowed characters are : ! # $ % & ' ( ) * + , - . / : ;  =  ? @ \[ \] ^ + _  {  } ~, and characters in the ranges 
- @ [ ] ^ + _  {  } ~, and characters in the ranges 0-9, A-Z, and a-z.
+Allowed characters are : ! # $ % & ' ( ) * + , - .
+/ : ;  =  ? @ [ ] ^ + _  {  } ~, and characters in the ranges 0-9, A-Z, and a-z.
 Any other character, including the space character, aren't allowed.
 May not begin with ..
     [AuthenticationBehaviors <IMicrosoftGraphAuthenticationBehaviors>]: authenticationBehaviors
@@ -2056,7 +2071,8 @@ For all new Application Proxy apps, the property is set to true by default.
 For all existing apps, the property is set to false.
       [IsContinuousAccessEvaluationEnabled <Boolean?>]: Indicates whether continuous access evaluation is enabled for Application Proxy application.
 For all Application Proxy apps, the property is set to true by default.
-      [IsDeviceAccessEnabled <Boolean?>]: 
+      [IsDeviceAccessEnabled <Boolean?>]: Indicates whether the Microsoft Entra Private Access application is accessible or available in device access mode.
+false by default.
       [IsDnsResolutionEnabled <Boolean?>]: Indicates Microsoft Entra Private Access should handle DNS resolution.
 false by default.
       [IsHttpOnlyCookieEnabled <Boolean?>]: Indicates if the HTTPOnly cookie flag should be set in the HTTP response headers.
@@ -2571,7 +2587,7 @@ Read-only.
   [Name <String>]: The name associated with the connectorGroup.
   [Region <String>]: connectorGroupRegion
 
-INPUTOBJECT `<IApplicationsIdentity>`: Identity Parameter
+INPUTOBJECT <IApplicationsIdentity>: Identity Parameter
   [AppId <String>]: Alternate key of application
   [AppManagementPolicyId <String>]: The unique identifier of appManagementPolicy
   [AppRoleAssignmentId <String>]: The unique identifier of appRoleAssignment
@@ -2579,6 +2595,7 @@ INPUTOBJECT `<IApplicationsIdentity>`: Identity Parameter
   [ApplicationTemplateId <String>]: The unique identifier of applicationTemplate
   [ApprovedClientAppId <String>]: The unique identifier of approvedClientApp
   [ClaimsMappingPolicyId <String>]: The unique identifier of claimsMappingPolicy
+  [ComplianceIssueId <String>]: The unique identifier of complianceIssue
   [ConnectorGroupId <String>]: The unique identifier of connectorGroup
   [ConnectorId <String>]: The unique identifier of connector
   [DelegatedPermissionClassificationId <String>]: The unique identifier of delegatedPermissionClassification
@@ -2634,6 +2651,9 @@ Both the client and the web API app must be registered in the same tenant.
         [Oauth2PermissionScopes <IMicrosoftGraphPermissionScope[]>]: The definition of the delegated permissions exposed by the web API represented by this application registration.
 These delegated permissions may be requested by a client application, and may be granted by users or administrators during consent.
 Delegated permissions are sometimes referred to as OAuth 2.0 scopes.
+These scopes and the application's appRoles share a default limit of 700 permission definitions per application.
+Enabled and disabled definitions both count.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
           [AdminConsentDescription <String>]: A description of the delegated permissions, intended to be read by an administrator granting the permission on behalf of all users.
 This text appears in tenant-wide admin consent experiences.
           [AdminConsentDisplayName <String>]: The permission's title, intended to be read by an administrator granting the permission on behalf of all users.
@@ -2652,8 +2672,8 @@ This text appears in consent experiences where the user is consenting only on be
 This text appears in consent experiences where the user is consenting only on behalf of themselves.
           [Value <String>]: Specifies the value to include in the scp (scope) claim in access tokens.
 Must not exceed 120 characters in length.
-Allowed characters are : ! # $ % & ' ( ) * + , - . / : ;  =  ? @ \[ \] ^ + _  {  } ~, and characters in the ranges 
- @ [ ] ^ + _  {  } ~, and characters in the ranges 0-9, A-Z and a-z.
+Allowed characters are : ! # $ % & ' ( ) * + , - .
+/ : ;  =  ? @ [ ] ^ + _  {  } ~, and characters in the ranges 0-9, A-Z and a-z.
 Any other character, including the space character, aren't allowed.
 May not begin with ..
         [PreAuthorizedApplications <IMicrosoftGraphPreAuthorizedApplication[]>]: Lists the client applications that are preauthorized with the specified delegated permissions to access this application's APIs.
@@ -2826,6 +2846,10 @@ Applications created before this date are not affected.
       [AppRoles <IMicrosoftGraphAppRole[]>]: The collection of roles defined for the application.
 With app role assignments, these roles can be assigned to users, groups, or service principals associated with other applications.
 Not nullable.
+App roles and exposed delegated permission scopes (api.oauth2PermissionScopes) share a default limit of 700 permission definitions per application.
+Enabled and disabled definitions both count.
+This limit is separate from the aggregate 1,200-entry application manifest limit and from app role assignment limits.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
         [AllowedMemberTypes <String[]>]: Specifies whether this app role can be assigned to users and groups (by setting to ['User']), to other application's (by setting to ['Application'], or both (by setting to ['User', 'Application']).
 App roles supporting assignment to other applications' service principals are also known as application permissions.
 The 'Application' value is only supported for app roles defined on application entities.
@@ -2843,8 +2867,8 @@ Must not be included in any POST or PATCH requests.
 Read-only.
         [Value <String>]: Specifies the value to include in the roles claim in ID tokens and access tokens authenticating an assigned user or service principal.
 Must not exceed 120 characters in length.
-Allowed characters are : ! # $ % & ' ( ) * + , - . / : ;  =  ? @ \[ \] ^ + _  {  } ~, and characters in the ranges 
- @ [ ] ^ + _  {  } ~, and characters in the ranges 0-9, A-Z, and a-z.
+Allowed characters are : ! # $ % & ' ( ) * + , - .
+/ : ;  =  ? @ [ ] ^ + _  {  } ~, and characters in the ranges 0-9, A-Z, and a-z.
 Any other character, including the space character, aren't allowed.
 May not begin with ..
       [AuthenticationBehaviors <IMicrosoftGraphAuthenticationBehaviors>]: authenticationBehaviors
@@ -3054,7 +3078,8 @@ For all new Application Proxy apps, the property is set to true by default.
 For all existing apps, the property is set to false.
         [IsContinuousAccessEvaluationEnabled <Boolean?>]: Indicates whether continuous access evaluation is enabled for Application Proxy application.
 For all Application Proxy apps, the property is set to true by default.
-        [IsDeviceAccessEnabled <Boolean?>]: 
+        [IsDeviceAccessEnabled <Boolean?>]: Indicates whether the Microsoft Entra Private Access application is accessible or available in device access mode.
+false by default.
         [IsDnsResolutionEnabled <Boolean?>]: Indicates Microsoft Entra Private Access should handle DNS resolution.
 false by default.
         [IsHttpOnlyCookieEnabled <Boolean?>]: Indicates if the HTTPOnly cookie flag should be set in the HTTP response headers.
@@ -3565,26 +3590,4 @@ Read-only.
 
 ## RELATED LINKS
 
-- [Update-MgBetaOnPremisePublishingProfileConnectorGroup](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.applications/update-mgbetaonpremisepublishingprofileconnectorgroup)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.applications/update-mgbetaonpremisepublishingprofileconnectorgroup)
