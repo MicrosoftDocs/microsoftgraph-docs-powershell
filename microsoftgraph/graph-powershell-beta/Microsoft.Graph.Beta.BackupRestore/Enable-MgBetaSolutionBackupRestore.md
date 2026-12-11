@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.BackupRestore-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.backuprestore/enable-mgbetasolutionbackuprestore
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.BackupRestore
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Enable-MgBetaSolutionBackupRestore
 ---
@@ -15,9 +15,6 @@ title: Enable-MgBetaSolutionBackupRestore
 
 Enable the Microsoft 365 Backup Storage service for a tenant.
 
-> [!NOTE]
-> To view the v1.0 release of this cmdlet, view [Enable-MgSolutionBackupRestore](/powershell/module/Microsoft.Graph.BackupRestore/Enable-MgSolutionBackupRestore?view=graph-powershell-1.0)
-
 ## SYNTAX
 
 ### EnableExpanded (Default)
@@ -27,6 +24,7 @@ Enable-MgBetaSolutionBackupRestore [-ResponseHeadersVariable <string>]
  [-AdditionalProperties <hashtable>] [-AppOwnerTenantId <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Enable
@@ -37,6 +35,7 @@ Enable-MgBetaSolutionBackupRestore
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -47,6 +46,16 @@ This cmdlet has the following aliases,
 ## DESCRIPTION
 
 Enable the Microsoft 365 Backup Storage service for a tenant.
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -73,7 +82,7 @@ HelpMessage: ''
 
 ### -AppOwnerTenantId
 
-
+.
 
 ```yaml
 Type: System.String
@@ -94,7 +103,7 @@ HelpMessage: ''
 
 ### -BodyParameter
 
-
+.
 To construct, see NOTES section for BODYPARAMETER properties and create a hash table.
 
 ```yaml
@@ -357,35 +366,12 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IPathsI0X7PjSolutionsBackuprestoreMicrosoftGraphEnablePostRequestbodyContentApplicationJsonSchema>`: .
+BODYPARAMETER <IPathsI0X7PjSolutionsBackuprestoreMicrosoftGraphEnablePostRequestbodyContentApplicationJsonSchema>: .
   [(Any) <Object>]: This indicates any property can be added to this object.
   [AppOwnerTenantId <String>]:
 
 
 ## RELATED LINKS
 
-- [Enable-MgBetaSolutionBackupRestore](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.backuprestore/enable-mgbetasolutionbackuprestore)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/backuprestoreroot-enable?view=graph-rest-beta)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.backuprestore/enable-mgbetasolutionbackuprestore)
+- [](https://learn.microsoft.com/graph/api/backuprestoreroot-enable?view=graph-rest-beta)

@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.BackupRestore-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.backuprestore/invoke-mgbetabrowsesolutionbackuprestorebrowsesession
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.BackupRestore
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Invoke-MgBetaBrowseSolutionBackupRestoreBrowseSession
 ---
@@ -14,9 +14,6 @@ title: Invoke-MgBetaBrowseSolutionBackupRestoreBrowseSession
 ## SYNOPSIS
 
 Invoke action browse
-
-> [!NOTE]
-> To view the v1.0 release of this cmdlet, view [Invoke-MgBrowseSolutionBackupRestoreBrowseSession](/powershell/module/Microsoft.Graph.BackupRestore/Invoke-MgBrowseSolutionBackupRestoreBrowseSession?view=graph-powershell-1.0)
 
 ## SYNTAX
 
@@ -28,7 +25,7 @@ Invoke-MgBetaBrowseSolutionBackupRestoreBrowseSession -BrowseSessionBaseId <stri
  [-BrowseLocationItemKey <string>] [-BrowseResourceType <string>] [-OptimizedBrowse]
  [-Sort <string>] [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Browse1
@@ -39,6 +36,7 @@ Invoke-MgBetaBrowseSolutionBackupRestoreBrowseSession -BrowseSessionBaseId <stri
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Browse
@@ -49,6 +47,7 @@ Invoke-MgBetaBrowseSolutionBackupRestoreBrowseSession -BrowseSessionBaseId <stri
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### BrowseViaIdentityExpanded
@@ -59,7 +58,7 @@ Invoke-MgBetaBrowseSolutionBackupRestoreBrowseSession -InputObject <IBackupResto
  [-BrowseLocationItemKey <string>] [-BrowseResourceType <string>] [-OptimizedBrowse]
  [-Sort <string>] [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### BrowseViaIdentity1
@@ -70,6 +69,7 @@ Invoke-MgBetaBrowseSolutionBackupRestoreBrowseSession -InputObject <IBackupResto
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### BrowseViaIdentity
@@ -80,6 +80,7 @@ Invoke-MgBetaBrowseSolutionBackupRestoreBrowseSession -InputObject <IBackupResto
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -90,6 +91,16 @@ This cmdlet has the following aliases,
 ## DESCRIPTION
 
 Invoke action browse
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -122,7 +133,7 @@ HelpMessage: ''
 
 ### -Body
 
-
+.
 To construct, see NOTES section for BODY properties and create a hash table.
 
 ```yaml
@@ -144,7 +155,7 @@ HelpMessage: ''
 
 ### -BodyParameter
 
-
+.
 To construct, see NOTES section for BODYPARAMETER properties and create a hash table.
 
 ```yaml
@@ -187,7 +198,7 @@ HelpMessage: ''
 
 ### -BrowseLocationItemKey
 
-
+.
 
 ```yaml
 Type: System.String
@@ -480,7 +491,7 @@ HelpMessage: ''
 
 ### -OptimizedBrowse
 
-
+.
 
 ```yaml
 Type: System.Management.Automation.SwitchParameter
@@ -756,7 +767,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODY `<IPathsViqi8KSolutionsBackuprestoreBrowsesessionsBrowsesessionbaseIdMicrosoftGraphBrowsePostRequestbodyContentApplicationJsonSchema>`: .
+BODY <IPathsViqi8KSolutionsBackuprestoreBrowsesessionsBrowsesessionbaseIdMicrosoftGraphBrowsePostRequestbodyContentApplicationJsonSchema>: .
   [(Any) <Object>]: This indicates any property can be added to this object.
   [BrowseLocationItemKey <String>]: 
   [BrowseResourceType <String>]: browsableResourceType
@@ -764,7 +775,7 @@ BODY `<IPathsViqi8KSolutionsBackuprestoreBrowsesessionsBrowsesessionbaseIdMicros
   [OptimizedBrowse <Boolean?>]: 
   [OrderBy <String>]: browseQueryOrder
 
-BODYPARAMETER `<IPathsViqi8KSolutionsBackuprestoreBrowsesessionsBrowsesessionbaseIdMicrosoftGraphBrowsePostRequestbodyContentApplicationJsonSchema>`: .
+BODYPARAMETER <IPathsViqi8KSolutionsBackuprestoreBrowsesessionsBrowsesessionbaseIdMicrosoftGraphBrowsePostRequestbodyContentApplicationJsonSchema>: .
   [(Any) <Object>]: This indicates any property can be added to this object.
   [BrowseLocationItemKey <String>]: 
   [BrowseResourceType <String>]: browsableResourceType
@@ -772,7 +783,7 @@ BODYPARAMETER `<IPathsViqi8KSolutionsBackuprestoreBrowsesessionsBrowsesessionbas
   [OptimizedBrowse <Boolean?>]: 
   [OrderBy <String>]: browseQueryOrder
 
-INPUTOBJECT `<IBackupRestoreIdentity>`: Identity Parameter
+INPUTOBJECT <IBackupRestoreIdentity>: Identity Parameter
   [ActivityLogBaseId <String>]: The unique identifier of activityLogBase
   [BrowseSessionBaseId <String>]: The unique identifier of browseSessionBase
   [DriveExclusionUnitId <String>]: The unique identifier of driveExclusionUnit
@@ -782,6 +793,7 @@ INPUTOBJECT `<IBackupRestoreIdentity>`: Identity Parameter
   [DriveProtectionUnitsBulkAdditionJobId <String>]: The unique identifier of driveProtectionUnitsBulkAdditionJob
   [DriveRestoreArtifactId <String>]: The unique identifier of driveRestoreArtifact
   [DriveRestoreArtifactsBulkAdditionRequestId <String>]: The unique identifier of driveRestoreArtifactsBulkAdditionRequest
+  [EntraProtectionPolicyId <String>]: The unique identifier of entraProtectionPolicy
   [ExchangeProtectionPolicyId <String>]: The unique identifier of exchangeProtectionPolicy
   [ExchangeRestoreSessionId <String>]: The unique identifier of exchangeRestoreSession
   [ExclusionUnitBaseId <String>]: The unique identifier of exclusionUnitBase
@@ -819,27 +831,4 @@ INPUTOBJECT `<IBackupRestoreIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [Invoke-MgBetaBrowseSolutionBackupRestoreBrowseSession](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.backuprestore/invoke-mgbetabrowsesolutionbackuprestorebrowsesession)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.backuprestore/invoke-mgbetabrowsesolutionbackuprestorebrowsesession)

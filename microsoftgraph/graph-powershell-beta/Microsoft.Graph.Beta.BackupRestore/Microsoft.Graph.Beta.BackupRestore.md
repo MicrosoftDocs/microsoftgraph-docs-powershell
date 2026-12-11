@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Beta.BackupRestore
-Module Guid: 0bd1a821-fd5d-4f4c-af06-0cf4b7569793
+Module Guid: e54123af-9d30-4192-ac69-23eb5b07244c
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.beta.backuprestore/?view=graph-powershell-beta
 Help Version: 1.0.0.0
 Locale: en-US
@@ -44,6 +44,10 @@ Microsoft Graph PowerShell Cmdlets
 ### [Get-MgBetaSolutionBackupRestoreDriveProtectionUnitCount](Get-MgBetaSolutionBackupRestoreDriveProtectionUnitCount.md)
 
 ### [Get-MgBetaSolutionBackupRestoreEmailNotificationSetting](Get-MgBetaSolutionBackupRestoreEmailNotificationSetting.md)
+
+### [Get-MgBetaSolutionBackupRestoreEntraProtectionPolicy](Get-MgBetaSolutionBackupRestoreEntraProtectionPolicy.md)
+
+### [Get-MgBetaSolutionBackupRestoreEntraProtectionPolicyCount](Get-MgBetaSolutionBackupRestoreEntraProtectionPolicyCount.md)
 
 ### [Get-MgBetaSolutionBackupRestoreExchangeProtectionPolicy](Get-MgBetaSolutionBackupRestoreExchangeProtectionPolicy.md)
 
@@ -291,6 +295,8 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [New-MgBetaSolutionBackupRestoreDriveProtectionUnitBulkAdditionJob](New-MgBetaSolutionBackupRestoreDriveProtectionUnitBulkAdditionJob.md)
 
+### [New-MgBetaSolutionBackupRestoreEntraProtectionPolicy](New-MgBetaSolutionBackupRestoreEntraProtectionPolicy.md)
+
 ### [New-MgBetaSolutionBackupRestoreExchangeProtectionPolicy](New-MgBetaSolutionBackupRestoreExchangeProtectionPolicy.md)
 
 ### [New-MgBetaSolutionBackupRestoreExchangeRestoreSession](New-MgBetaSolutionBackupRestoreExchangeRestoreSession.md)
@@ -370,6 +376,8 @@ Microsoft Graph PowerShell Cmdlets
 ### [Remove-MgBetaSolutionBackupRestoreDriveProtectionUnitBulkAdditionJob](Remove-MgBetaSolutionBackupRestoreDriveProtectionUnitBulkAdditionJob.md)
 
 ### [Remove-MgBetaSolutionBackupRestoreEmailNotificationSetting](Remove-MgBetaSolutionBackupRestoreEmailNotificationSetting.md)
+
+### [Remove-MgBetaSolutionBackupRestoreEntraProtectionPolicy](Remove-MgBetaSolutionBackupRestoreEntraProtectionPolicy.md)
 
 ### [Remove-MgBetaSolutionBackupRestoreExchangeProtectionPolicy](Remove-MgBetaSolutionBackupRestoreExchangeProtectionPolicy.md)
 
@@ -457,6 +465,8 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Update-MgBetaSolutionBackupRestoreEmailNotificationSetting](Update-MgBetaSolutionBackupRestoreEmailNotificationSetting.md)
 
+### [Update-MgBetaSolutionBackupRestoreEntraProtectionPolicy](Update-MgBetaSolutionBackupRestoreEntraProtectionPolicy.md)
+
 ### [Update-MgBetaSolutionBackupRestoreExchangeProtectionPolicy](Update-MgBetaSolutionBackupRestoreExchangeProtectionPolicy.md)
 
 ### [Update-MgBetaSolutionBackupRestoreExchangeRestoreSession](Update-MgBetaSolutionBackupRestoreExchangeRestoreSession.md)
@@ -520,23 +530,4 @@ Microsoft Graph PowerShell Cmdlets
 ### [Update-MgBetaSolutionBackupRestoreSiteProtectionUnit](Update-MgBetaSolutionBackupRestoreSiteProtectionUnit.md)
 
 ### [Update-MgBetaSolutionBackupRestoreSiteProtectionUnitBulkAdditionJob](Update-MgBetaSolutionBackupRestoreSiteProtectionUnitBulkAdditionJob.md)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
 
