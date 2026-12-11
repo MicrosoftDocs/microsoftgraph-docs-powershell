@@ -483,8 +483,8 @@ INPUTOBJECT `<ICrossDeviceExperiencesIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.crossdeviceexperiences/invoke-mgbetaprovisionuserdevice)
-- [](https://learn.microsoft.com/graph/api/device-provision?view=graph-rest-beta)
+- [Invoke-MgBetaProvisionUserDevice](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.crossdeviceexperiences/invoke-mgbetaprovisionuserdevice)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/device-provision?view=graph-rest-beta)
 
 
 
