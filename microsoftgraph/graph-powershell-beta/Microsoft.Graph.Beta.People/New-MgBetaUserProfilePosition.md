@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.People-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.people/new-mgbetauserprofileposition
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.People
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgBetaUserProfilePosition
 ---
@@ -30,6 +30,7 @@ New-MgBetaUserProfilePosition -UserId <string> [-ResponseHeadersVariable <string
  [-Sources <IMicrosoftGraphProfileSourceAnnotation[]>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Create
@@ -39,6 +40,7 @@ New-MgBetaUserProfilePosition -UserId <string> -BodyParameter <IMicrosoftGraphWo
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### CreateViaIdentityExpanded
@@ -54,6 +56,7 @@ New-MgBetaUserProfilePosition -InputObject <IPeopleIdentity> [-ResponseHeadersVa
  [-Sources <IMicrosoftGraphProfileSourceAnnotation[]>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### CreateViaIdentity
@@ -63,7 +66,7 @@ New-MgBetaUserProfilePosition -InputObject <IPeopleIdentity>
  -BodyParameter <IMicrosoftGraphWorkPosition> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -926,6 +929,8 @@ Read-only.
   [Colleagues <IMicrosoftGraphRelatedPerson[]>]: Colleagues that are associated with this position.
     [DisplayName <String>]: Name of the person.
     [Relationship <String>]: personRelationship
+    [RelationshipLabel <String>]: Information (free-text) describing the relationship between the user and the related person.
+This property provides additional context beyond the predefined relationship values and can be used by clients, including AI-powered experiences, to better understand and reason about the relationship.
     [UserId <String>]: The user's directory object ID (Microsoft Entra ID or CID).
     [UserPrincipalName <String>]: Email address or reference to person within the organization.
   [Detail <IMicrosoftGraphPositionDetail>]: positionDetail
@@ -970,6 +975,8 @@ For information on how to set the value for the companyCode, see profileSourceAn
 COLLEAGUES <IMicrosoftGraphRelatedPerson[]>: Colleagues that are associated with this position.
   [DisplayName <String>]: Name of the person.
   [Relationship <String>]: personRelationship
+  [RelationshipLabel <String>]: Information (free-text) describing the relationship between the user and the related person.
+This property provides additional context beyond the predefined relationship values and can be used by clients, including AI-powered experiences, to better understand and reason about the relationship.
   [UserId <String>]: The user's directory object ID (Microsoft Entra ID or CID).
   [UserPrincipalName <String>]: Email address or reference to person within the organization.
 
@@ -1067,6 +1074,8 @@ MANAGER `<IMicrosoftGraphRelatedPerson>`: relatedPerson
   [(Any) <Object>]: This indicates any property can be added to this object.
   [DisplayName <String>]: Name of the person.
   [Relationship <String>]: personRelationship
+  [RelationshipLabel <String>]: Information (free-text) describing the relationship between the user and the related person.
+This property provides additional context beyond the predefined relationship values and can be used by clients, including AI-powered experiences, to better understand and reason about the relationship.
   [UserId <String>]: The user's directory object ID (Microsoft Entra ID or CID).
   [UserPrincipalName <String>]: Email address or reference to person within the organization.
 
