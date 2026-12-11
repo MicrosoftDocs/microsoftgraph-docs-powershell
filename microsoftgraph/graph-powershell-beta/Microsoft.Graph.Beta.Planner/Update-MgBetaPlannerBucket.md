@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Planner-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/update-mgbetaplannerbucket
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Planner
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaPlannerBucket
 ---
@@ -30,7 +30,7 @@ Update-MgBetaPlannerBucket -PlannerBucketId <string> -IfMatch <string>
  [-Name <string>] [-OrderHint <string>] [-PlanId <string>] [-Tasks <IMicrosoftGraphPlannerTask[]>]
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Update
@@ -40,7 +40,7 @@ Update-MgBetaPlannerBucket -PlannerBucketId <string> -IfMatch <string>
  -BodyParameter <IMicrosoftGraphPlannerBucket> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### UpdateViaIdentityExpanded
@@ -53,7 +53,7 @@ Update-MgBetaPlannerBucket -InputObject <IPlannerIdentity> -IfMatch <string>
  [-Name <string>] [-OrderHint <string>] [-PlanId <string>] [-Tasks <IMicrosoftGraphPlannerTask[]>]
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### UpdateViaIdentity
@@ -63,7 +63,7 @@ Update-MgBetaPlannerBucket -InputObject <IPlannerIdentity> -IfMatch <string>
  -BodyParameter <IMicrosoftGraphPlannerBucket> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -708,9 +708,11 @@ For information on hash tables, run Get-Help about_Hash_Tables.
 
 ARCHIVALINFO `<IMicrosoftGraphPlannerArchivalInfo>`: plannerArchivalInfo
   [(Any) <Object>]: This indicates any property can be added to this object.
+  [IsArchived <Boolean?>]: Read-only.
+Indicates whether the entity is archived.
   [Justification <String>]: Read-only.
 Reason why the entity was archived or unarchived.
-  [StatusChangedBy <IMicrosoftGraphIdentitySet>]: identitySet
+  [ModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
     [(Any) <Object>]: This indicates any property can be added to this object.
     [Application <IMicrosoftGraphIdentity>]: identity
       [(Any) <Object>]: This indicates any property can be added to this object.
@@ -721,6 +723,9 @@ For example, if a user changes their display name the API might show the new val
 For example, in the access reviews decisions API, this property might record the id of the principal, that is, the group, user, or application that's subject to review.
     [Device <IMicrosoftGraphIdentity>]: identity
     [User <IMicrosoftGraphIdentity>]: identity
+  [ModifiedDateTime <DateTime?>]: Read-only.
+Date and time at which the entity's archive status changed.
+  [StatusChangedBy <IMicrosoftGraphIdentitySet>]: identitySet
   [StatusChangedDateTime <DateTime?>]: Read-only.
 Date and time at which the entity's archive status changed.
 
@@ -730,9 +735,11 @@ BODYPARAMETER `<IMicrosoftGraphPlannerBucket>`: plannerBucket
 Read-only.
   [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
     [(Any) <Object>]: This indicates any property can be added to this object.
+    [IsArchived <Boolean?>]: Read-only.
+Indicates whether the entity is archived.
     [Justification <String>]: Read-only.
 Reason why the entity was archived or unarchived.
-    [StatusChangedBy <IMicrosoftGraphIdentitySet>]: identitySet
+    [ModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
       [(Any) <Object>]: This indicates any property can be added to this object.
       [Application <IMicrosoftGraphIdentity>]: identity
         [(Any) <Object>]: This indicates any property can be added to this object.
@@ -743,6 +750,9 @@ For example, if a user changes their display name the API might show the new val
 For example, in the access reviews decisions API, this property might record the id of the principal, that is, the group, user, or application that's subject to review.
       [Device <IMicrosoftGraphIdentity>]: identity
       [User <IMicrosoftGraphIdentity>]: identity
+    [ModifiedDateTime <DateTime?>]: Read-only.
+Date and time at which the entity's archive status changed.
+    [StatusChangedBy <IMicrosoftGraphIdentitySet>]: identitySet
     [StatusChangedDateTime <DateTime?>]: Read-only.
 Date and time at which the entity's archive status changed.
   [CreationSource <IMicrosoftGraphPlannerBucketCreation>]: plannerBucketCreation
@@ -973,8 +983,19 @@ CREATIONSOURCE `<IMicrosoftGraphPlannerBucketCreation>`: plannerBucketCreation
   [CreationSourceKind <String>]: plannerCreationSourceKind
 
 INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
+  [BucketId <String>]: The unique identifier of bucket
+  [ChecklistItemV4Id <String>]: The unique identifier of checklistItemV4
+  [ContentLinkId <String>]: The unique identifier of contentLink
+  [CustomFieldDefinitionId <String>]: The unique identifier of customFieldDefinition
+  [CustomFieldValueId <String>]: The unique identifier of customFieldValue
+  [DependencyId <String>]: The unique identifier of dependency
+  [GoalId <String>]: The unique identifier of goal
   [GroupId <String>]: The unique identifier of group
+  [HistoryItemId <String>]: The unique identifier of historyItem
+  [PlanContextLinkId <String>]: The unique identifier of planContextLink
+  [PlanId <String>]: The unique identifier of plan
   [PlannerBucketId <String>]: The unique identifier of plannerBucket
+  [PlannerChatMessageId <String>]: The unique identifier of plannerChatMessage
   [PlannerDeltaId <String>]: The unique identifier of plannerDelta
   [PlannerGoalId <String>]: The unique identifier of plannerGoal
   [PlannerHistoryItemId <String>]: The unique identifier of plannerHistoryItem
@@ -983,6 +1004,8 @@ INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
   [PlannerRosterMemberId <String>]: The unique identifier of plannerRosterMember
   [PlannerTaskChatMessageId <String>]: The unique identifier of plannerTaskChatMessage
   [PlannerTaskId <String>]: The unique identifier of plannerTask
+  [TaskId <String>]: The unique identifier of task
+  [UserAssignmentId <String>]: The unique identifier of userAssignment
   [UserId <String>]: The unique identifier of user
 
 TASKS <IMicrosoftGraphPlannerTask[]>: Read-only.
@@ -995,9 +1018,11 @@ Read-only.
     [(Any) <Object>]: This indicates any property can be added to this object.
   [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
     [(Any) <Object>]: This indicates any property can be added to this object.
+    [IsArchived <Boolean?>]: Read-only.
+Indicates whether the entity is archived.
     [Justification <String>]: Read-only.
 Reason why the entity was archived or unarchived.
-    [StatusChangedBy <IMicrosoftGraphIdentitySet>]: identitySet
+    [ModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
       [(Any) <Object>]: This indicates any property can be added to this object.
       [Application <IMicrosoftGraphIdentity>]: identity
         [(Any) <Object>]: This indicates any property can be added to this object.
@@ -1008,6 +1033,9 @@ For example, if a user changes their display name the API might show the new val
 For example, in the access reviews decisions API, this property might record the id of the principal, that is, the group, user, or application that's subject to review.
       [Device <IMicrosoftGraphIdentity>]: identity
       [User <IMicrosoftGraphIdentity>]: identity
+    [ModifiedDateTime <DateTime?>]: Read-only.
+Date and time at which the entity's archive status changed.
+    [StatusChangedBy <IMicrosoftGraphIdentitySet>]: identitySet
     [StatusChangedDateTime <DateTime?>]: Read-only.
 Date and time at which the entity's archive status changed.
   [AssignedToTaskBoardFormat <IMicrosoftGraphPlannerAssignedToTaskBoardTaskFormat>]: plannerAssignedToTaskBoardTaskFormat
