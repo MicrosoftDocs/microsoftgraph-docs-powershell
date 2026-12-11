@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Authentication.dll-Help.xml
 HelpUri: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.authentication/connect-mggraph
 Locale: en-US
 Module Name: Microsoft.Graph.Authentication
-ms.date: 09/04/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Connect-MgGraph
 ---
@@ -22,7 +22,7 @@ Microsoft Graph PowerShell supports two types of authentication: delegated and a
 ```
 Connect-MgGraph [[-Scopes] <string[]>] [[-TenantId] <string>] [-ClientId <string>]
  [-ContextScope <ContextScope>] [-Environment <string>] [-UseDeviceCode] [-LoginHint <string>]
- [-ClientTimeout <double>] [-NoWelcome] [-Break]
+ [-ClientTimeout <double>] [-NoWelcome] [-Break] [<CommonParameters>]
 ```
 
 ### AppCertificateParameterSet
@@ -31,14 +31,14 @@ Connect-MgGraph [[-Scopes] <string[]>] [[-TenantId] <string>] [-ClientId <string
 Connect-MgGraph [-ClientId] <string> [[-CertificateSubjectName] <string>]
  [[-CertificateThumbprint] <string>] [-SendCertificateChain <bool>]
  [-Certificate <X509Certificate2>] [-TenantId <string>] [-ContextScope <ContextScope>]
- [-Environment <string>] [-ClientTimeout <double>] [-NoWelcome] [-Break]
+ [-Environment <string>] [-ClientTimeout <double>] [-NoWelcome] [-Break] [<CommonParameters>]
 ```
 
 ### IdentityParameterSet
 
 ```
 Connect-MgGraph [-Identity] [-ClientId <string>] [-ContextScope <ContextScope>]
- [-Environment <string>] [-ClientTimeout <double>] [-NoWelcome] [-Break]
+ [-Environment <string>] [-ClientTimeout <double>] [-NoWelcome] [-Break] [<CommonParameters>]
 ```
 
 ### AppSecretCredentialParameterSet
@@ -46,21 +46,21 @@ Connect-MgGraph [-Identity] [-ClientId <string>] [-ContextScope <ContextScope>]
 ```
 Connect-MgGraph [-ClientSecretCredential <pscredential>] [-TenantId <string>]
  [-ContextScope <ContextScope>] [-Environment <string>] [-ClientTimeout <double>] [-NoWelcome]
- [-Break]
+ [-Break] [<CommonParameters>]
 ```
 
 ### AccessTokenParameterSet
 
 ```
 Connect-MgGraph [-AccessToken] <securestring> [-Environment <string>] [-ClientTimeout <double>]
- [-NoWelcome] [-Break]
+ [-NoWelcome] [-Break] [<CommonParameters>]
 ```
 
 ### EnvironmentVariableParameterSet
 
 ```
 Connect-MgGraph [-ContextScope <ContextScope>] [-Environment <string>] [-ClientTimeout <double>]
- [-EnvironmentVariable] [-NoWelcome] [-Break]
+ [-EnvironmentVariable] [-NoWelcome] [-Break] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -70,8 +70,12 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-You must invoke Connect-MgGraph before any commands that access Microsoft Graph.
-This cmdlet gets the access token using the Microsoft Authentication Library
+Invoke Connect-MgGraph before commands that access Microsoft Graph.
+This cmdlet obtains access tokens through Azure.Identity and the Microsoft Authentication Library (MSAL), or uses a caller-provided access token.
+Use Get-MgContext to inspect the connected account, tenant, authentication type, and permissions.
+ On Windows, interactive authentication uses Web Account Manager (WAM) by default.
+To use browser sign-in instead, run Set-MgGraphOption -DisableLoginByWAM $true before connecting with a custom -ClientId.
+WAM cannot be disabled for the default Microsoft Graph PowerShell client ID.
 
 ## EXAMPLES
 
@@ -87,15 +91,18 @@ PS C:\> Connect-MgGraph -Scopes "User.Read.All", "Group.ReadWrite.All" -UseDevic
 
 This example shows how to authenticate to graph with scopes and device.
 
-### Delegated access: Using your own access token
+### Using your own access token
 
-PS C:\> Connect-MgGraph -AccessToken $AccessToken
+PS C:\> $SecureAccessToken = ConvertTo-SecureString -String $AccessToken -AsPlainText -Force
+PS C:\> Connect-MgGraph -AccessToken $SecureAccessToken
 
-This example shows how to authenticate to graph using an access token.
+This example converts a plain-text Microsoft Graph token in $AccessToken to the SecureString required by Connect-MgGraph.
+The token can represent delegated or app-only access.
+You are responsible for acquiring a replacement when it expires.
 
 ### Delegated access: custom application for Microsoft Graph PowerShell
 
-PS C:\> Connect-MgGraph -ClientId <YOUR_NEW_APP_ID> -TenantId <YOUR_TENANT_ID>
+PS C:\> Connect-MgGraph -ClientId "YOUR_NEW_APP_ID" -TenantId "YOUR_TENANT_ID"
 
 Follow this link (https://learn.microsoft.com/en-us/powershell/microsoftgraph/authentication-commands?view=graph-powershell-1.0#using-connect-mggraph)for more information on the steps for creating custom applications.
 
@@ -175,18 +182,20 @@ If the authentication popup hangs or times out when connecting to a sovereign cl
 Disable WAM to use interactive browser sign-in instead.
 You only need to run `Set-MgGraphOption -DisableLoginByWAM $true` once; the setting persists across sessions.
 
-### Connecting to an environment as a different identity
+### Limiting token caching to the current process
 
 PS C:\> Connect-MgGraph -ContextScope Process
 
-To connect as a different identity other than CurrentUser, specify the -ContextScope parameter with the value Process.
+Use -ContextScope Process to keep tokens in memory for the current PowerShell process instead of persisting them across sessions.
+This controls token persistence, not account selection; it does not force a different identity or disable Windows single sign-on.
 
 ### Delegated access: Pre-populating the account during interactive sign-in
 
 PS C:\> Connect-MgGraph -Scopes "User.Read.All" -LoginHint "user@contoso.com"
 
-Use the -LoginHint parameter to pre-populate the account (login_hint) shown in the interactive browser sign-in prompt.
-On Windows, WAM may still display the account picker on the first sign-in for an account; later sign-ins with the same -LoginHint are silent.
+Use -LoginHint to pre-populate the account during interactive browser or WAM sign-in.
+A matching cached authentication record can be reused for that account, but an account picker, consent, or other authentication prompt may still be required.
+This parameter does not guarantee silent sign-in and is not used with -UseDeviceCode.
 
 ## PARAMETERS
 
@@ -257,7 +266,7 @@ HelpMessage: ''
 ### -CertificateSubjectName
 
 The subject distinguished name of a certificate.
-The Certificate will be retrieved from the current user's certificate store.
+The certificate is searched for in the current user's certificate store, then the local machine's certificate store.
 
 ```yaml
 Type: System.String
@@ -281,7 +290,7 @@ HelpMessage: ''
 ### -CertificateThumbprint
 
 The thumbprint of your certificate.
-The Certificate will be retrieved from the current user's certificate store.
+The certificate is searched for in the current user's certificate store, then the local machine's certificate store.
 
 ```yaml
 Type: System.String
@@ -413,7 +422,10 @@ HelpMessage: ''
 ### -ContextScope
 
 Determines the scope of authentication context.
-This accepts `Process` for the current process, or `CurrentUser` for all sessions started by user.
+`Process` keeps tokens in memory for the current PowerShell process; `CurrentUser` persists tokens for reuse across sessions.
+Delegated authentication defaults to `CurrentUser`, except on WSL where it uses `Process`.
+Certificate, client secret, managed identity, and environment-variable authentication default to `Process`.
+This controls token persistence, not account selection.
 
 ```yaml
 Type: Microsoft.Graph.PowerShell.Authentication.ContextScope
@@ -558,7 +570,7 @@ HelpMessage: ''
 
 ### -LoginHint
 
-The login hint (typically a username or email) used to pre-populate the account field during interactive browser authentication.
+The login hint (typically a username or email) used to pre-populate the account field during interactive browser or WAM authentication. A matching cached authentication record can be reused, but sign-in prompts may still be required. This parameter is not used with -UseDeviceCode.
 
 ```yaml
 Type: System.String
@@ -716,6 +728,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ### System.Object
 
+{{ Fill in the Description }}
 
 ## NOTES
 

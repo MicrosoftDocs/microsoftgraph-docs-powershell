@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Authentication.dll-Help.xml
 HelpUri: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.authentication/disconnect-graph
 Locale: en-US
 Module Name: Microsoft.Graph.Authentication
-ms.date: 07/31/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Disconnect-MgGraph
 ---
@@ -20,7 +20,7 @@ Once you're signed in, you'll remain signed in until you invoke Disconnect-MgGra
 ### __AllParameterSets
 
 ```
-Disconnect-MgGraph [-SignOutFromBroker]
+Disconnect-MgGraph [-SignOutFromBroker] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -85,6 +85,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ### Microsoft.Graph.PowerShell.Authentication.IAuthContext
 
+{{ Fill in the Description }}
 
 ## NOTES
 
