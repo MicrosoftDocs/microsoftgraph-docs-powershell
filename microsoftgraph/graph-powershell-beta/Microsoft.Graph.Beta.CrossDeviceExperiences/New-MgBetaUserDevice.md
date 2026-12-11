@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.CrossDeviceExperiences-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.crossdeviceexperiences/new-mgbetauserdevice
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.CrossDeviceExperiences
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgBetaUserDevice
 ---
@@ -23,9 +23,11 @@ Create new navigation property to devices for users
 New-MgBetaUserDevice -UserId <string> [-ResponseHeadersVariable <string>] [-AccountEnabled]
  [-AdditionalProperties <hashtable>] [-AlternativeNames <string[]>]
  [-AlternativeSecurityIds <IMicrosoftGraphAlternativeSecurityId[]>]
- [-ApproximateLastSignInDateTime <datetime>] [-Commands <IMicrosoftGraphCommand[]>]
- [-ComplianceExpirationDateTime <datetime>] [-DeletedDateTime <datetime>] [-DeviceCategory <string>]
- [-DeviceId <string>] [-DeviceMetadata <string>] [-DeviceOwnership <string>]
+ [-ApproximateLastSignInDateTime <datetime>]
+ [-CloudLicensing <IMicrosoftGraphCloudLicensingDeviceCloudLicensing>]
+ [-Commands <IMicrosoftGraphCommand[]>] [-ComplianceExpirationDateTime <datetime>]
+ [-DeletedDateTime <datetime>] [-DeviceCategory <string>] [-DeviceId <string>]
+ [-DeviceMetadata <string>] [-DeviceOwnership <string>]
  [-DeviceTemplate <IMicrosoftGraphDeviceTemplate[]>] [-DeviceVersion <int>] [-DisplayName <string>]
  [-DomainName <string>] [-EnrollmentProfileName <string>] [-EnrollmentType <string>]
  [-ExtensionAttributes <IMicrosoftGraphOnPremisesExtensionAttributes>]
@@ -42,6 +44,7 @@ New-MgBetaUserDevice -UserId <string> [-ResponseHeadersVariable <string>] [-Acco
  [-UsageRights <IMicrosoftGraphUsageRight[]>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Create
@@ -51,6 +54,7 @@ New-MgBetaUserDevice -UserId <string> -BodyParameter <IMicrosoftGraphDevice>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### CreateViaIdentityExpanded
@@ -59,9 +63,11 @@ New-MgBetaUserDevice -UserId <string> -BodyParameter <IMicrosoftGraphDevice>
 New-MgBetaUserDevice -InputObject <ICrossDeviceExperiencesIdentity>
  [-ResponseHeadersVariable <string>] [-AccountEnabled] [-AdditionalProperties <hashtable>]
  [-AlternativeNames <string[]>] [-AlternativeSecurityIds <IMicrosoftGraphAlternativeSecurityId[]>]
- [-ApproximateLastSignInDateTime <datetime>] [-Commands <IMicrosoftGraphCommand[]>]
- [-ComplianceExpirationDateTime <datetime>] [-DeletedDateTime <datetime>] [-DeviceCategory <string>]
- [-DeviceId <string>] [-DeviceMetadata <string>] [-DeviceOwnership <string>]
+ [-ApproximateLastSignInDateTime <datetime>]
+ [-CloudLicensing <IMicrosoftGraphCloudLicensingDeviceCloudLicensing>]
+ [-Commands <IMicrosoftGraphCommand[]>] [-ComplianceExpirationDateTime <datetime>]
+ [-DeletedDateTime <datetime>] [-DeviceCategory <string>] [-DeviceId <string>]
+ [-DeviceMetadata <string>] [-DeviceOwnership <string>]
  [-DeviceTemplate <IMicrosoftGraphDeviceTemplate[]>] [-DeviceVersion <int>] [-DisplayName <string>]
  [-DomainName <string>] [-EnrollmentProfileName <string>] [-EnrollmentType <string>]
  [-ExtensionAttributes <IMicrosoftGraphOnPremisesExtensionAttributes>]
@@ -78,6 +84,7 @@ New-MgBetaUserDevice -InputObject <ICrossDeviceExperiencesIdentity>
  [-UsageRights <IMicrosoftGraphUsageRight[]>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### CreateViaIdentity
@@ -87,7 +94,7 @@ New-MgBetaUserDevice -InputObject <ICrossDeviceExperiencesIdentity>
  -BodyParameter <IMicrosoftGraphDevice> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -284,6 +291,34 @@ SupportsWildcards: false
 Aliases: []
 ParameterSets:
 - Name: (All)
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -CloudLicensing
+
+deviceCloudLicensing
+To construct, see NOTES section for CLOUDLICENSING properties and create a hash table.
+
+```yaml
+Type: Microsoft.Graph.Beta.PowerShell.Models.IMicrosoftGraphCloudLicensingDeviceCloudLicensing
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: CreateViaIdentityExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+- Name: CreateExpanded
   Position: Named
   IsRequired: false
   ValueFromPipeline: false
@@ -1878,6 +1913,74 @@ Supports $filter (eq, not, ge, le).
 For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
 Read-only.
 Supports $filter (eq, ne, not, ge, le, and eq on null values) and $orderby.
+  [CloudLicensing <IMicrosoftGraphCloudLicensingDeviceCloudLicensing>]: deviceCloudLicensing
+    [(Any) <Object>]: This indicates any property can be added to this object.
+    [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: 
+      [Id <String>]: The unique identifier for an entity.
+Read-only.
+      [Allotment <IMicrosoftGraphCloudLicensingAllotment>]: allotment
+        [(Any) <Object>]: This indicates any property can be added to this object.
+        [Id <String>]: The unique identifier for an entity.
+Read-only.
+        [AllottedUnits <Int32?>]: The number of licenses contained within the allotment.
+Not nullable.
+Read-only.
+        [AssignableTo <String>]: assigneeTypes
+        [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: The list of license assignments that consume licenses from this allotment.
+Not nullable.
+        [ConsumedUnits <Int32?>]: The number of licenses that are currently consumed by assignments from this allotment.
+Not nullable.
+Read-only.
+        [ExternalServiceIdentifier <String>]: 
+        [Services <IMicrosoftGraphCloudLicensingService[]>]: The list of services that might be enabled or disabled for assignments from this allotment.
+Not nullable.
+Read-only.
+          [AssignableTo <String>]: assigneeTypes
+          [PlanId <String>]: The unique identifier of the service plan that is equal to the servicePlanId property on the related servicePlanInfo objects.
+          [PlanName <String>]: The name of the service plan that is equal to the servicePlanName property on the related servicePlanInfo objects.
+        [SkuId <String>]: Unique identifier (GUID) for the service SKU that is equal to the skuId property on the related subscribedSku object.
+Read-only.
+Supports $filter.
+        [SkuPartNumber <String>]: Unique SKU display name that is equal to the skuPartNumber on the related subscribedSku object; for example, AAD_Premium.
+Read-only.
+        [Subscriptions <IMicrosoftGraphCloudLicensingSubscription[]>]: Basic information about the subscriptions that supports this allotment.
+          [NextLifecycleDate <DateTime?>]: The date on which the current state transitions to the next state.
+          [StartDate <DateTime?>]: The date when the subscription started.
+          [State <String>]: subscriptionState
+          [SubscriptionId <String>]: Identifier for the subscription object.
+          [Tags <String>]: subscriptionTags
+        [WaitingMembers <IMicrosoftGraphCloudLicensingWaitingMember[]>]: List of over-assigned users who are in the waiting room for an allotment due to license capacity limits.
+          [Id <String>]: The unique identifier for an entity.
+Read-only.
+          [Allotment <IMicrosoftGraphCloudLicensingAllotment>]: allotment
+          [AssignedTo <IMicrosoftGraphDirectoryObject>]: directoryObject
+            [(Any) <Object>]: This indicates any property can be added to this object.
+            [Id <String>]: The unique identifier for an entity.
+Read-only.
+            [DeletedDateTime <DateTime?>]: Date and time when this object was deleted.
+Always null when the object hasn't been deleted.
+          [WaitingSinceDateTime <DateTime?>]: Indicates the moment when the user or device first waited for this license.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
+For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
+      [AssignedTo <IMicrosoftGraphDirectoryObject>]: directoryObject
+      [DisabledServicePlanIds <String[]>]: The list of disabled service plans for this assignment.
+Not nullable.
+    [UsageRights <IMicrosoftGraphCloudLicensingUsageRight[]>]: 
+      [Id <String>]: The unique identifier for an entity.
+Read-only.
+      [Allotments <IMicrosoftGraphCloudLicensingAllotment[]>]: The set of allotments associated with the assignments that combine to form this usageRight.
+      [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: The set of assignments that combine to form this usageRight, including both direct assignments and assignments inherited through group membership.
+      [ExternalServiceIdentifier <String>]: 
+      [Services <IMicrosoftGraphCloudLicensingService[]>]: Information about the services associated with the usageRight.
+Not nullable.
+Read-only.
+Supports $filter on the planId property.
+      [SkuId <String>]: Unique identifier (GUID) for the service SKU that is equal to the skuId property on the related subscribedSku object.
+Read-only.
+Supports $filter.
+      [SkuPartNumber <String>]: Unique SKU display name that is equal to the skuPartNumber on the related subscribedSku object; for example, AAD_Premium.
+Read-only.
+    [WaitingMembers <IMicrosoftGraphCloudLicensingWaitingMember[]>]: 
   [Commands <IMicrosoftGraphCommand[]>]: Set of commands sent to this device.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -1933,10 +2036,6 @@ Owners can be represented as service principals, users, or applications.
 An owner has full privileges over the device template and doesn't require other administrator roles to create, update, or delete devices from this template, as well as to add or remove template owners.
 There can be a maximum of 100 owners on a device template.
  Supports $expand.
-      [Id <String>]: The unique identifier for an entity.
-Read-only.
-      [DeletedDateTime <DateTime?>]: Date and time when this object was deleted.
-Always null when the object hasn't been deleted.
   [DeviceVersion <Int32?>]: For internal use only.
   [DisplayName <String>]: The display name for the device.
 Maximum length is 256 characters.
@@ -2062,6 +2161,75 @@ Read-only.
     [ServiceIdentifier <String>]: Identifier of the service corresponding to the usage right.
     [State <String>]: usageRightState
 
+CLOUDLICENSING `<IMicrosoftGraphCloudLicensingDeviceCloudLicensing>`: deviceCloudLicensing
+  [(Any) <Object>]: This indicates any property can be added to this object.
+  [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: 
+    [Id <String>]: The unique identifier for an entity.
+Read-only.
+    [Allotment <IMicrosoftGraphCloudLicensingAllotment>]: allotment
+      [(Any) <Object>]: This indicates any property can be added to this object.
+      [Id <String>]: The unique identifier for an entity.
+Read-only.
+      [AllottedUnits <Int32?>]: The number of licenses contained within the allotment.
+Not nullable.
+Read-only.
+      [AssignableTo <String>]: assigneeTypes
+      [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: The list of license assignments that consume licenses from this allotment.
+Not nullable.
+      [ConsumedUnits <Int32?>]: The number of licenses that are currently consumed by assignments from this allotment.
+Not nullable.
+Read-only.
+      [ExternalServiceIdentifier <String>]: 
+      [Services <IMicrosoftGraphCloudLicensingService[]>]: The list of services that might be enabled or disabled for assignments from this allotment.
+Not nullable.
+Read-only.
+        [AssignableTo <String>]: assigneeTypes
+        [PlanId <String>]: The unique identifier of the service plan that is equal to the servicePlanId property on the related servicePlanInfo objects.
+        [PlanName <String>]: The name of the service plan that is equal to the servicePlanName property on the related servicePlanInfo objects.
+      [SkuId <String>]: Unique identifier (GUID) for the service SKU that is equal to the skuId property on the related subscribedSku object.
+Read-only.
+Supports $filter.
+      [SkuPartNumber <String>]: Unique SKU display name that is equal to the skuPartNumber on the related subscribedSku object; for example, AAD_Premium.
+Read-only.
+      [Subscriptions <IMicrosoftGraphCloudLicensingSubscription[]>]: Basic information about the subscriptions that supports this allotment.
+        [NextLifecycleDate <DateTime?>]: The date on which the current state transitions to the next state.
+        [StartDate <DateTime?>]: The date when the subscription started.
+        [State <String>]: subscriptionState
+        [SubscriptionId <String>]: Identifier for the subscription object.
+        [Tags <String>]: subscriptionTags
+      [WaitingMembers <IMicrosoftGraphCloudLicensingWaitingMember[]>]: List of over-assigned users who are in the waiting room for an allotment due to license capacity limits.
+        [Id <String>]: The unique identifier for an entity.
+Read-only.
+        [Allotment <IMicrosoftGraphCloudLicensingAllotment>]: allotment
+        [AssignedTo <IMicrosoftGraphDirectoryObject>]: directoryObject
+          [(Any) <Object>]: This indicates any property can be added to this object.
+          [Id <String>]: The unique identifier for an entity.
+Read-only.
+          [DeletedDateTime <DateTime?>]: Date and time when this object was deleted.
+Always null when the object hasn't been deleted.
+        [WaitingSinceDateTime <DateTime?>]: Indicates the moment when the user or device first waited for this license.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
+For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
+    [AssignedTo <IMicrosoftGraphDirectoryObject>]: directoryObject
+    [DisabledServicePlanIds <String[]>]: The list of disabled service plans for this assignment.
+Not nullable.
+  [UsageRights <IMicrosoftGraphCloudLicensingUsageRight[]>]: 
+    [Id <String>]: The unique identifier for an entity.
+Read-only.
+    [Allotments <IMicrosoftGraphCloudLicensingAllotment[]>]: The set of allotments associated with the assignments that combine to form this usageRight.
+    [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: The set of assignments that combine to form this usageRight, including both direct assignments and assignments inherited through group membership.
+    [ExternalServiceIdentifier <String>]: 
+    [Services <IMicrosoftGraphCloudLicensingService[]>]: Information about the services associated with the usageRight.
+Not nullable.
+Read-only.
+Supports $filter on the planId property.
+    [SkuId <String>]: Unique identifier (GUID) for the service SKU that is equal to the skuId property on the related subscribedSku object.
+Read-only.
+Supports $filter.
+    [SkuPartNumber <String>]: Unique SKU display name that is equal to the skuPartNumber on the related subscribedSku object; for example, AAD_Premium.
+Read-only.
+  [WaitingMembers <IMicrosoftGraphCloudLicensingWaitingMember[]>]: 
+
 COMMANDS <IMicrosoftGraphCommand[]>: Set of commands sent to this device.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -2109,6 +2277,74 @@ Supports $filter (eq, not, ge, le).
 For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
 Read-only.
 Supports $filter (eq, ne, not, ge, le, and eq on null values) and $orderby.
+    [CloudLicensing <IMicrosoftGraphCloudLicensingDeviceCloudLicensing>]: deviceCloudLicensing
+      [(Any) <Object>]: This indicates any property can be added to this object.
+      [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: 
+        [Id <String>]: The unique identifier for an entity.
+Read-only.
+        [Allotment <IMicrosoftGraphCloudLicensingAllotment>]: allotment
+          [(Any) <Object>]: This indicates any property can be added to this object.
+          [Id <String>]: The unique identifier for an entity.
+Read-only.
+          [AllottedUnits <Int32?>]: The number of licenses contained within the allotment.
+Not nullable.
+Read-only.
+          [AssignableTo <String>]: assigneeTypes
+          [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: The list of license assignments that consume licenses from this allotment.
+Not nullable.
+          [ConsumedUnits <Int32?>]: The number of licenses that are currently consumed by assignments from this allotment.
+Not nullable.
+Read-only.
+          [ExternalServiceIdentifier <String>]: 
+          [Services <IMicrosoftGraphCloudLicensingService[]>]: The list of services that might be enabled or disabled for assignments from this allotment.
+Not nullable.
+Read-only.
+            [AssignableTo <String>]: assigneeTypes
+            [PlanId <String>]: The unique identifier of the service plan that is equal to the servicePlanId property on the related servicePlanInfo objects.
+            [PlanName <String>]: The name of the service plan that is equal to the servicePlanName property on the related servicePlanInfo objects.
+          [SkuId <String>]: Unique identifier (GUID) for the service SKU that is equal to the skuId property on the related subscribedSku object.
+Read-only.
+Supports $filter.
+          [SkuPartNumber <String>]: Unique SKU display name that is equal to the skuPartNumber on the related subscribedSku object; for example, AAD_Premium.
+Read-only.
+          [Subscriptions <IMicrosoftGraphCloudLicensingSubscription[]>]: Basic information about the subscriptions that supports this allotment.
+            [NextLifecycleDate <DateTime?>]: The date on which the current state transitions to the next state.
+            [StartDate <DateTime?>]: The date when the subscription started.
+            [State <String>]: subscriptionState
+            [SubscriptionId <String>]: Identifier for the subscription object.
+            [Tags <String>]: subscriptionTags
+          [WaitingMembers <IMicrosoftGraphCloudLicensingWaitingMember[]>]: List of over-assigned users who are in the waiting room for an allotment due to license capacity limits.
+            [Id <String>]: The unique identifier for an entity.
+Read-only.
+            [Allotment <IMicrosoftGraphCloudLicensingAllotment>]: allotment
+            [AssignedTo <IMicrosoftGraphDirectoryObject>]: directoryObject
+              [(Any) <Object>]: This indicates any property can be added to this object.
+              [Id <String>]: The unique identifier for an entity.
+Read-only.
+              [DeletedDateTime <DateTime?>]: Date and time when this object was deleted.
+Always null when the object hasn't been deleted.
+            [WaitingSinceDateTime <DateTime?>]: Indicates the moment when the user or device first waited for this license.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
+For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
+        [AssignedTo <IMicrosoftGraphDirectoryObject>]: directoryObject
+        [DisabledServicePlanIds <String[]>]: The list of disabled service plans for this assignment.
+Not nullable.
+      [UsageRights <IMicrosoftGraphCloudLicensingUsageRight[]>]: 
+        [Id <String>]: The unique identifier for an entity.
+Read-only.
+        [Allotments <IMicrosoftGraphCloudLicensingAllotment[]>]: The set of allotments associated with the assignments that combine to form this usageRight.
+        [Assignments <IMicrosoftGraphCloudLicensingAssignment[]>]: The set of assignments that combine to form this usageRight, including both direct assignments and assignments inherited through group membership.
+        [ExternalServiceIdentifier <String>]: 
+        [Services <IMicrosoftGraphCloudLicensingService[]>]: Information about the services associated with the usageRight.
+Not nullable.
+Read-only.
+Supports $filter on the planId property.
+        [SkuId <String>]: Unique identifier (GUID) for the service SKU that is equal to the skuId property on the related subscribedSku object.
+Read-only.
+Supports $filter.
+        [SkuPartNumber <String>]: Unique SKU display name that is equal to the skuPartNumber on the related subscribedSku object; for example, AAD_Premium.
+Read-only.
+      [WaitingMembers <IMicrosoftGraphCloudLicensingWaitingMember[]>]: 
     [Commands <IMicrosoftGraphCommand[]>]: Set of commands sent to this device.
       [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -2205,10 +2441,6 @@ Supports $filter (eq, ne, not, startsWith).
 Read-only.
 Nullable.
 Supports $expand.
-      [Id <String>]: The unique identifier for an entity.
-Read-only.
-      [DeletedDateTime <DateTime?>]: Date and time when this object was deleted.
-Always null when the object hasn't been deleted.
     [Model <String>]: Model of the device.
 Read-only.
     [Name <String>]: Friendly name of the device.
