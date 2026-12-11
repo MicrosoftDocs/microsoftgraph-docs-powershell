@@ -376,8 +376,8 @@ BODYPARAMETER `<IPaths1Yuu517DevicesMicrosoftGraphProvisionPostRequestbodyConten
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/invoke-mgprovisiondevice)
-- [](https://learn.microsoft.com/graph/api/device-provision?view=graph-rest-1.0)
+- [Invoke-MgProvisionDevice](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/invoke-mgprovisiondevice)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/device-provision?view=graph-rest-1.0)
 
 
 
