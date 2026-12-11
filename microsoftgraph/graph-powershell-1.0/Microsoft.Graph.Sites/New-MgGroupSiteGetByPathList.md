@@ -28763,7 +28763,7 @@ For more information, see RFC 8291 Section 3.
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.sites/new-mggroupsitegetbypathlist)
+- [New-MgGroupSiteGetByPathList](https://learn.microsoft.com/powershell/module/microsoft.graph.sites/new-mggroupsitegetbypathlist)
 
 
 
