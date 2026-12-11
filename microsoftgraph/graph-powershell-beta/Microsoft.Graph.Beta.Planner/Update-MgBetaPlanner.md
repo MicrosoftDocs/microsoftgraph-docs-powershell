@@ -51,16 +51,6 @@ This cmdlet has the following aliases,
 
 Update the properties of a planner object.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -3319,6 +3309,7 @@ Read-only.
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/update-mgbetaplanner)
 - [](https://learn.microsoft.com/graph/api/planner-update?view=graph-rest-beta)
+
 
 
 

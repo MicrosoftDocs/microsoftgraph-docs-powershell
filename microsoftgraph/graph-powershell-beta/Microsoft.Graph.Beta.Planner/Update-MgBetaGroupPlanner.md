@@ -71,16 +71,6 @@ This cmdlet has the following aliases,
 
 Update the properties of a plannerGroup object.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -1993,6 +1983,7 @@ Nullable.
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/update-mgbetagroupplanner)
 - [](https://learn.microsoft.com/graph/api/plannergroup-update?view=graph-rest-beta)
+
 
 
 

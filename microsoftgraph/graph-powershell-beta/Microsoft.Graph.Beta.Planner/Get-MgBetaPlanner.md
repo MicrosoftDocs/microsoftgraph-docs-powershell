@@ -38,16 +38,6 @@ This cmdlet has the following aliases,
 
 Read the properties and relationships of planner object.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -Break
@@ -288,6 +278,7 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/get-mgbetaplanner)
 - [](https://learn.microsoft.com/graph/api/planner-get?view=graph-rest-beta)
+
 
 
 
