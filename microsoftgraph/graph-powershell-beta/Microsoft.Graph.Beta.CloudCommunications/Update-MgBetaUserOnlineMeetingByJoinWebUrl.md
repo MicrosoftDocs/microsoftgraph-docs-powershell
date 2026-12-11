@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.CloudCommunications-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.cloudcommunications/update-mgbetauseronlinemeetingbyjoinweburl
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.CloudCommunications
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaUserOnlineMeetingByJoinWebUrl
 ---
@@ -49,6 +49,7 @@ Update-MgBetaUserOnlineMeetingByJoinWebUrl -JoinWebUrl <string> -UserId <string>
  [-WatermarkProtection <IMicrosoftGraphWatermarkProtectionValues>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### UpdateViaIdentityExpanded
@@ -83,6 +84,7 @@ Update-MgBetaUserOnlineMeetingByJoinWebUrl -InputObject <ICloudCommunicationsIde
  [-WatermarkProtection <IMicrosoftGraphWatermarkProtectionValues>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Update
@@ -92,7 +94,7 @@ Update-MgBetaUserOnlineMeetingByJoinWebUrl -JoinWebUrl <string> -UserId <string>
  -BodyParameter <IMicrosoftGraphOnlineMeeting> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### UpdateViaIdentity
@@ -102,7 +104,7 @@ Update-MgBetaUserOnlineMeetingByJoinWebUrl -InputObject <ICloudCommunicationsIde
  -BodyParameter <IMicrosoftGraphOnlineMeeting> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -2067,6 +2069,7 @@ Read-only.
       [Title <String>]: 
     [Text <String>]: 
     [Title <String>]: 
+  [RecapUrl <String>]: 
   [Viewpoint <IMicrosoftGraphCallAiInsightViewPoint>]: callAiInsightViewPoint
     [(Any) <Object>]: This indicates any property can be added to this object.
     [MentionEvents <IMicrosoftGraphMentionEvent[]>]: 
@@ -2307,6 +2310,7 @@ Read-only.
         [Title <String>]: 
       [Text <String>]: 
       [Title <String>]: 
+    [RecapUrl <String>]: 
     [Viewpoint <IMicrosoftGraphCallAiInsightViewPoint>]: callAiInsightViewPoint
       [(Any) <Object>]: This indicates any property can be added to this object.
       [MentionEvents <IMicrosoftGraphMentionEvent[]>]: 
