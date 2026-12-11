@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Users-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.users/invoke-mgviewusersettingworkhourandlocationoccurrence
 Locale: en-US
 Module Name: Microsoft.Graph.Users
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Invoke-MgViewUserSettingWorkHourAndLocationOccurrence
 ---
@@ -13,7 +13,7 @@ title: Invoke-MgViewUserSettingWorkHourAndLocationOccurrence
 
 ## SYNOPSIS
 
-Get work plan occurrences from your own work plan within a specified date range.
+Get work plan occurrences from a user's work plan within a specified date range.
 This function requires the startDateTime and endDateTime parameters.
 
 > [!NOTE]
@@ -29,7 +29,7 @@ Invoke-MgViewUserSettingWorkHourAndLocationOccurrence -EndDateTime <string> -Sta
  [-Search <string>] [-Skip <int>] [-Sort <string[]>] [-Top <int>]
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
- [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials]
+ [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [<CommonParameters>]
 ```
 
 ### ViewViaIdentity
@@ -40,7 +40,7 @@ Invoke-MgViewUserSettingWorkHourAndLocationOccurrence -InputObject <IUsersIdenti
  [-Skip <int>] [-Sort <string[]>] [-Top <int>] [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials]
+ [-ProxyUseDefaultCredentials] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -50,7 +50,7 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Get work plan occurrences from your own work plan within a specified date range.
+Get work plan occurrences from a user's work plan within a specified date range.
 This function requires the startDateTime and endDateTime parameters.
 
 ## EXAMPLES
