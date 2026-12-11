@@ -643,7 +643,7 @@ For example, in the access reviews decisions API, this property might record the
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/new-mgbetaplannertaskv2userassignment)
+- [New-MgBetaPlannerTaskV2UserAssignment](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/new-mgbetaplannertaskv2userassignment)
 
 
 

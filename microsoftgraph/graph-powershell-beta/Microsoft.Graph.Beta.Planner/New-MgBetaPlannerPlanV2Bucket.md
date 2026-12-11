@@ -754,7 +754,7 @@ For example, in the access reviews decisions API, this property might record the
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/new-mgbetaplannerplanv2bucket)
+- [New-MgBetaPlannerPlanV2Bucket](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/new-mgbetaplannerplanv2bucket)
 
 
 

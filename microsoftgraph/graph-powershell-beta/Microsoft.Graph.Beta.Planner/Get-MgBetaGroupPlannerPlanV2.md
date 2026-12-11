@@ -575,8 +575,8 @@ INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/get-mgbetagroupplannerplanv2)
-- [](https://learn.microsoft.com/graph/api/plannergroup-list-plans_v2?view=graph-rest-beta)
+- [Get-MgBetaGroupPlannerPlanV2](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/get-mgbetagroupplannerplanv2)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/plannergroup-list-plans_v2?view=graph-rest-beta)
 
 
 
