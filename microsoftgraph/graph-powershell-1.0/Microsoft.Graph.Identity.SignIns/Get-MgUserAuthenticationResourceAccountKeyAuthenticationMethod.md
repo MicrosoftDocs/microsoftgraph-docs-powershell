@@ -61,16 +61,6 @@ This cmdlet has the following aliases,
 
 Read the properties and relationships of a resourceAccountKeyAuthenticationMethod object.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -All
@@ -633,6 +623,7 @@ INPUTOBJECT `<IIdentitySignInsIdentity>`: Identity Parameter
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.signins/get-mguserauthenticationresourceaccountkeyauthenticationmethod)
 - [](https://learn.microsoft.com/graph/api/resourceaccountkeyauthenticationmethod-get?view=graph-rest-1.0)
 - [](https://learn.microsoft.com/graph/api/authentication-list-resourceaccountkeyauthenticationmethods?view=graph-rest-1.0)
+
 
 
 
