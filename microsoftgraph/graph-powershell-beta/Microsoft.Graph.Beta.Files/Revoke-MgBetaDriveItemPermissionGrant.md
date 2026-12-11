@@ -83,8 +83,9 @@ Revoking a grant removes the recipient from this sharing link only; it doesn't r
 | Application | Files.ReadWrite.All, Sites.ReadWrite.All,  |
 
 ## EXAMPLES
+### Example 1: Code snippet
 
-### EXAMPLE 1
+```powershell
 
 Import-Module Microsoft.Graph.Beta.Files
 
@@ -97,6 +98,10 @@ $params = @{
 }
 
 Revoke-MgBetaDriveItemPermissionGrant -DriveId $driveId -DriveItemId $driveItemId -PermissionId $permissionId -BodyParameter $params
+
+```
+This example shows how to use the Revoke-MgBetaDriveItemPermissionGrant Cmdlet.
+
 
 ## PARAMETERS
 
