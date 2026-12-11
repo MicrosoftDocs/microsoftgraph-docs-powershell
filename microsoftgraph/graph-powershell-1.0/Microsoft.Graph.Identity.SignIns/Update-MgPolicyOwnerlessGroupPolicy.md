@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Identity.SignIns-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.identity.signins/update-mgpolicyownerlessgrouppolicy
 Locale: en-US
 Module Name: Microsoft.Graph.Identity.SignIns
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgPolicyOwnerlessGroupPolicy
 ---
@@ -18,9 +18,6 @@ If the policy doesn't exist, it creates a new one; if the policy exists, it upda
 To disable the policy, set isEnabled to false.
 Setting isEnabled to false clears the values of all other policy parameters.
 
-> [!NOTE]
-> To view the beta release of this cmdlet, view [Update-MgBetaPolicyOwnerlessGroupPolicy](/powershell/module/Microsoft.Graph.Beta.Identity.SignIns/Update-MgBetaPolicyOwnerlessGroupPolicy?view=graph-powershell-beta)
-
 ## SYNTAX
 
 ### UpdateExpanded (Default)
@@ -33,6 +30,7 @@ Update-MgPolicyOwnerlessGroupPolicy [-ResponseHeadersVariable <string>]
  [-TargetOwners <IMicrosoftGraphTargetOwners>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Update
@@ -42,6 +40,7 @@ Update-MgPolicyOwnerlessGroupPolicy -BodyParameter <IMicrosoftGraphOwnerlessGrou
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -57,9 +56,8 @@ To disable the policy, set isEnabled to false.
 Setting isEnabled to false clears the values of all other policy parameters.
 
 ## EXAMPLES
-### Example 1: Code snippet
 
-```powershell
+### EXAMPLE 1
 
 Import-Module Microsoft.Graph.Identity.SignIns
 
@@ -68,10 +66,6 @@ $params = @{
 }
 
 Update-MgPolicyOwnerlessGroupPolicy -BodyParameter $params
-
-```
-This example shows how to use the Update-MgPolicyOwnerlessGroupPolicy Cmdlet.
-
 
 ## PARAMETERS
 
@@ -538,7 +532,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphOwnerlessGroupPolicy>`: ownerlessGroupPolicy
+BODYPARAMETER <IMicrosoftGraphOwnerlessGroupPolicy>: ownerlessGroupPolicy
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -567,14 +561,14 @@ When notifyMembers is all, all members are eligible for ownership and this colle
 When notifyMembers is allowSelected, only members in these security groups are eligible.
 When notifyMembers is blockSelected, members in these security groups are excluded.
 
-EMAILINFO `<IMicrosoftGraphEmailDetails>`: emailDetails
+EMAILINFO <IMicrosoftGraphEmailDetails>: emailDetails
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Body <String>]: The body content of the notification email in plain text format.
   [SenderEmailAddress <String>]: The email address of the sender for notification emails.
 Shared mailboxes aren't supported.
   [Subject <String>]: The subject line of the notification email.
 
-TARGETOWNERS `<IMicrosoftGraphTargetOwners>`: targetOwners
+TARGETOWNERS <IMicrosoftGraphTargetOwners>: targetOwners
   [(Any) <Object>]: This indicates any property can be added to this object.
   [NotifyMembers <String>]: notifyMembers
   [SecurityGroups <String[]>]: The collection of IDs for security groups used for allowing or blocking filtering.
@@ -585,27 +579,5 @@ When notifyMembers is blockSelected, members in these security groups are exclud
 
 ## RELATED LINKS
 
-- [Update-MgPolicyOwnerlessGroupPolicy](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.signins/update-mgpolicyownerlessgrouppolicy)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/ownerlessgrouppolicy-upsert?view=graph-rest-1.0)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.signins/update-mgpolicyownerlessgrouppolicy)
+- [](https://learn.microsoft.com/graph/api/ownerlessgrouppolicy-upsert?view=graph-rest-1.0)
