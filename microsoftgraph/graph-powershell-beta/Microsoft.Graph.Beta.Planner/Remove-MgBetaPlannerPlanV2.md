@@ -46,16 +46,6 @@ This cmdlet has the following aliases,
 
 Delete a plan object.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -Break
@@ -417,6 +407,7 @@ INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/remove-mgbetaplannerplanv2)
 - [](https://learn.microsoft.com/graph/api/planneruser-delete-v2?view=graph-rest-beta)
+
 
 
 
