@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Beta.Reports
-Module Guid: 6ac7fc92-d88c-45cf-aa71-578950ed7fcb
+Module Guid: 87d0d6fd-eb24-4acb-9e29-c1694bf9ea4c
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.beta.reports/?view=graph-powershell-beta
 Help Version: 1.0.0.0
 Locale: en-US
@@ -18,6 +18,8 @@ Microsoft Graph PowerShell Cmdlets
 ### [Disable-MgBetaAdminReportSettingSharePointApiUsageReport](Disable-MgBetaAdminReportSettingSharePointApiUsageReport.md)
 
 ### [Enable-MgBetaAdminReportSettingSharePointApiUsageReport](Enable-MgBetaAdminReportSettingSharePointApiUsageReport.md)
+
+### [Export-MgBetaReportPartnerBillingAggregatedUsageBilled](Export-MgBetaReportPartnerBillingAggregatedUsageBilled.md)
 
 ### [Export-MgBetaReportPartnerBillingReconciliationBilled](Export-MgBetaReportPartnerBillingReconciliationBilled.md)
 
@@ -461,6 +463,10 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Get-MgBetaReportPartnerBilling](Get-MgBetaReportPartnerBilling.md)
 
+### [Get-MgBetaReportPartnerBillingAggregatedUsage](Get-MgBetaReportPartnerBillingAggregatedUsage.md)
+
+### [Get-MgBetaReportPartnerBillingAggregatedUsageBilled](Get-MgBetaReportPartnerBillingAggregatedUsageBilled.md)
+
 ### [Get-MgBetaReportPartnerBillingManifest](Get-MgBetaReportPartnerBillingManifest.md)
 
 ### [Get-MgBetaReportPartnerBillingManifestCount](Get-MgBetaReportPartnerBillingManifestCount.md)
@@ -793,6 +799,10 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Remove-MgBetaReportPartnerBilling](Remove-MgBetaReportPartnerBilling.md)
 
+### [Remove-MgBetaReportPartnerBillingAggregatedUsage](Remove-MgBetaReportPartnerBillingAggregatedUsage.md)
+
+### [Remove-MgBetaReportPartnerBillingAggregatedUsageBilled](Remove-MgBetaReportPartnerBillingAggregatedUsageBilled.md)
+
 ### [Remove-MgBetaReportPartnerBillingManifest](Remove-MgBetaReportPartnerBillingManifest.md)
 
 ### [Remove-MgBetaReportPartnerBillingOperation](Remove-MgBetaReportPartnerBillingOperation.md)
@@ -850,6 +860,10 @@ Microsoft Graph PowerShell Cmdlets
 ### [Update-MgBetaReportMicrosoftAppFileStorageContainerUsageSummaryUsageGraphBPreDataLocationUsageByApp](Update-MgBetaReportMicrosoftAppFileStorageContainerUsageSummaryUsageGraphBPreDataLocationUsageByApp.md)
 
 ### [Update-MgBetaReportPartnerBilling](Update-MgBetaReportPartnerBilling.md)
+
+### [Update-MgBetaReportPartnerBillingAggregatedUsage](Update-MgBetaReportPartnerBillingAggregatedUsage.md)
+
+### [Update-MgBetaReportPartnerBillingAggregatedUsageBilled](Update-MgBetaReportPartnerBillingAggregatedUsageBilled.md)
 
 ### [Update-MgBetaReportPartnerBillingManifest](Update-MgBetaReportPartnerBillingManifest.md)
 

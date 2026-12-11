@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Reports-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/invoke-mgbetadismissauditlogsignin
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Reports
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Invoke-MgBetaDismissAuditLogSignIn
 ---
@@ -16,9 +16,6 @@ title: Invoke-MgBetaDismissAuditLogSignIn
 Mark an event in Microsoft Entra sign-in logs as dismissed.
 For details about investigating Identity Protection risks, see How to investigate risk.
 
-> [!NOTE]
-> To view the v1.0 release of this cmdlet, view [Invoke-MgDismissAuditLogSignIn](/powershell/module/Microsoft.Graph.Reports/Invoke-MgDismissAuditLogSignIn?view=graph-powershell-1.0)
-
 ## SYNTAX
 
 ### DismissExpanded (Default)
@@ -28,6 +25,7 @@ Invoke-MgBetaDismissAuditLogSignIn [-ResponseHeadersVariable <string>]
  [-AdditionalProperties <hashtable>] [-RequestIds <string[]>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Dismiss
@@ -38,6 +36,7 @@ Invoke-MgBetaDismissAuditLogSignIn
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

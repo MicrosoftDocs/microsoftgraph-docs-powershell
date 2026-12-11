@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Reports-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/export-mgbetareportpartnerbillingreconciliationunbilled
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Reports
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Export-MgBetaReportPartnerBillingReconciliationUnbilled
 ---
@@ -15,9 +15,6 @@ title: Export-MgBetaReportPartnerBillingReconciliationUnbilled
 
 Export the unbilled invoice reconciliation data for a specific billing period and a given currency.
 
-> [!NOTE]
-> To view the v1.0 release of this cmdlet, view [Export-MgReportPartnerBillingReconciliationUnbilled](/powershell/module/Microsoft.Graph.Reports/Export-MgReportPartnerBillingReconciliationUnbilled?view=graph-powershell-1.0)
-
 ## SYNTAX
 
 ### ExportExpanded (Default)
@@ -27,7 +24,7 @@ Export-MgBetaReportPartnerBillingReconciliationUnbilled [-ResponseHeadersVariabl
  [-AdditionalProperties <hashtable>] [-AttributeSet <string>] [-BillingPeriod <string>]
  [-CurrencyCode <string>] [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Export
@@ -38,6 +35,7 @@ Export-MgBetaReportPartnerBillingReconciliationUnbilled
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

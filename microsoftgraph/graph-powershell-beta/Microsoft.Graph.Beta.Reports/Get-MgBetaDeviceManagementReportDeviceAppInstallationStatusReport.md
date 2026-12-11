@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Reports-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/get-mgbetadevicemanagementreportdeviceappinstallationstatusreport
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Reports
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Get-MgBetaDeviceManagementReportDeviceAppInstallationStatusReport
 ---
@@ -14,9 +14,6 @@ title: Get-MgBetaDeviceManagementReportDeviceAppInstallationStatusReport
 ## SYNOPSIS
 
 Invoke action retrieveDeviceAppInstallationStatusReport
-
-> [!NOTE]
-> To view the v1.0 release of this cmdlet, view [Get-MgDeviceManagementReportDeviceAppInstallationStatusReport](/powershell/module/Microsoft.Graph.Reports/Get-MgDeviceManagementReportDeviceAppInstallationStatusReport?view=graph-powershell-1.0)
 
 ## SYNTAX
 
@@ -30,6 +27,7 @@ Get-MgBetaDeviceManagementReportDeviceAppInstallationStatusReport -OutFile <stri
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Retrieve
@@ -40,6 +38,7 @@ Get-MgBetaDeviceManagementReportDeviceAppInstallationStatusReport -OutFile <stri
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

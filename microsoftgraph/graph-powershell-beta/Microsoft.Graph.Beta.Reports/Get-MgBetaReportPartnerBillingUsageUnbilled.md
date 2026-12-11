@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Reports-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/get-mgbetareportpartnerbillingusageunbilled
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Reports
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Get-MgBetaReportPartnerBillingUsageUnbilled
 ---
@@ -15,9 +15,6 @@ title: Get-MgBetaReportPartnerBillingUsageUnbilled
 
 Represents details for unbilled Azure usage data.
 
-> [!NOTE]
-> To view the v1.0 release of this cmdlet, view [Get-MgReportPartnerBillingUsageUnbilled](/powershell/module/Microsoft.Graph.Reports/Get-MgReportPartnerBillingUsageUnbilled?view=graph-powershell-1.0)
-
 ## SYNTAX
 
 ### Get (Default)
@@ -26,7 +23,7 @@ Represents details for unbilled Azure usage data.
 Get-MgBetaReportPartnerBillingUsageUnbilled [-ExpandProperty <string[]>] [-Property <string[]>]
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
- [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials]
+ [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [<CommonParameters>]
 ```
 
 ## ALIASES

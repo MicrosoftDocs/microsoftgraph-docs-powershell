@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Reports-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/new-mgbetareportpartnerbillingmanifest
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Reports
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgBetaReportPartnerBillingManifest
 ---
@@ -14,9 +14,6 @@ title: New-MgBetaReportPartnerBillingManifest
 ## SYNOPSIS
 
 Create new navigation property to manifests for reports
-
-> [!NOTE]
-> To view the v1.0 release of this cmdlet, view [New-MgReportPartnerBillingManifest](/powershell/module/Microsoft.Graph.Reports/New-MgReportPartnerBillingManifest?view=graph-powershell-1.0)
 
 ## SYNTAX
 
@@ -30,7 +27,7 @@ New-MgBetaReportPartnerBillingManifest [-ResponseHeadersVariable <string>]
  [-PartnerTenantId <string>] [-RootDirectory <string>] [-SasToken <string>]
  [-SchemaVersion <string>] [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Create
@@ -40,6 +37,7 @@ New-MgBetaReportPartnerBillingManifest -BodyParameter <IMicrosoftGraphPartnersBi
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
