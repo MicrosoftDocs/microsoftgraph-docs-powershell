@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Sites-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.sites/revoke-mgbetasitepermissiongrant
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Sites
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Revoke-MgBetaSitePermissionGrant
 ---
@@ -13,7 +13,9 @@ title: Revoke-MgBetaSitePermissionGrant
 
 ## SYNOPSIS
 
-Revoke access to a listItem or driveItem granted via a sharing link by removing the specified recipient from the link.
+Revoke access to a listItem or driveItem granted via a sharing link by removing the specified driveRecipient entries from the link.
+Recipients who already redeemed the link and recipients who only received an invitation both lose access.
+Revoking a grant removes the recipient from this sharing link only; it doesn't remove any access the recipient has through a different sharing link, a direct grant, or membership in a group that has access.
 
 ## SYNTAX
 
@@ -25,6 +27,7 @@ Revoke-MgBetaSitePermissionGrant -PermissionId <string> -SiteId <string>
  [-Grantees <IMicrosoftGraphDriveRecipient[]>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Revoke
@@ -35,6 +38,7 @@ Revoke-MgBetaSitePermissionGrant -PermissionId <string> -SiteId <string>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### RevokeViaIdentityExpanded
@@ -44,7 +48,7 @@ Revoke-MgBetaSitePermissionGrant -InputObject <ISitesIdentity> [-ResponseHeaders
  [-AdditionalProperties <hashtable>] [-Grantees <IMicrosoftGraphDriveRecipient[]>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### RevokeViaIdentity
@@ -55,6 +59,7 @@ Revoke-MgBetaSitePermissionGrant -InputObject <ISitesIdentity>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -64,7 +69,9 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Revoke access to a listItem or driveItem granted via a sharing link by removing the specified recipient from the link.
+Revoke access to a listItem or driveItem granted via a sharing link by removing the specified driveRecipient entries from the link.
+Recipients who already redeemed the link and recipients who only received an invitation both lose access.
+Revoking a grant removes the recipient from this sharing link only; it doesn't remove any access the recipient has through a different sharing link, a direct grant, or membership in a group that has access.
 
 ## PARAMETERS
 
