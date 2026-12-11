@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Teams-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/new-mgbetateamscheduletimeoff
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Teams
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgBetaTeamScheduleTimeOff
 ---
@@ -14,9 +14,6 @@ title: New-MgBetaTeamScheduleTimeOff
 ## SYNOPSIS
 
 Create a new timeOff instance in a schedule.
-
-> [!NOTE]
-> To view the v1.0 release of this cmdlet, view [New-MgTeamScheduleTimeOff](/powershell/module/Microsoft.Graph.Teams/New-MgTeamScheduleTimeOff?view=graph-powershell-1.0)
 
 ## SYNTAX
 
@@ -31,6 +28,7 @@ New-MgBetaTeamScheduleTimeOff -TeamId <string> [-ResponseHeadersVariable <string
  [-UserInfo <IMicrosoftGraphShiftsUserInfo>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Create
@@ -40,6 +38,7 @@ New-MgBetaTeamScheduleTimeOff -TeamId <string> -BodyParameter <IMicrosoftGraphTi
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### CreateViaIdentityExpanded
@@ -53,6 +52,7 @@ New-MgBetaTeamScheduleTimeOff -InputObject <ITeamsIdentity> [-ResponseHeadersVar
  [-UserInfo <IMicrosoftGraphShiftsUserInfo>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### CreateViaIdentity
@@ -62,6 +62,7 @@ New-MgBetaTeamScheduleTimeOff -InputObject <ITeamsIdentity> -BodyParameter <IMic
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -73,18 +74,9 @@ This cmdlet has the following aliases,
 
 Create a new timeOff instance in a schedule.
 
-**Permissions**
-
-| Permission type | Permissions (from least to most privileged) |
-| --------------- | ------------------------------------------  |
-| Delegated (work or school account) | Schedule.ReadWrite.All, Group.ReadWrite.All,  |
-| Delegated (personal Microsoft account) | Not supported |
-| Application | Schedule.ReadWrite.All,  |
-
 ## EXAMPLES
-### Example 1: Code snippet
 
-```powershell
+### EXAMPLE 1
 
 Import-Module Microsoft.Graph.Beta.Teams
 
@@ -105,10 +97,6 @@ $params = @{
 }
 
 New-MgBetaTeamScheduleTimeOff -TeamId $teamId -BodyParameter $params
-
-```
-This example shows how to use the New-MgBetaTeamScheduleTimeOff Cmdlet.
-
 
 ## PARAMETERS
 
@@ -720,7 +708,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphTimeOff>`: timeOff
+BODYPARAMETER <IMicrosoftGraphTimeOff>: timeOff
   [(Any) <Object>]: This indicates any property can be added to this object.
   [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -758,7 +746,7 @@ Required.
 Required.
     [UserId <String>]: ID of the user.
 
-CREATEDBY `<IMicrosoftGraphIdentitySet>`: identitySet
+CREATEDBY <IMicrosoftGraphIdentitySet>: identitySet
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Application <IMicrosoftGraphIdentity>]: identity
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -770,7 +758,7 @@ For example, in the access reviews decisions API, this property might record the
   [Device <IMicrosoftGraphIdentity>]: identity
   [User <IMicrosoftGraphIdentity>]: identity
 
-DRAFTTIMEOFF `<IMicrosoftGraphTimeOffItem>`: timeOffItem
+DRAFTTIMEOFF <IMicrosoftGraphTimeOffItem>: timeOffItem
   [(Any) <Object>]: This indicates any property can be added to this object.
   [EndDateTime <DateTime?>]: 
   [StartDateTime <DateTime?>]: 
@@ -778,7 +766,7 @@ DRAFTTIMEOFF `<IMicrosoftGraphTimeOffItem>`: timeOffItem
   [TimeOffReasonId <String>]: ID of the timeOffReason for this timeOffItem.
 Required.
 
-INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
+INPUTOBJECT <ITeamsIdentity>: Identity Parameter
   [AssociatedTeamInfoId <String>]: The unique identifier of associatedTeamInfo
   [ChannelId <String>]: The unique identifier of channel
   [ChatId <String>]: The unique identifier of chat
@@ -789,11 +777,13 @@ INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
   [DayNoteId <String>]: The unique identifier of dayNote
   [DeletedChatId <String>]: The unique identifier of deletedChat
   [DeletedTeamId <String>]: The unique identifier of deletedTeam
+  [DisplayName <String>]: Alternate key of teamworkCustomEmoji
   [GroupId <String>]: The unique identifier of group
   [OfferShiftRequestId <String>]: The unique identifier of offerShiftRequest
   [OpenShiftChangeRequestId <String>]: The unique identifier of openShiftChangeRequest
   [OpenShiftId <String>]: The unique identifier of openShift
   [PinnedChatMessageInfoId <String>]: The unique identifier of pinnedChatMessageInfo
+  [PlanId <String>]: The unique identifier of plan
   [PlannerBucketId <String>]: The unique identifier of plannerBucket
   [PlannerGoalId <String>]: The unique identifier of plannerGoal
   [PlannerHistoryItemId <String>]: The unique identifier of plannerHistoryItem
@@ -816,7 +806,7 @@ INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
   [TeamsAppInstallationId <String>]: The unique identifier of teamsAppInstallation
   [TeamsAsyncOperationId <String>]: The unique identifier of teamsAsyncOperation
   [TeamsTabId <String>]: The unique identifier of teamsTab
-  [TeamworkCustomEmojiDisplayName <String>]: The unique identifier of teamworkCustomEmoji
+  [TeamworkCustomEmojiId <String>]: The unique identifier of teamworkCustomEmoji
   [TeamworkDeviceId <String>]: The unique identifier of teamworkDevice
   [TeamworkDeviceOperationId <String>]: The unique identifier of teamworkDeviceOperation
   [TeamworkSectionId <String>]: The unique identifier of teamworkSection
@@ -832,7 +822,7 @@ INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
   [UserScopeTeamsAppInstallationId <String>]: The unique identifier of userScopeTeamsAppInstallation
   [WorkforceIntegrationId <String>]: The unique identifier of workforceIntegration
 
-LASTMODIFIEDBY `<IMicrosoftGraphIdentitySet>`: identitySet
+LASTMODIFIEDBY <IMicrosoftGraphIdentitySet>: identitySet
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Application <IMicrosoftGraphIdentity>]: identity
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -844,7 +834,7 @@ For example, in the access reviews decisions API, this property might record the
   [Device <IMicrosoftGraphIdentity>]: identity
   [User <IMicrosoftGraphIdentity>]: identity
 
-SHAREDTIMEOFF `<IMicrosoftGraphTimeOffItem>`: timeOffItem
+SHAREDTIMEOFF <IMicrosoftGraphTimeOffItem>: timeOffItem
   [(Any) <Object>]: This indicates any property can be added to this object.
   [EndDateTime <DateTime?>]: 
   [StartDateTime <DateTime?>]: 
@@ -852,13 +842,13 @@ SHAREDTIMEOFF `<IMicrosoftGraphTimeOffItem>`: timeOffItem
   [TimeOffReasonId <String>]: ID of the timeOffReason for this timeOffItem.
 Required.
 
-TEAMINFO `<IMicrosoftGraphShiftsTeamInfo>`: shiftsTeamInfo
+TEAMINFO <IMicrosoftGraphShiftsTeamInfo>: shiftsTeamInfo
   [(Any) <Object>]: This indicates any property can be added to this object.
   [DisplayName <String>]: The display name for the team.
 Required.
   [TeamId <String>]: ID of the team.
 
-USERINFO `<IMicrosoftGraphShiftsUserInfo>`: shiftsUserInfo
+USERINFO <IMicrosoftGraphShiftsUserInfo>: shiftsUserInfo
   [(Any) <Object>]: This indicates any property can be added to this object.
   [DisplayName <String>]: The display name for the user.
 Required.
@@ -867,27 +857,5 @@ Required.
 
 ## RELATED LINKS
 
-- [New-MgBetaTeamScheduleTimeOff](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/new-mgbetateamscheduletimeoff)
-- [Graph API Reference](https://learn.microsoft.com/graph/api/schedule-post-timesoff?view=graph-rest-beta)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/new-mgbetateamscheduletimeoff)
+- [](https://learn.microsoft.com/graph/api/schedule-post-timesoff?view=graph-rest-beta)

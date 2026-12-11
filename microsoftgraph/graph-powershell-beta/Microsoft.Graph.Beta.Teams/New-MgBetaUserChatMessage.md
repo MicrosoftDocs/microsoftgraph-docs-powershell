@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Teams-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/new-mgbetauserchatmessage
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Teams
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgBetaUserChatMessage
 ---
@@ -14,9 +14,6 @@ title: New-MgBetaUserChatMessage
 ## SYNOPSIS
 
 Create new navigation property to messages for users
-
-> [!NOTE]
-> To view the v1.0 release of this cmdlet, view [New-MgUserChatMessage](/powershell/module/Microsoft.Graph.Teams/New-MgUserChatMessage?view=graph-powershell-1.0)
 
 ## SYNTAX
 
@@ -38,7 +35,7 @@ New-MgBetaUserChatMessage -ChatId <string> -UserId <string> [-ResponseHeadersVar
  [-ReplyToId <string>] [-Subject <string>] [-Summary <string>] [-WebUrl <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### CreateViaIdentityExpanded
@@ -59,7 +56,7 @@ New-MgBetaUserChatMessage -InputObject <ITeamsIdentity> [-ChatId <string>]
  [-ReplyToId <string>] [-Subject <string>] [-Summary <string>] [-WebUrl <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Create
@@ -69,7 +66,7 @@ New-MgBetaUserChatMessage -ChatId <string> -UserId <string>
  -BodyParameter <IMicrosoftGraphChatMessage> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### CreateViaIdentity
@@ -79,6 +76,7 @@ New-MgBetaUserChatMessage -InputObject <ITeamsIdentity> -BodyParameter <IMicroso
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -89,6 +87,16 @@ This cmdlet has the following aliases,
 ## DESCRIPTION
 
 Create new navigation property to messages for users
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -497,7 +505,7 @@ HelpMessage: ''
 
 ### -HasReplies
 
-
+.
 
 ```yaml
 Type: System.Management.Automation.SwitchParameter
@@ -1279,13 +1287,13 @@ For example, if you set contentType to application/word and set contentUrl to th
 The channel could display the thumbnail image instead of the document.
 When the user selects the image, the channel would open the document.
 
-BODY `<IMicrosoftGraphChatMessageBody>`: chatMessageBody
+BODY <IMicrosoftGraphChatMessageBody>: chatMessageBody
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Content <String>]: The content of the chat message.
   [ContentType <String>]: bodyType
   [MessageBodyContentType <String>]: chatMessageBodyContentType
 
-BODYPARAMETER `<IMicrosoftGraphChatMessage>`: chatMessage
+BODYPARAMETER <IMicrosoftGraphChatMessage>: chatMessage
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -1377,7 +1385,7 @@ Always set to en-us.
   [Mentions <IMicrosoftGraphChatMessageMention[]>]: List of entities mentioned in the chat message.
 Supported entities are: user, bot, team, channel, chat, and tag.
     [Id <Int32?>]: Index of an entity being mentioned in the specified chatMessage.
-Matches the {index} value in the corresponding `<at id='{index}'>` tag in the message body.
+Matches the {index} value in the corresponding <at id='{index}'> tag in the message body.
     [MentionText <String>]: String used to represent the mention.
 For example, a user's display name, a team name.
     [Mentioned <IMicrosoftGraphChatMessageMentionedIdentitySet>]: chatMessageMentionedIdentitySet
@@ -1409,6 +1417,8 @@ For example, in the access reviews decisions API, this property might record the
 For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
       [DisplayName <String>]: The name of the reaction.
       [ReactionContentUrl <String>]: The hosted content URL for the custom reaction type.
+      [ReactionId <String>]: The service-issued identifier for a custom emoji reaction.
+The identifier is scoped to the tenant.
       [ReactionType <String>]: The reaction type.
 Supported values include Unicode characters, custom, and some backward-compatible reaction types, such as like, angry, sad, laugh, heart, and surprised.
       [User <IMicrosoftGraphChatMessageReactionIdentitySet>]: chatMessageReactionIdentitySet
@@ -1443,7 +1453,7 @@ Only applies to channel chat messages, not chat messages in a chat.
   [WebUrl <String>]: Read-only.
 Link to the message in Microsoft Teams.
 
-CHANNELIDENTITY `<IMicrosoftGraphChannelIdentity>`: channelIdentity
+CHANNELIDENTITY <IMicrosoftGraphChannelIdentity>: channelIdentity
   [(Any) <Object>]: This indicates any property can be added to this object.
   [ChannelId <String>]: The identity of the channel in which the message was posted.
   [TeamId <String>]: The identity of the team in which the message was posted.
@@ -1477,7 +1487,7 @@ Content type, such as image/png, image/jpg.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
 
-INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
+INPUTOBJECT <ITeamsIdentity>: Identity Parameter
   [AssociatedTeamInfoId <String>]: The unique identifier of associatedTeamInfo
   [ChannelId <String>]: The unique identifier of channel
   [ChatId <String>]: The unique identifier of chat
@@ -1488,11 +1498,13 @@ INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
   [DayNoteId <String>]: The unique identifier of dayNote
   [DeletedChatId <String>]: The unique identifier of deletedChat
   [DeletedTeamId <String>]: The unique identifier of deletedTeam
+  [DisplayName <String>]: Alternate key of teamworkCustomEmoji
   [GroupId <String>]: The unique identifier of group
   [OfferShiftRequestId <String>]: The unique identifier of offerShiftRequest
   [OpenShiftChangeRequestId <String>]: The unique identifier of openShiftChangeRequest
   [OpenShiftId <String>]: The unique identifier of openShift
   [PinnedChatMessageInfoId <String>]: The unique identifier of pinnedChatMessageInfo
+  [PlanId <String>]: The unique identifier of plan
   [PlannerBucketId <String>]: The unique identifier of plannerBucket
   [PlannerGoalId <String>]: The unique identifier of plannerGoal
   [PlannerHistoryItemId <String>]: The unique identifier of plannerHistoryItem
@@ -1515,7 +1527,7 @@ INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
   [TeamsAppInstallationId <String>]: The unique identifier of teamsAppInstallation
   [TeamsAsyncOperationId <String>]: The unique identifier of teamsAsyncOperation
   [TeamsTabId <String>]: The unique identifier of teamsTab
-  [TeamworkCustomEmojiDisplayName <String>]: The unique identifier of teamworkCustomEmoji
+  [TeamworkCustomEmojiId <String>]: The unique identifier of teamworkCustomEmoji
   [TeamworkDeviceId <String>]: The unique identifier of teamworkDevice
   [TeamworkDeviceOperationId <String>]: The unique identifier of teamworkDeviceOperation
   [TeamworkSectionId <String>]: The unique identifier of teamworkSection
@@ -1534,7 +1546,7 @@ INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
 MENTIONS <IMicrosoftGraphChatMessageMention[]>: List of entities mentioned in the chat message.
 Supported entities are: user, bot, team, channel, chat, and tag.
   [Id <Int32?>]: Index of an entity being mentioned in the specified chatMessage.
-Matches the {index} value in the corresponding `<at id='{index}'>` tag in the message body.
+Matches the {index} value in the corresponding <at id='{index}'> tag in the message body.
   [MentionText <String>]: String used to represent the mention.
 For example, a user's display name, a team name.
   [Mentioned <IMicrosoftGraphChatMessageMentionedIdentitySet>]: chatMessageMentionedIdentitySet
@@ -1573,6 +1585,8 @@ MESSAGEHISTORY <IMicrosoftGraphChatMessageHistoryItem[]>: List of activity histo
 For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
     [DisplayName <String>]: The name of the reaction.
     [ReactionContentUrl <String>]: The hosted content URL for the custom reaction type.
+    [ReactionId <String>]: The service-issued identifier for a custom emoji reaction.
+The identifier is scoped to the tenant.
     [ReactionType <String>]: The reaction type.
 Supported values include Unicode characters, custom, and some backward-compatible reaction types, such as like, angry, sad, laugh, heart, and surprised.
     [User <IMicrosoftGraphChatMessageReactionIdentitySet>]: chatMessageReactionIdentitySet
@@ -1587,7 +1601,7 @@ For example, in the access reviews decisions API, this property might record the
       [Device <IMicrosoftGraphIdentity>]: identity
       [User <IMicrosoftGraphIdentity>]: identity
 
-POLICYVIOLATION `<IMicrosoftGraphChatMessagePolicyViolation>`: chatMessagePolicyViolation
+POLICYVIOLATION <IMicrosoftGraphChatMessagePolicyViolation>: chatMessagePolicyViolation
   [(Any) <Object>]: This indicates any property can be added to this object.
   [DlpAction <String>]: chatMessagePolicyViolationDlpActionTypes
   [JustificationText <String>]: Justification text provided by the sender of the message when overriding a policy violation.
@@ -1606,6 +1620,8 @@ REACTIONS <IMicrosoftGraphChatMessageReaction[]>: Reactions for this chat messag
 For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
   [DisplayName <String>]: The name of the reaction.
   [ReactionContentUrl <String>]: The hosted content URL for the custom reaction type.
+  [ReactionId <String>]: The service-issued identifier for a custom emoji reaction.
+The identifier is scoped to the tenant.
   [ReactionType <String>]: The reaction type.
 Supported values include Unicode characters, custom, and some backward-compatible reaction types, such as like, angry, sad, laugh, heart, and surprised.
   [User <IMicrosoftGraphChatMessageReactionIdentitySet>]: chatMessageReactionIdentitySet
@@ -1712,7 +1728,7 @@ Always set to en-us.
   [Mentions <IMicrosoftGraphChatMessageMention[]>]: List of entities mentioned in the chat message.
 Supported entities are: user, bot, team, channel, chat, and tag.
     [Id <Int32?>]: Index of an entity being mentioned in the specified chatMessage.
-Matches the {index} value in the corresponding `<at id='{index}'>` tag in the message body.
+Matches the {index} value in the corresponding <at id='{index}'> tag in the message body.
     [MentionText <String>]: String used to represent the mention.
 For example, a user's display name, a team name.
     [Mentioned <IMicrosoftGraphChatMessageMentionedIdentitySet>]: chatMessageMentionedIdentitySet
@@ -1744,6 +1760,8 @@ For example, in the access reviews decisions API, this property might record the
 For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
       [DisplayName <String>]: The name of the reaction.
       [ReactionContentUrl <String>]: The hosted content URL for the custom reaction type.
+      [ReactionId <String>]: The service-issued identifier for a custom emoji reaction.
+The identifier is scoped to the tenant.
       [ReactionType <String>]: The reaction type.
 Supported values include Unicode characters, custom, and some backward-compatible reaction types, such as like, angry, sad, laugh, heart, and surprised.
       [User <IMicrosoftGraphChatMessageReactionIdentitySet>]: chatMessageReactionIdentitySet
@@ -1781,27 +1799,4 @@ Link to the message in Microsoft Teams.
 
 ## RELATED LINKS
 
-- [New-MgBetaUserChatMessage](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/new-mgbetauserchatmessage)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/new-mgbetauserchatmessage)
