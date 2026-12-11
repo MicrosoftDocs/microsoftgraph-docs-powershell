@@ -1414,7 +1414,7 @@ Read-only.
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.notes/update-mggrouponenotesection)
+- [Update-MgGroupOnenoteSection](https://learn.microsoft.com/powershell/module/microsoft.graph.notes/update-mggrouponenotesection)
 
 
 
