@@ -1,10 +1,10 @@
 ---
 document type: cmdlet
 external help file: Microsoft.Graph.Authentication.dll-Help.xml
-HelpUri: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.authentication/set-mgenvironment
+HelpUri: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.authentication/set-mggraphoption
 Locale: en-US
 Module Name: Microsoft.Graph.Authentication
-ms.date: 07/31/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Set-MgGraphOption
 ---
@@ -20,7 +20,7 @@ Sets global configurations that apply to the SDK. For example, toggle Web Accoun
 ### __AllParameterSets
 
 ```
-Set-MgGraphOption [-DisableLoginByWAM <bool>]
+Set-MgGraphOption [-DisableLoginByWAM <bool>] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -96,4 +96,4 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 
 ## RELATED LINKS
 
-- [Online Version:](https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.authentication/set-mgenvironment)
+- [Online Version:](https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.authentication/set-mggraphoption)
