@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.DeviceManagement.Enrollment-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.devicemanagement.enrollment/remove-mgbetarolemanagementcloudpcroledefinition
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.DeviceManagement.Enrollment
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Remove-MgBetaRoleManagementCloudPcRoleDefinition
 ---
@@ -15,6 +15,8 @@ title: Remove-MgBetaRoleManagementCloudPcRoleDefinition
 
 Delete a unifiedRoleDefinition object for an RBAC provider.
 You cannot delete built-in roles.
+For the directory provider, deleting an active custom role definition soft-deletes it.
+You can then restore the role or permanently delete it from the deleted-items collection.
 This feature requires a Microsoft Entra ID P1 or P2 license.
 The following RBAC providers are currently supported:\r- Cloud PC\r- device management (Intune)\r- Defender (Microsoft Defender XDR Unified RBAC)\r- directory (Microsoft Entra ID)
 
@@ -27,6 +29,7 @@ Remove-MgBetaRoleManagementCloudPcRoleDefinition -UnifiedRoleDefinitionId <strin
  [-IfMatch <string>] [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### DeleteViaIdentity
@@ -36,6 +39,7 @@ Remove-MgBetaRoleManagementCloudPcRoleDefinition -InputObject <IDeviceManagement
  [-IfMatch <string>] [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -47,6 +51,8 @@ This cmdlet has the following aliases,
 
 Delete a unifiedRoleDefinition object for an RBAC provider.
 You cannot delete built-in roles.
+For the directory provider, deleting an active custom role definition soft-deletes it.
+You can then restore the role or permanently delete it from the deleted-items collection.
 This feature requires a Microsoft Entra ID P1 or P2 license.
 The following RBAC providers are currently supported:\r- Cloud PC\r- device management (Intune)\r- Defender (Microsoft Defender XDR Unified RBAC)\r- directory (Microsoft Entra ID)
 
