@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Notes-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.notes/remove-mguseronenotepage
 Locale: en-US
 Module Name: Microsoft.Graph.Notes
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Remove-MgUserOnenotePage
 ---
@@ -27,6 +27,7 @@ Remove-MgUserOnenotePage -OnenotePageId <string> -UserId <string> [-IfMatch <str
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### DeleteViaIdentity
@@ -36,6 +37,7 @@ Remove-MgUserOnenotePage -InputObject <INotesIdentity> [-IfMatch <string>]
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -430,7 +432,6 @@ INPUTOBJECT `<INotesIdentity>`: Identity Parameter
   [OnenoteSectionId <String>]: The unique identifier of onenoteSection
   [Path <String>]: Usage: path='{path}'
   [SectionGroupId <String>]: The unique identifier of sectionGroup
-  [SectionGroupId1 <String>]: The unique identifier of sectionGroup
   [SiteId <String>]: The unique identifier of site
   [UserId <String>]: The unique identifier of user
 
