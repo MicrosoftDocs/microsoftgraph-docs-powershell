@@ -47,16 +47,6 @@ This cmdlet has the following aliases,
 
 Export billed aggregated Azure usage data for a specific invoice from a billedAggregatedUsage resource.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -375,6 +365,7 @@ BODYPARAMETER `<IPathsF71T3CReportsPartnersBillingAggregatedusageBilledMicrosoft
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/export-mgbetareportpartnerbillingaggregatedusagebilled)
 - [](https://learn.microsoft.com/graph/api/partners-billing-billedaggregatedusage-export?view=graph-rest-beta)
+
 
 
 
