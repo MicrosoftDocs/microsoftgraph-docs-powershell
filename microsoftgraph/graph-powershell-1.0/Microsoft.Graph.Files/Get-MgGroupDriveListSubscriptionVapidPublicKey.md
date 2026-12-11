@@ -15,6 +15,9 @@ title: Get-MgGroupDriveListSubscriptionVapidPublicKey
 
 Get the public key information required to validate push notifications according to RFC 8292 specifications.
 
+> [!NOTE]
+> To view the beta release of this cmdlet, view [Get-MgBetaGroupDriveListSubscriptionVapidPublicKey](/powershell/module/Microsoft.Graph.Beta.Files/Get-MgBetaGroupDriveListSubscriptionVapidPublicKey?view=graph-powershell-beta)
+
 ## SYNTAX
 
 ### Get (Default)
