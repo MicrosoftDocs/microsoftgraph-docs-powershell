@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.BusinessScenario-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.businessscenario/new-mgbetasolutionbusinessscenarioplannertask
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.BusinessScenario
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgBetaSolutionBusinessScenarioPlannerTask
 ---
@@ -43,7 +43,7 @@ New-MgBetaSolutionBusinessScenarioPlannerTask -BusinessScenarioId <string>
  [-Target <IMicrosoftGraphBusinessScenarioTaskTargetBase>] [-Title <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Create
@@ -53,7 +53,7 @@ New-MgBetaSolutionBusinessScenarioPlannerTask -BusinessScenarioId <string>
  -BodyParameter <IMicrosoftGraphBusinessScenarioTask> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### CreateViaIdentityExpanded
@@ -82,7 +82,7 @@ New-MgBetaSolutionBusinessScenarioPlannerTask -InputObject <IBusinessScenarioIde
  [-Target <IMicrosoftGraphBusinessScenarioTaskTargetBase>] [-Title <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### CreateViaIdentity
@@ -92,7 +92,7 @@ New-MgBetaSolutionBusinessScenarioPlannerTask -InputObject <IBusinessScenarioIde
  -BodyParameter <IMicrosoftGraphBusinessScenarioTask> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -1634,9 +1634,11 @@ For information on hash tables, run Get-Help about_Hash_Tables.
 
 ARCHIVALINFO `<IMicrosoftGraphPlannerArchivalInfo>`: plannerArchivalInfo
   [(Any) <Object>]: This indicates any property can be added to this object.
+  [IsArchived <Boolean?>]: Read-only.
+Indicates whether the entity is archived.
   [Justification <String>]: Read-only.
 Reason why the entity was archived or unarchived.
-  [StatusChangedBy <IMicrosoftGraphIdentitySet>]: identitySet
+  [ModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
     [(Any) <Object>]: This indicates any property can be added to this object.
     [Application <IMicrosoftGraphIdentity>]: identity
       [(Any) <Object>]: This indicates any property can be added to this object.
@@ -1647,6 +1649,9 @@ For example, if a user changes their display name the API might show the new val
 For example, in the access reviews decisions API, this property might record the id of the principal, that is, the group, user, or application that's subject to review.
     [Device <IMicrosoftGraphIdentity>]: identity
     [User <IMicrosoftGraphIdentity>]: identity
+  [ModifiedDateTime <DateTime?>]: Read-only.
+Date and time at which the entity's archive status changed.
+  [StatusChangedBy <IMicrosoftGraphIdentitySet>]: identitySet
   [StatusChangedDateTime <DateTime?>]: Read-only.
 Date and time at which the entity's archive status changed.
 
@@ -1666,9 +1671,11 @@ BODYPARAMETER `<IMicrosoftGraphBusinessScenarioTask>`: businessScenarioTask
     [(Any) <Object>]: This indicates any property can be added to this object.
   [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
     [(Any) <Object>]: This indicates any property can be added to this object.
+    [IsArchived <Boolean?>]: Read-only.
+Indicates whether the entity is archived.
     [Justification <String>]: Read-only.
 Reason why the entity was archived or unarchived.
-    [StatusChangedBy <IMicrosoftGraphIdentitySet>]: identitySet
+    [ModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
       [(Any) <Object>]: This indicates any property can be added to this object.
       [Application <IMicrosoftGraphIdentity>]: identity
         [(Any) <Object>]: This indicates any property can be added to this object.
@@ -1679,6 +1686,9 @@ For example, if a user changes their display name the API might show the new val
 For example, in the access reviews decisions API, this property might record the id of the principal, that is, the group, user, or application that's subject to review.
       [Device <IMicrosoftGraphIdentity>]: identity
       [User <IMicrosoftGraphIdentity>]: identity
+    [ModifiedDateTime <DateTime?>]: Read-only.
+Date and time at which the entity's archive status changed.
+    [StatusChangedBy <IMicrosoftGraphIdentitySet>]: identitySet
     [StatusChangedDateTime <DateTime?>]: Read-only.
 Date and time at which the entity's archive status changed.
   [AssignedToTaskBoardFormat <IMicrosoftGraphPlannerAssignedToTaskBoardTaskFormat>]: plannerAssignedToTaskBoardTaskFormat

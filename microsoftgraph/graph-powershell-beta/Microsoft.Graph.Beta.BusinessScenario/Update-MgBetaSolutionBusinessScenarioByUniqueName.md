@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.BusinessScenario-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.businessscenario/update-mgbetasolutionbusinessscenariobyuniquename
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.BusinessScenario
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaSolutionBusinessScenarioByUniqueName
 ---
@@ -27,7 +27,7 @@ Update-MgBetaSolutionBusinessScenarioByUniqueName -UniqueName <string>
  [-OwnerAppIds <string[]>] [-Planner <IMicrosoftGraphBusinessScenarioPlanner>]
  [-UniqueName1 <string>] [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### UpdateViaIdentityExpanded
@@ -40,7 +40,7 @@ Update-MgBetaSolutionBusinessScenarioByUniqueName -InputObject <IBusinessScenari
  [-OwnerAppIds <string[]>] [-Planner <IMicrosoftGraphBusinessScenarioPlanner>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Update
@@ -50,7 +50,7 @@ Update-MgBetaSolutionBusinessScenarioByUniqueName -UniqueName <string>
  -BodyParameter <IMicrosoftGraphBusinessScenario> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### UpdateViaIdentity
@@ -60,7 +60,7 @@ Update-MgBetaSolutionBusinessScenarioByUniqueName -InputObject <IBusinessScenari
  -BodyParameter <IMicrosoftGraphBusinessScenario> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -791,8 +791,13 @@ Accepted values are allow and block.
         [(Any) <Object>]: This indicates any property can be added to this object.
       [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
         [(Any) <Object>]: This indicates any property can be added to this object.
+        [IsArchived <Boolean?>]: Read-only.
+Indicates whether the entity is archived.
         [Justification <String>]: Read-only.
 Reason why the entity was archived or unarchived.
+        [ModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+        [ModifiedDateTime <DateTime?>]: Read-only.
+Date and time at which the entity's archive status changed.
         [StatusChangedBy <IMicrosoftGraphIdentitySet>]: identitySet
         [StatusChangedDateTime <DateTime?>]: Read-only.
 Date and time at which the entity's archive status changed.
@@ -1147,8 +1152,13 @@ Accepted values are allow and block.
       [(Any) <Object>]: This indicates any property can be added to this object.
     [ArchivalInfo <IMicrosoftGraphPlannerArchivalInfo>]: plannerArchivalInfo
       [(Any) <Object>]: This indicates any property can be added to this object.
+      [IsArchived <Boolean?>]: Read-only.
+Indicates whether the entity is archived.
       [Justification <String>]: Read-only.
 Reason why the entity was archived or unarchived.
+      [ModifiedBy <IMicrosoftGraphIdentitySet>]: identitySet
+      [ModifiedDateTime <DateTime?>]: Read-only.
+Date and time at which the entity's archive status changed.
       [StatusChangedBy <IMicrosoftGraphIdentitySet>]: identitySet
       [StatusChangedDateTime <DateTime?>]: Read-only.
 Date and time at which the entity's archive status changed.
