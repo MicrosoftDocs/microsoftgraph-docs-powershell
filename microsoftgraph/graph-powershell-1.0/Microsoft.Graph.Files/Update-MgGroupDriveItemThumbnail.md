@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Files-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.files/update-mggroupdriveitemthumbnail
 Locale: en-US
 Module Name: Microsoft.Graph.Files
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgGroupDriveItemThumbnail
 ---
@@ -14,9 +14,6 @@ title: Update-MgGroupDriveItemThumbnail
 ## SYNOPSIS
 
 Update the navigation property thumbnails in groups
-
-> [!NOTE]
-> To view the beta release of this cmdlet, view [Update-MgBetaGroupDriveItemThumbnail](/powershell/module/Microsoft.Graph.Beta.Files/Update-MgBetaGroupDriveItemThumbnail?view=graph-powershell-beta)
 
 ## SYNTAX
 
@@ -29,7 +26,7 @@ Update-MgGroupDriveItemThumbnail -DriveId <string> -DriveItemId <string> -GroupI
  [-Small <IMicrosoftGraphThumbnail>] [-Source <IMicrosoftGraphThumbnail>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Update
@@ -40,6 +37,7 @@ Update-MgGroupDriveItemThumbnail -DriveId <string> -DriveItemId <string> -GroupI
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### UpdateViaIdentityExpanded
@@ -51,6 +49,7 @@ Update-MgGroupDriveItemThumbnail -InputObject <IFilesIdentity> [-ResponseHeaders
  [-Source <IMicrosoftGraphThumbnail>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### UpdateViaIdentity
@@ -60,7 +59,7 @@ Update-MgGroupDriveItemThumbnail -InputObject <IFilesIdentity>
  -BodyParameter <IMicrosoftGraphThumbnailSet> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -71,6 +70,16 @@ This cmdlet has the following aliases,
 ## DESCRIPTION
 
 Update the navigation property thumbnails in groups
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -652,7 +661,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphThumbnailSet>`: thumbnailSet
+BODYPARAMETER <IMicrosoftGraphThumbnailSet>: thumbnailSet
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -668,7 +677,7 @@ This is only available when a folder thumbnail is requested.
   [Small <IMicrosoftGraphThumbnail>]: thumbnail
   [Source <IMicrosoftGraphThumbnail>]: thumbnail
 
-INPUTOBJECT `<IFilesIdentity>`: Identity Parameter
+INPUTOBJECT <IFilesIdentity>: Identity Parameter
   [ColumnDefinitionId <String>]: The unique identifier of columnDefinition
   [ColumnLinkId <String>]: The unique identifier of columnLink
   [ContentTypeId <String>]: The unique identifier of contentType
@@ -694,7 +703,7 @@ INPUTOBJECT `<IFilesIdentity>`: Identity Parameter
   [Token <String>]: Usage: token='{token}'
   [UserId <String>]: The unique identifier of user
 
-LARGE `<IMicrosoftGraphThumbnail>`: thumbnail
+LARGE <IMicrosoftGraphThumbnail>: thumbnail
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Content <Byte[]>]: The content stream for the thumbnail.
   [Height <Int32?>]: The height of the thumbnail, in pixels.
@@ -703,7 +712,7 @@ This is only available when a folder thumbnail is requested.
   [Url <String>]: The URL used to fetch the thumbnail content.
   [Width <Int32?>]: The width of the thumbnail, in pixels.
 
-MEDIUM `<IMicrosoftGraphThumbnail>`: thumbnail
+MEDIUM <IMicrosoftGraphThumbnail>: thumbnail
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Content <Byte[]>]: The content stream for the thumbnail.
   [Height <Int32?>]: The height of the thumbnail, in pixels.
@@ -712,7 +721,7 @@ This is only available when a folder thumbnail is requested.
   [Url <String>]: The URL used to fetch the thumbnail content.
   [Width <Int32?>]: The width of the thumbnail, in pixels.
 
-SMALL `<IMicrosoftGraphThumbnail>`: thumbnail
+SMALL <IMicrosoftGraphThumbnail>: thumbnail
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Content <Byte[]>]: The content stream for the thumbnail.
   [Height <Int32?>]: The height of the thumbnail, in pixels.
@@ -721,7 +730,7 @@ This is only available when a folder thumbnail is requested.
   [Url <String>]: The URL used to fetch the thumbnail content.
   [Width <Int32?>]: The width of the thumbnail, in pixels.
 
-SOURCE `<IMicrosoftGraphThumbnail>`: thumbnail
+SOURCE <IMicrosoftGraphThumbnail>: thumbnail
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Content <Byte[]>]: The content stream for the thumbnail.
   [Height <Int32?>]: The height of the thumbnail, in pixels.
@@ -733,27 +742,4 @@ This is only available when a folder thumbnail is requested.
 
 ## RELATED LINKS
 
-- [Update-MgGroupDriveItemThumbnail](https://learn.microsoft.com/powershell/module/microsoft.graph.files/update-mggroupdriveitemthumbnail)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.files/update-mggroupdriveitemthumbnail)
