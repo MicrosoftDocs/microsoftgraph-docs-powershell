@@ -78,19 +78,6 @@ Update the properties of a concrete relation object.
 | Delegated (personal Microsoft account) | Not supported |
 | Application | CaseManagement.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Beta.Security
-
-$params = @{
-	"@odata.type" = "#microsoft.graph.security.caseManagement.incidentRelation"
-	relatedResourceId = "987654321"
-}
-
-Update-MgBetaSecurityCaseManagementCaseRelation -CaseId $caseId -RelationId $relationId -BodyParameter $params
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -774,6 +761,7 @@ INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/update-mgbetasecuritycasemanagementcaserelation)
 - [](https://learn.microsoft.com/graph/api/security-casemanagement-relation-update?view=graph-rest-beta)
+
 
 
 

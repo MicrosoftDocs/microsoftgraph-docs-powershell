@@ -80,26 +80,6 @@ Create a task for a case.
 | Delegated (personal Microsoft account) | Not supported |
 | Application | CaseManagement.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Beta.Security
-
-$params = @{
-	"@odata.type" = "#microsoft.graph.security.caseManagement.task"
-	displayName = "Validate affected devices"
-	status = "new"
-	description = "Review affected devices and collect evidence"
-	assignedTo = "user@contoso.com"
-	closingNotes = "Investigation completed and documented"
-	dueDateTime = [System.DateTime]::Parse("2026-06-29T17:54:43Z")
-	priority = "high"
-	category = "investigate"
-}
-
-New-MgBetaSecurityCaseManagementCaseTask -CaseId $caseId -BodyParameter $params
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -962,6 +942,7 @@ INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecuritycasemanagementcasetask)
 - [](https://learn.microsoft.com/graph/api/security-casemanagement-case-post-tasks?view=graph-rest-beta)
+
 
 
 
