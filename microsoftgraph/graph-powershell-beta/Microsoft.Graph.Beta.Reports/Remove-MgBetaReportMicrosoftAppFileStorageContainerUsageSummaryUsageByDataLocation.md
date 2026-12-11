@@ -445,7 +445,7 @@ INPUTOBJECT `<IReportsIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/remove-mgbetareportmicrosoftappfilestoragecontainerusagesummaryusagebydatalocation)
+- [Remove-MgBetaReportMicrosoftAppFileStorageContainerUsageSummaryUsageByDataLocation](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/remove-mgbetareportmicrosoftappfilestoragecontainerusagesummaryusagebydatalocation)
 
 
 
