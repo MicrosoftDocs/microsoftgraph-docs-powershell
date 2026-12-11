@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.DeviceManagement.Enrollment-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.devicemanagement.enrollment/update-mgbetarolemanagement
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.DeviceManagement.Enrollment
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaRoleManagement
 ---
@@ -14,9 +14,6 @@ title: Update-MgBetaRoleManagement
 ## SYNOPSIS
 
 Update roleManagement
-
-> [!NOTE]
-> To view the v1.0 release of this cmdlet, view [Update-MgRoleManagement](/powershell/module/Microsoft.Graph.DeviceManagement.Enrollment/Update-MgRoleManagement?view=graph-powershell-1.0)
 
 ## SYNTAX
 
@@ -32,6 +29,7 @@ Update-MgBetaRoleManagement [-ResponseHeadersVariable <string>] [-AdditionalProp
  [-Exchange <IMicrosoftGraphUnifiedRbacApplication>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Update
@@ -41,6 +39,7 @@ Update-MgBetaRoleManagement -BodyParameter <IMicrosoftGraphRoleManagement>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -52,13 +51,15 @@ This cmdlet has the following aliases,
 
 Update roleManagement
 
-**Permissions**
+## EXAMPLES
 
-| Permission type | Permissions (from least to most privileged) |
-| --------------- | ------------------------------------------  |
-| Delegated (work or school account) | DeviceManagementConfiguration.ReadWrite.All, DeviceManagementRBAC.ReadWrite.All,  |
-| Delegated (personal Microsoft account) | Not supported |
-| Application | DeviceManagementConfiguration.ReadWrite.All, DeviceManagementRBAC.ReadWrite.All,  |
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -238,7 +239,7 @@ HelpMessage: ''
 
 ### -EnterpriseApps
 
-
+.
 To construct, see NOTES section for ENTERPRISEAPPS properties and create a hash table.
 
 ```yaml
@@ -502,7 +503,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphRoleManagement>`: roleManagement
+BODYPARAMETER <IMicrosoftGraphRoleManagement>: roleManagement
   [(Any) <Object>]: This indicates any property can be added to this object.
   [CloudPc <IMicrosoftGraphRbacApplicationMultiple>]: rbacApplicationMultiple
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -658,6 +659,11 @@ Read-only.
     [(Any) <Object>]: This indicates any property can be added to this object.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
+    [DeletedItems <IMicrosoftGraphDirectoryRoleManagementDeletedItemContainer>]: directoryRoleManagementDeletedItemContainer
+      [(Any) <Object>]: This indicates any property can be added to this object.
+      [Id <String>]: The unique identifier for an entity.
+Read-only.
+      [RoleDefinitions <IMicrosoftGraphUnifiedRoleDefinition[]>]: The soft-deleted custom role definitions in the directory.
     [ResourceNamespaces <IMicrosoftGraphUnifiedRbacResourceNamespace[]>]: 
     [RoleAssignmentApprovals <IMicrosoftGraphApproval[]>]: 
       [Id <String>]: The unique identifier for an entity.
@@ -991,7 +997,7 @@ Read-only.
     [RoleDefinitions <IMicrosoftGraphUnifiedRoleDefinition[]>]: The roles allowed by RBAC providers and the permissions assigned to the roles.
     [TransitiveRoleAssignments <IMicrosoftGraphUnifiedRoleAssignment[]>]: Resource to grant access to users or groups that are transitive.
 
-CLOUDPC `<IMicrosoftGraphRbacApplicationMultiple>`: rbacApplicationMultiple
+CLOUDPC <IMicrosoftGraphRbacApplicationMultiple>: rbacApplicationMultiple
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -1125,7 +1131,7 @@ Read-only when isBuiltIn is true.
     [RoleDefinitionId <String>]: Identifier of the unifiedRoleDefinition the assignment is for.
   [RoleDefinitions <IMicrosoftGraphUnifiedRoleDefinition[]>]: 
 
-DEFENDER `<IMicrosoftGraphUnifiedRbacApplicationMultiple>`: unifiedRbacApplicationMultiple
+DEFENDER <IMicrosoftGraphUnifiedRbacApplicationMultiple>: unifiedRbacApplicationMultiple
   [(Any) <Object>]: This indicates any property can be added to this object.
   [ResourceNamespaces <IMicrosoftGraphUnifiedRbacResourceNamespace[]>]: 
     [Id <String>]: The unique identifier for an entity.
@@ -1268,7 +1274,7 @@ Read-only.
     [CustomAttributes <IMicrosoftGraphCustomAppScopeAttributesDictionary>]: customAppScopeAttributesDictionary
       [(Any) <Object>]: This indicates any property can be added to this object.
 
-DEVICEMANAGEMENT `<IMicrosoftGraphRbacApplicationMultiple>`: rbacApplicationMultiple
+DEVICEMANAGEMENT <IMicrosoftGraphRbacApplicationMultiple>: rbacApplicationMultiple
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -1402,10 +1408,55 @@ Read-only when isBuiltIn is true.
     [RoleDefinitionId <String>]: Identifier of the unifiedRoleDefinition the assignment is for.
   [RoleDefinitions <IMicrosoftGraphUnifiedRoleDefinition[]>]: 
 
-DIRECTORY `<IMicrosoftGraphRbacApplication>`: rbacApplication
+DIRECTORY <IMicrosoftGraphRbacApplication>: rbacApplication
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
+  [DeletedItems <IMicrosoftGraphDirectoryRoleManagementDeletedItemContainer>]: directoryRoleManagementDeletedItemContainer
+    [(Any) <Object>]: This indicates any property can be added to this object.
+    [Id <String>]: The unique identifier for an entity.
+Read-only.
+    [RoleDefinitions <IMicrosoftGraphUnifiedRoleDefinition[]>]: The soft-deleted custom role definitions in the directory.
+      [Id <String>]: The unique identifier for an entity.
+Read-only.
+      [AllowedPrincipalTypes <String>]: allowedRolePrincipalTypes
+      [Description <String>]: The description for the unifiedRoleDefinition.
+Read-only when isBuiltIn is true.
+      [DisplayName <String>]: The display name for the unifiedRoleDefinition.
+Read-only when isBuiltIn is true.
+Required.
+ Supports $filter (eq and startsWith).
+      [InheritsPermissionsFrom <IMicrosoftGraphUnifiedRoleDefinition[]>]: Read-only collection of role definitions that the given role definition inherits from.
+Only Microsoft Entra built-in roles support this attribute.
+      [IsBuiltIn <Boolean?>]: Flag indicating if the unifiedRoleDefinition is part of the default set included with the product or custom.
+Read-only.
+ Supports $filter (eq).
+      [IsEnabled <Boolean?>]: Flag indicating if the role is enabled for assignment.
+If false the role is not available for assignment.
+Read-only when isBuiltIn is true.
+      [IsPrivileged <Boolean?>]: Flag indicating if the role is privileged.
+Microsoft Entra ID defines a role as privileged if it contains at least one sensitive resource action in the rolePermissions and allowedResourceActions objects.
+Applies only for actions in the microsoft.directory resource namespace.
+Read-only.
+Supports $filter (eq).
+      [ResourceScopes <String[]>]: List of scopes permissions granted by the role definition apply to.
+Currently only / is supported.
+Read-only when isBuiltIn is true.
+DO NOT USE.
+This will be deprecated soon.
+Attach scope to role assignment.
+      [RolePermissions <IMicrosoftGraphUnifiedRolePermission[]>]: List of permissions included in the role.
+Read-only when isBuiltIn is true.
+Required.
+        [AllowedResourceActions <String[]>]: Set of tasks that can be performed on a resource.
+        [Condition <String>]: Optional constraints that must be met for the permission to be effective.
+Not supported for custom roles.
+        [ExcludedResourceActions <String[]>]: 
+      [TemplateId <String>]: Custom template identifier that can be set when isBuiltIn is false.
+This identifier is typically used if one needs an identifier to be the same across different directories.
+Read-only when isBuiltIn is true.
+      [Version <String>]: Indicates the version of the unifiedRoleDefinition object.
+Read-only when isBuiltIn is true.
   [ResourceNamespaces <IMicrosoftGraphUnifiedRbacResourceNamespace[]>]: 
     [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -1507,47 +1558,6 @@ Use appScopeId to limit the scope to an application only.
     [Principal <IMicrosoftGraphDirectoryObject>]: directoryObject
     [PrincipalId <String>]: Identifier of the principal that has been granted the role assignment or that's eligible for a role.
     [RoleDefinition <IMicrosoftGraphUnifiedRoleDefinition>]: unifiedRoleDefinition
-      [(Any) <Object>]: This indicates any property can be added to this object.
-      [Id <String>]: The unique identifier for an entity.
-Read-only.
-      [AllowedPrincipalTypes <String>]: allowedRolePrincipalTypes
-      [Description <String>]: The description for the unifiedRoleDefinition.
-Read-only when isBuiltIn is true.
-      [DisplayName <String>]: The display name for the unifiedRoleDefinition.
-Read-only when isBuiltIn is true.
-Required.
- Supports $filter (eq and startsWith).
-      [InheritsPermissionsFrom <IMicrosoftGraphUnifiedRoleDefinition[]>]: Read-only collection of role definitions that the given role definition inherits from.
-Only Microsoft Entra built-in roles support this attribute.
-      [IsBuiltIn <Boolean?>]: Flag indicating if the unifiedRoleDefinition is part of the default set included with the product or custom.
-Read-only.
- Supports $filter (eq).
-      [IsEnabled <Boolean?>]: Flag indicating if the role is enabled for assignment.
-If false the role is not available for assignment.
-Read-only when isBuiltIn is true.
-      [IsPrivileged <Boolean?>]: Flag indicating if the role is privileged.
-Microsoft Entra ID defines a role as privileged if it contains at least one sensitive resource action in the rolePermissions and allowedResourceActions objects.
-Applies only for actions in the microsoft.directory resource namespace.
-Read-only.
-Supports $filter (eq).
-      [ResourceScopes <String[]>]: List of scopes permissions granted by the role definition apply to.
-Currently only / is supported.
-Read-only when isBuiltIn is true.
-DO NOT USE.
-This will be deprecated soon.
-Attach scope to role assignment.
-      [RolePermissions <IMicrosoftGraphUnifiedRolePermission[]>]: List of permissions included in the role.
-Read-only when isBuiltIn is true.
-Required.
-        [AllowedResourceActions <String[]>]: Set of tasks that can be performed on a resource.
-        [Condition <String>]: Optional constraints that must be met for the permission to be effective.
-Not supported for custom roles.
-        [ExcludedResourceActions <String[]>]: 
-      [TemplateId <String>]: Custom template identifier that can be set when isBuiltIn is false.
-This identifier is typically used if one needs an identifier to be the same across different directories.
-Read-only when isBuiltIn is true.
-      [Version <String>]: Indicates the version of the unifiedRoleDefinition object.
-Read-only when isBuiltIn is true.
     [RoleDefinitionId <String>]: Identifier of the unifiedRoleDefinition object that is being assigned to the principal or that the principal is eligible for.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -1829,6 +1839,51 @@ Supports $filter (eq, ne).
 ENTERPRISEAPPS <IMicrosoftGraphRbacApplication[]>: .
   [Id <String>]: The unique identifier for an entity.
 Read-only.
+  [DeletedItems <IMicrosoftGraphDirectoryRoleManagementDeletedItemContainer>]: directoryRoleManagementDeletedItemContainer
+    [(Any) <Object>]: This indicates any property can be added to this object.
+    [Id <String>]: The unique identifier for an entity.
+Read-only.
+    [RoleDefinitions <IMicrosoftGraphUnifiedRoleDefinition[]>]: The soft-deleted custom role definitions in the directory.
+      [Id <String>]: The unique identifier for an entity.
+Read-only.
+      [AllowedPrincipalTypes <String>]: allowedRolePrincipalTypes
+      [Description <String>]: The description for the unifiedRoleDefinition.
+Read-only when isBuiltIn is true.
+      [DisplayName <String>]: The display name for the unifiedRoleDefinition.
+Read-only when isBuiltIn is true.
+Required.
+ Supports $filter (eq and startsWith).
+      [InheritsPermissionsFrom <IMicrosoftGraphUnifiedRoleDefinition[]>]: Read-only collection of role definitions that the given role definition inherits from.
+Only Microsoft Entra built-in roles support this attribute.
+      [IsBuiltIn <Boolean?>]: Flag indicating if the unifiedRoleDefinition is part of the default set included with the product or custom.
+Read-only.
+ Supports $filter (eq).
+      [IsEnabled <Boolean?>]: Flag indicating if the role is enabled for assignment.
+If false the role is not available for assignment.
+Read-only when isBuiltIn is true.
+      [IsPrivileged <Boolean?>]: Flag indicating if the role is privileged.
+Microsoft Entra ID defines a role as privileged if it contains at least one sensitive resource action in the rolePermissions and allowedResourceActions objects.
+Applies only for actions in the microsoft.directory resource namespace.
+Read-only.
+Supports $filter (eq).
+      [ResourceScopes <String[]>]: List of scopes permissions granted by the role definition apply to.
+Currently only / is supported.
+Read-only when isBuiltIn is true.
+DO NOT USE.
+This will be deprecated soon.
+Attach scope to role assignment.
+      [RolePermissions <IMicrosoftGraphUnifiedRolePermission[]>]: List of permissions included in the role.
+Read-only when isBuiltIn is true.
+Required.
+        [AllowedResourceActions <String[]>]: Set of tasks that can be performed on a resource.
+        [Condition <String>]: Optional constraints that must be met for the permission to be effective.
+Not supported for custom roles.
+        [ExcludedResourceActions <String[]>]: 
+      [TemplateId <String>]: Custom template identifier that can be set when isBuiltIn is false.
+This identifier is typically used if one needs an identifier to be the same across different directories.
+Read-only when isBuiltIn is true.
+      [Version <String>]: Indicates the version of the unifiedRoleDefinition object.
+Read-only when isBuiltIn is true.
   [ResourceNamespaces <IMicrosoftGraphUnifiedRbacResourceNamespace[]>]: 
     [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -1930,47 +1985,6 @@ Use appScopeId to limit the scope to an application only.
     [Principal <IMicrosoftGraphDirectoryObject>]: directoryObject
     [PrincipalId <String>]: Identifier of the principal that has been granted the role assignment or that's eligible for a role.
     [RoleDefinition <IMicrosoftGraphUnifiedRoleDefinition>]: unifiedRoleDefinition
-      [(Any) <Object>]: This indicates any property can be added to this object.
-      [Id <String>]: The unique identifier for an entity.
-Read-only.
-      [AllowedPrincipalTypes <String>]: allowedRolePrincipalTypes
-      [Description <String>]: The description for the unifiedRoleDefinition.
-Read-only when isBuiltIn is true.
-      [DisplayName <String>]: The display name for the unifiedRoleDefinition.
-Read-only when isBuiltIn is true.
-Required.
- Supports $filter (eq and startsWith).
-      [InheritsPermissionsFrom <IMicrosoftGraphUnifiedRoleDefinition[]>]: Read-only collection of role definitions that the given role definition inherits from.
-Only Microsoft Entra built-in roles support this attribute.
-      [IsBuiltIn <Boolean?>]: Flag indicating if the unifiedRoleDefinition is part of the default set included with the product or custom.
-Read-only.
- Supports $filter (eq).
-      [IsEnabled <Boolean?>]: Flag indicating if the role is enabled for assignment.
-If false the role is not available for assignment.
-Read-only when isBuiltIn is true.
-      [IsPrivileged <Boolean?>]: Flag indicating if the role is privileged.
-Microsoft Entra ID defines a role as privileged if it contains at least one sensitive resource action in the rolePermissions and allowedResourceActions objects.
-Applies only for actions in the microsoft.directory resource namespace.
-Read-only.
-Supports $filter (eq).
-      [ResourceScopes <String[]>]: List of scopes permissions granted by the role definition apply to.
-Currently only / is supported.
-Read-only when isBuiltIn is true.
-DO NOT USE.
-This will be deprecated soon.
-Attach scope to role assignment.
-      [RolePermissions <IMicrosoftGraphUnifiedRolePermission[]>]: List of permissions included in the role.
-Read-only when isBuiltIn is true.
-Required.
-        [AllowedResourceActions <String[]>]: Set of tasks that can be performed on a resource.
-        [Condition <String>]: Optional constraints that must be met for the permission to be effective.
-Not supported for custom roles.
-        [ExcludedResourceActions <String[]>]: 
-      [TemplateId <String>]: Custom template identifier that can be set when isBuiltIn is false.
-This identifier is typically used if one needs an identifier to be the same across different directories.
-Read-only when isBuiltIn is true.
-      [Version <String>]: Indicates the version of the unifiedRoleDefinition object.
-Read-only when isBuiltIn is true.
     [RoleDefinitionId <String>]: Identifier of the unifiedRoleDefinition object that is being assigned to the principal or that the principal is eligible for.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -2249,10 +2263,55 @@ Supports $filter (eq, ne).
   [RoleEligibilitySchedules <IMicrosoftGraphUnifiedRoleEligibilitySchedule[]>]: 
   [TransitiveRoleAssignments <IMicrosoftGraphUnifiedRoleAssignment[]>]: 
 
-ENTITLEMENTMANAGEMENT `<IMicrosoftGraphRbacApplication>`: rbacApplication
+ENTITLEMENTMANAGEMENT <IMicrosoftGraphRbacApplication>: rbacApplication
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
+  [DeletedItems <IMicrosoftGraphDirectoryRoleManagementDeletedItemContainer>]: directoryRoleManagementDeletedItemContainer
+    [(Any) <Object>]: This indicates any property can be added to this object.
+    [Id <String>]: The unique identifier for an entity.
+Read-only.
+    [RoleDefinitions <IMicrosoftGraphUnifiedRoleDefinition[]>]: The soft-deleted custom role definitions in the directory.
+      [Id <String>]: The unique identifier for an entity.
+Read-only.
+      [AllowedPrincipalTypes <String>]: allowedRolePrincipalTypes
+      [Description <String>]: The description for the unifiedRoleDefinition.
+Read-only when isBuiltIn is true.
+      [DisplayName <String>]: The display name for the unifiedRoleDefinition.
+Read-only when isBuiltIn is true.
+Required.
+ Supports $filter (eq and startsWith).
+      [InheritsPermissionsFrom <IMicrosoftGraphUnifiedRoleDefinition[]>]: Read-only collection of role definitions that the given role definition inherits from.
+Only Microsoft Entra built-in roles support this attribute.
+      [IsBuiltIn <Boolean?>]: Flag indicating if the unifiedRoleDefinition is part of the default set included with the product or custom.
+Read-only.
+ Supports $filter (eq).
+      [IsEnabled <Boolean?>]: Flag indicating if the role is enabled for assignment.
+If false the role is not available for assignment.
+Read-only when isBuiltIn is true.
+      [IsPrivileged <Boolean?>]: Flag indicating if the role is privileged.
+Microsoft Entra ID defines a role as privileged if it contains at least one sensitive resource action in the rolePermissions and allowedResourceActions objects.
+Applies only for actions in the microsoft.directory resource namespace.
+Read-only.
+Supports $filter (eq).
+      [ResourceScopes <String[]>]: List of scopes permissions granted by the role definition apply to.
+Currently only / is supported.
+Read-only when isBuiltIn is true.
+DO NOT USE.
+This will be deprecated soon.
+Attach scope to role assignment.
+      [RolePermissions <IMicrosoftGraphUnifiedRolePermission[]>]: List of permissions included in the role.
+Read-only when isBuiltIn is true.
+Required.
+        [AllowedResourceActions <String[]>]: Set of tasks that can be performed on a resource.
+        [Condition <String>]: Optional constraints that must be met for the permission to be effective.
+Not supported for custom roles.
+        [ExcludedResourceActions <String[]>]: 
+      [TemplateId <String>]: Custom template identifier that can be set when isBuiltIn is false.
+This identifier is typically used if one needs an identifier to be the same across different directories.
+Read-only when isBuiltIn is true.
+      [Version <String>]: Indicates the version of the unifiedRoleDefinition object.
+Read-only when isBuiltIn is true.
   [ResourceNamespaces <IMicrosoftGraphUnifiedRbacResourceNamespace[]>]: 
     [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -2354,47 +2413,6 @@ Use appScopeId to limit the scope to an application only.
     [Principal <IMicrosoftGraphDirectoryObject>]: directoryObject
     [PrincipalId <String>]: Identifier of the principal that has been granted the role assignment or that's eligible for a role.
     [RoleDefinition <IMicrosoftGraphUnifiedRoleDefinition>]: unifiedRoleDefinition
-      [(Any) <Object>]: This indicates any property can be added to this object.
-      [Id <String>]: The unique identifier for an entity.
-Read-only.
-      [AllowedPrincipalTypes <String>]: allowedRolePrincipalTypes
-      [Description <String>]: The description for the unifiedRoleDefinition.
-Read-only when isBuiltIn is true.
-      [DisplayName <String>]: The display name for the unifiedRoleDefinition.
-Read-only when isBuiltIn is true.
-Required.
- Supports $filter (eq and startsWith).
-      [InheritsPermissionsFrom <IMicrosoftGraphUnifiedRoleDefinition[]>]: Read-only collection of role definitions that the given role definition inherits from.
-Only Microsoft Entra built-in roles support this attribute.
-      [IsBuiltIn <Boolean?>]: Flag indicating if the unifiedRoleDefinition is part of the default set included with the product or custom.
-Read-only.
- Supports $filter (eq).
-      [IsEnabled <Boolean?>]: Flag indicating if the role is enabled for assignment.
-If false the role is not available for assignment.
-Read-only when isBuiltIn is true.
-      [IsPrivileged <Boolean?>]: Flag indicating if the role is privileged.
-Microsoft Entra ID defines a role as privileged if it contains at least one sensitive resource action in the rolePermissions and allowedResourceActions objects.
-Applies only for actions in the microsoft.directory resource namespace.
-Read-only.
-Supports $filter (eq).
-      [ResourceScopes <String[]>]: List of scopes permissions granted by the role definition apply to.
-Currently only / is supported.
-Read-only when isBuiltIn is true.
-DO NOT USE.
-This will be deprecated soon.
-Attach scope to role assignment.
-      [RolePermissions <IMicrosoftGraphUnifiedRolePermission[]>]: List of permissions included in the role.
-Read-only when isBuiltIn is true.
-Required.
-        [AllowedResourceActions <String[]>]: Set of tasks that can be performed on a resource.
-        [Condition <String>]: Optional constraints that must be met for the permission to be effective.
-Not supported for custom roles.
-        [ExcludedResourceActions <String[]>]: 
-      [TemplateId <String>]: Custom template identifier that can be set when isBuiltIn is false.
-This identifier is typically used if one needs an identifier to be the same across different directories.
-Read-only when isBuiltIn is true.
-      [Version <String>]: Indicates the version of the unifiedRoleDefinition object.
-Read-only when isBuiltIn is true.
     [RoleDefinitionId <String>]: Identifier of the unifiedRoleDefinition object that is being assigned to the principal or that the principal is eligible for.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -2673,7 +2691,7 @@ Supports $filter (eq, ne).
   [RoleEligibilitySchedules <IMicrosoftGraphUnifiedRoleEligibilitySchedule[]>]: 
   [TransitiveRoleAssignments <IMicrosoftGraphUnifiedRoleAssignment[]>]: 
 
-EXCHANGE `<IMicrosoftGraphUnifiedRbacApplication>`: unifiedRbacApplication
+EXCHANGE <IMicrosoftGraphUnifiedRbacApplication>: unifiedRbacApplication
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -2821,27 +2839,4 @@ Supports $filter (eq, in).
 
 ## RELATED LINKS
 
-- [Update-MgBetaRoleManagement](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.devicemanagement.enrollment/update-mgbetarolemanagement)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.devicemanagement.enrollment/update-mgbetarolemanagement)

@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.DeviceManagement.Enrollment-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.devicemanagement.enrollment/set-mgbetadevicemanagementandroiddeviceownerenrollmentprofileenrollmenttimedevicemembershiptarget
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.DeviceManagement.Enrollment
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Set-MgBetaDeviceManagementAndroidDeviceOwnerEnrollmentProfileEnrollmentTimeDeviceMembershipTarget
 ---
@@ -26,7 +26,7 @@ Set-MgBetaDeviceManagementAndroidDeviceOwnerEnrollmentProfileEnrollmentTimeDevic
  [-EnrollmentTimeDeviceMembershipTargets <IMicrosoftGraphEnrollmentTimeDeviceMembershipTarget[]>]
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Set
@@ -38,6 +38,7 @@ Set-MgBetaDeviceManagementAndroidDeviceOwnerEnrollmentProfileEnrollmentTimeDevic
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### SetViaIdentityExpanded
@@ -49,7 +50,7 @@ Set-MgBetaDeviceManagementAndroidDeviceOwnerEnrollmentProfileEnrollmentTimeDevic
  [-EnrollmentTimeDeviceMembershipTargets <IMicrosoftGraphEnrollmentTimeDeviceMembershipTarget[]>]
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### SetViaIdentity
@@ -61,6 +62,7 @@ Set-MgBetaDeviceManagementAndroidDeviceOwnerEnrollmentProfileEnrollmentTimeDevic
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -71,6 +73,16 @@ This cmdlet has the following aliases,
 ## DESCRIPTION
 
 Invoke action setEnrollmentTimeDeviceMembershipTarget
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -130,7 +142,7 @@ HelpMessage: ''
 
 ### -BodyParameter
 
-
+.
 To construct, see NOTES section for BODYPARAMETER properties and create a hash table.
 
 ```yaml
@@ -201,7 +213,7 @@ HelpMessage: ''
 
 ### -EnrollmentTimeDeviceMembershipTargets
 
-
+.
 To construct, see NOTES section for ENROLLMENTTIMEDEVICEMEMBERSHIPTARGETS properties and create a hash table.
 
 ```yaml
@@ -459,7 +471,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IPathsKus6QcDevicemanagementAndroiddeviceownerenrollmentprofilesAndroiddeviceownerenrollmentprofileIdMicrosoftGraphSetenrollmenttimedevicemembershiptargetPostRequestbodyContentApplicationJsonSchema>`: .
+BODYPARAMETER <IPathsKus6QcDevicemanagementAndroiddeviceownerenrollmentprofilesAndroiddeviceownerenrollmentprofileIdMicrosoftGraphSetenrollmenttimedevicemembershiptargetPostRequestbodyContentApplicationJsonSchema>: .
   [(Any) <Object>]: This indicates any property can be added to this object.
   [EnrollmentTimeDeviceMembershipTargets <IMicrosoftGraphEnrollmentTimeDeviceMembershipTarget[]>]: 
     [TargetId <String>]: The unique identifiers of the targets that devices will become members of when enrolled with the asociated profile.
@@ -471,7 +483,7 @@ ENROLLMENTTIMEDEVICEMEMBERSHIPTARGETS <IMicrosoftGraphEnrollmentTimeDeviceMember
   [TargetType <EnrollmentTimeDeviceMembershipTargetType?>]: Represents the type of the targets that devices will become members of when enrolled with the associated profile.
 Possible values are staticSecurityGroup.
 
-INPUTOBJECT `<IDeviceManagementEnrollmentIdentity>`: Identity Parameter
+INPUTOBJECT <IDeviceManagementEnrollmentIdentity>: Identity Parameter
   [AndroidDeviceOwnerEnrollmentProfileId <String>]: The unique identifier of androidDeviceOwnerEnrollmentProfile
   [AndroidForWorkEnrollmentProfileId <String>]: The unique identifier of androidForWorkEnrollmentProfile
   [AppScopeId <String>]: The unique identifier of appScope
@@ -503,27 +515,4 @@ INPUTOBJECT `<IDeviceManagementEnrollmentIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [Set-MgBetaDeviceManagementAndroidDeviceOwnerEnrollmentProfileEnrollmentTimeDeviceMembershipTarget](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.devicemanagement.enrollment/set-mgbetadevicemanagementandroiddeviceownerenrollmentprofileenrollmenttimedevicemembershiptarget)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.devicemanagement.enrollment/set-mgbetadevicemanagementandroiddeviceownerenrollmentprofileenrollmenttimedevicemembershiptarget)
