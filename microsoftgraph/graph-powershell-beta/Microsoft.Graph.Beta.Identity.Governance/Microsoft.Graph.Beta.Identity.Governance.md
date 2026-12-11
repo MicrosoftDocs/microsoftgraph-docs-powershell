@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Beta.Identity.Governance
-Module Guid: 09a58263-545a-44e1-9a16-41133aca34a8
+Module Guid: 862f7245-cdf8-4436-95e7-ed3cbbb3b73b
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.beta.identity.governance/?view=graph-powershell-beta
 Help Version: 1.0.0.0
 Locale: en-US
@@ -821,6 +821,38 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItem](Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItem.md)
 
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicy](Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicy.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyCount](Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyCount.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyCreatedBy](Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyCreatedBy.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyLastModifiedBy](Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyLastModifiedBy.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyReport](Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyReport.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyReportSubject](Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyReportSubject.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyReportSubjectCount](Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyReportSubjectCount.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyRule](Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyRule.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyVersion](Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyVersion.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyVersionCreatedBy](Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyVersionCreatedBy.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyVersionLastModifiedBy](Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyVersionLastModifiedBy.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyVersionReport](Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyVersionReport.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyVersionReportSubject](Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyVersionReportSubject.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyVersionReportSubjectCount](Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyVersionReportSubjectCount.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyVersionRule](Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyVersionRule.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyVersionRuleCount](Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyVersionRuleCount.md)
+
 ### [Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemWorkflow](Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemWorkflow.md)
 
 ### [Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemWorkflowAdministrationScopeTarget](Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemWorkflowAdministrationScopeTarget.md)
@@ -860,6 +892,42 @@ Microsoft Graph PowerShell Cmdlets
 ### [Get-MgBetaIdentityGovernanceLifecycleWorkflowLastModifiedByServiceProvisioningError](Get-MgBetaIdentityGovernanceLifecycleWorkflowLastModifiedByServiceProvisioningError.md)
 
 ### [Get-MgBetaIdentityGovernanceLifecycleWorkflowLastModifiedByServiceProvisioningErrorCount](Get-MgBetaIdentityGovernanceLifecycleWorkflowLastModifiedByServiceProvisioningErrorCount.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicy](Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicy.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyCount](Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyCount.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyCreatedBy](Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyCreatedBy.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyLastModifiedBy](Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyLastModifiedBy.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyPriorityConfiguration](Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyPriorityConfiguration.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyPriorityConfigurationCount](Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyPriorityConfigurationCount.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyReport](Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyReport.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyReportSubject](Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyReportSubject.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyReportSubjectCount](Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyReportSubjectCount.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyRule](Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyRule.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyVersion](Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyVersion.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyVersionCreatedBy](Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyVersionCreatedBy.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyVersionLastModifiedBy](Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyVersionLastModifiedBy.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyVersionReport](Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyVersionReport.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyVersionReportSubject](Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyVersionReportSubject.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyVersionReportSubjectCount](Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyVersionReportSubjectCount.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyVersionRule](Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyVersionRule.md)
+
+### [Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyVersionRuleCount](Get-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyVersionRuleCount.md)
 
 ### [Get-MgBetaIdentityGovernanceLifecycleWorkflowPreviewScope](Get-MgBetaIdentityGovernanceLifecycleWorkflowPreviewScope.md)
 
@@ -1445,6 +1513,16 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Get-MgBetaRoleManagementDirectory](Get-MgBetaRoleManagementDirectory.md)
 
+### [Get-MgBetaRoleManagementDirectoryDeletedItem](Get-MgBetaRoleManagementDirectoryDeletedItem.md)
+
+### [Get-MgBetaRoleManagementDirectoryDeletedItemRoleDefinition](Get-MgBetaRoleManagementDirectoryDeletedItemRoleDefinition.md)
+
+### [Get-MgBetaRoleManagementDirectoryDeletedItemRoleDefinitionCount](Get-MgBetaRoleManagementDirectoryDeletedItemRoleDefinitionCount.md)
+
+### [Get-MgBetaRoleManagementDirectoryDeletedItemRoleDefinitionInheritPermissionFrom](Get-MgBetaRoleManagementDirectoryDeletedItemRoleDefinitionInheritPermissionFrom.md)
+
+### [Get-MgBetaRoleManagementDirectoryDeletedItemRoleDefinitionInheritPermissionFromCount](Get-MgBetaRoleManagementDirectoryDeletedItemRoleDefinitionInheritPermissionFromCount.md)
+
 ### [Get-MgBetaRoleManagementDirectoryResourceNamespace](Get-MgBetaRoleManagementDirectoryResourceNamespace.md)
 
 ### [Get-MgBetaRoleManagementDirectoryResourceNamespaceCount](Get-MgBetaRoleManagementDirectoryResourceNamespaceCount.md)
@@ -1583,6 +1661,16 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Get-MgBetaRoleManagementEnterpriseAppCount](Get-MgBetaRoleManagementEnterpriseAppCount.md)
 
+### [Get-MgBetaRoleManagementEnterpriseAppDeletedItem](Get-MgBetaRoleManagementEnterpriseAppDeletedItem.md)
+
+### [Get-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinition](Get-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinition.md)
+
+### [Get-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinitionCount](Get-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinitionCount.md)
+
+### [Get-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinitionInheritPermissionFrom](Get-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinitionInheritPermissionFrom.md)
+
+### [Get-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinitionInheritPermissionFromCount](Get-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinitionInheritPermissionFromCount.md)
+
 ### [Get-MgBetaRoleManagementEnterpriseAppResourceNamespace](Get-MgBetaRoleManagementEnterpriseAppResourceNamespace.md)
 
 ### [Get-MgBetaRoleManagementEnterpriseAppResourceNamespaceCount](Get-MgBetaRoleManagementEnterpriseAppResourceNamespaceCount.md)
@@ -1718,6 +1806,16 @@ Microsoft Graph PowerShell Cmdlets
 ### [Get-MgBetaRoleManagementEnterpriseAppTransitiveRoleAssignmentRoleDefinition](Get-MgBetaRoleManagementEnterpriseAppTransitiveRoleAssignmentRoleDefinition.md)
 
 ### [Get-MgBetaRoleManagementEntitlementManagement](Get-MgBetaRoleManagementEntitlementManagement.md)
+
+### [Get-MgBetaRoleManagementEntitlementManagementDeletedItem](Get-MgBetaRoleManagementEntitlementManagementDeletedItem.md)
+
+### [Get-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinition](Get-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinition.md)
+
+### [Get-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinitionCount](Get-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinitionCount.md)
+
+### [Get-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinitionInheritPermissionFrom](Get-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinitionInheritPermissionFrom.md)
+
+### [Get-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinitionInheritPermissionFromCount](Get-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinitionInheritPermissionFromCount.md)
 
 ### [Get-MgBetaRoleManagementEntitlementManagementResourceNamespace](Get-MgBetaRoleManagementEntitlementManagementResourceNamespace.md)
 
@@ -1917,13 +2015,25 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Invoke-MgBetaAcceptIdentityGovernanceAccessReviewUnifiedInstanceStageRecommendation](Invoke-MgBetaAcceptIdentityGovernanceAccessReviewUnifiedInstanceStageRecommendation.md)
 
+### [Invoke-MgBetaAssignedRoleManagementDirectoryDeletedItemRoleDefinitionInheritPermissionFromPrincipal](Invoke-MgBetaAssignedRoleManagementDirectoryDeletedItemRoleDefinitionInheritPermissionFromPrincipal.md)
+
+### [Invoke-MgBetaAssignedRoleManagementDirectoryDeletedItemRoleDefinitionPrincipal](Invoke-MgBetaAssignedRoleManagementDirectoryDeletedItemRoleDefinitionPrincipal.md)
+
 ### [Invoke-MgBetaAssignedRoleManagementDirectoryRoleDefinitionInheritPermissionFromPrincipal](Invoke-MgBetaAssignedRoleManagementDirectoryRoleDefinitionInheritPermissionFromPrincipal.md)
 
 ### [Invoke-MgBetaAssignedRoleManagementDirectoryRoleDefinitionPrincipal](Invoke-MgBetaAssignedRoleManagementDirectoryRoleDefinitionPrincipal.md)
 
+### [Invoke-MgBetaAssignedRoleManagementEnterpriseAppDeletedItemRoleDefinitionInheritPermissionFromPrincipal](Invoke-MgBetaAssignedRoleManagementEnterpriseAppDeletedItemRoleDefinitionInheritPermissionFromPrincipal.md)
+
+### [Invoke-MgBetaAssignedRoleManagementEnterpriseAppDeletedItemRoleDefinitionPrincipal](Invoke-MgBetaAssignedRoleManagementEnterpriseAppDeletedItemRoleDefinitionPrincipal.md)
+
 ### [Invoke-MgBetaAssignedRoleManagementEnterpriseAppRoleDefinitionInheritPermissionFromPrincipal](Invoke-MgBetaAssignedRoleManagementEnterpriseAppRoleDefinitionInheritPermissionFromPrincipal.md)
 
 ### [Invoke-MgBetaAssignedRoleManagementEnterpriseAppRoleDefinitionPrincipal](Invoke-MgBetaAssignedRoleManagementEnterpriseAppRoleDefinitionPrincipal.md)
+
+### [Invoke-MgBetaAssignedRoleManagementEntitlementManagementDeletedItemRoleDefinitionInheritPermissionFromPrincipal](Invoke-MgBetaAssignedRoleManagementEntitlementManagementDeletedItemRoleDefinitionInheritPermissionFromPrincipal.md)
+
+### [Invoke-MgBetaAssignedRoleManagementEntitlementManagementDeletedItemRoleDefinitionPrincipal](Invoke-MgBetaAssignedRoleManagementEntitlementManagementDeletedItemRoleDefinitionPrincipal.md)
 
 ### [Invoke-MgBetaAssignedRoleManagementEntitlementManagementRoleDefinitionInheritPermissionFromPrincipal](Invoke-MgBetaAssignedRoleManagementEntitlementManagementRoleDefinitionInheritPermissionFromPrincipal.md)
 
@@ -2084,6 +2194,14 @@ Microsoft Graph PowerShell Cmdlets
 ### [Invoke-MgBetaFilterRoleManagementEntitlementManagementRoleEligibilityScheduleRequestByCurrentUser](Invoke-MgBetaFilterRoleManagementEntitlementManagementRoleEligibilityScheduleRequestByCurrentUser.md)
 
 ### [Invoke-MgBetaGraphIdentityGovernanceLifecycleWorkflowInsight](Invoke-MgBetaGraphIdentityGovernanceLifecycleWorkflowInsight.md)
+
+### [Invoke-MgBetaImpactIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicy](Invoke-MgBetaImpactIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicy.md)
+
+### [Invoke-MgBetaImpactIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyVersion](Invoke-MgBetaImpactIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyVersion.md)
+
+### [Invoke-MgBetaImpactIdentityGovernanceLifecycleWorkflowLifecyclePolicy](Invoke-MgBetaImpactIdentityGovernanceLifecycleWorkflowLifecyclePolicy.md)
+
+### [Invoke-MgBetaImpactIdentityGovernanceLifecycleWorkflowLifecyclePolicyVersion](Invoke-MgBetaImpactIdentityGovernanceLifecycleWorkflowLifecyclePolicyVersion.md)
 
 ### [Invoke-MgBetaMyPrivilegedRoleAssignment](Invoke-MgBetaMyPrivilegedRoleAssignment.md)
 
@@ -2397,6 +2515,8 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [New-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemWorkflowTask](New-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemWorkflowTask.md)
 
+### [New-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicy](New-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicy.md)
+
 ### [New-MgBetaIdentityGovernanceLifecycleWorkflowNewVersion](New-MgBetaIdentityGovernanceLifecycleWorkflowNewVersion.md)
 
 ### [New-MgBetaIdentityGovernanceLifecycleWorkflowTask](New-MgBetaIdentityGovernanceLifecycleWorkflowTask.md)
@@ -2503,6 +2623,10 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [New-MgBetaProgramControlType](New-MgBetaProgramControlType.md)
 
+### [New-MgBetaRoleManagementDirectoryDeletedItemRoleDefinition](New-MgBetaRoleManagementDirectoryDeletedItemRoleDefinition.md)
+
+### [New-MgBetaRoleManagementDirectoryDeletedItemRoleDefinitionInheritPermissionFrom](New-MgBetaRoleManagementDirectoryDeletedItemRoleDefinitionInheritPermissionFrom.md)
+
 ### [New-MgBetaRoleManagementDirectoryResourceNamespace](New-MgBetaRoleManagementDirectoryResourceNamespace.md)
 
 ### [New-MgBetaRoleManagementDirectoryResourceNamespaceResourceAction](New-MgBetaRoleManagementDirectoryResourceNamespaceResourceAction.md)
@@ -2533,6 +2657,10 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [New-MgBetaRoleManagementEnterpriseApp](New-MgBetaRoleManagementEnterpriseApp.md)
 
+### [New-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinition](New-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinition.md)
+
+### [New-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinitionInheritPermissionFrom](New-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinitionInheritPermissionFrom.md)
+
 ### [New-MgBetaRoleManagementEnterpriseAppResourceNamespace](New-MgBetaRoleManagementEnterpriseAppResourceNamespace.md)
 
 ### [New-MgBetaRoleManagementEnterpriseAppResourceNamespaceResourceAction](New-MgBetaRoleManagementEnterpriseAppResourceNamespaceResourceAction.md)
@@ -2560,6 +2688,10 @@ Microsoft Graph PowerShell Cmdlets
 ### [New-MgBetaRoleManagementEnterpriseAppRoleEligibilityScheduleRequest](New-MgBetaRoleManagementEnterpriseAppRoleEligibilityScheduleRequest.md)
 
 ### [New-MgBetaRoleManagementEnterpriseAppTransitiveRoleAssignment](New-MgBetaRoleManagementEnterpriseAppTransitiveRoleAssignment.md)
+
+### [New-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinition](New-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinition.md)
+
+### [New-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinitionInheritPermissionFrom](New-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinitionInheritPermissionFrom.md)
 
 ### [New-MgBetaRoleManagementEntitlementManagementResourceNamespace](New-MgBetaRoleManagementEntitlementManagementResourceNamespace.md)
 
@@ -2939,11 +3071,15 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Remove-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItem](Remove-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItem.md)
 
+### [Remove-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicy](Remove-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicy.md)
+
 ### [Remove-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemWorkflow](Remove-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemWorkflow.md)
 
 ### [Remove-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemWorkflowTask](Remove-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemWorkflowTask.md)
 
 ### [Remove-MgBetaIdentityGovernanceLifecycleWorkflowInsight](Remove-MgBetaIdentityGovernanceLifecycleWorkflowInsight.md)
+
+### [Remove-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicy](Remove-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicy.md)
 
 ### [Remove-MgBetaIdentityGovernanceLifecycleWorkflowTask](Remove-MgBetaIdentityGovernanceLifecycleWorkflowTask.md)
 
@@ -3103,6 +3239,12 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Remove-MgBetaRoleManagementDirectory](Remove-MgBetaRoleManagementDirectory.md)
 
+### [Remove-MgBetaRoleManagementDirectoryDeletedItem](Remove-MgBetaRoleManagementDirectoryDeletedItem.md)
+
+### [Remove-MgBetaRoleManagementDirectoryDeletedItemRoleDefinition](Remove-MgBetaRoleManagementDirectoryDeletedItemRoleDefinition.md)
+
+### [Remove-MgBetaRoleManagementDirectoryDeletedItemRoleDefinitionInheritPermissionFrom](Remove-MgBetaRoleManagementDirectoryDeletedItemRoleDefinitionInheritPermissionFrom.md)
+
 ### [Remove-MgBetaRoleManagementDirectoryResourceNamespace](Remove-MgBetaRoleManagementDirectoryResourceNamespace.md)
 
 ### [Remove-MgBetaRoleManagementDirectoryResourceNamespaceResourceAction](Remove-MgBetaRoleManagementDirectoryResourceNamespaceResourceAction.md)
@@ -3139,6 +3281,12 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Remove-MgBetaRoleManagementEnterpriseApp](Remove-MgBetaRoleManagementEnterpriseApp.md)
 
+### [Remove-MgBetaRoleManagementEnterpriseAppDeletedItem](Remove-MgBetaRoleManagementEnterpriseAppDeletedItem.md)
+
+### [Remove-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinition](Remove-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinition.md)
+
+### [Remove-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinitionInheritPermissionFrom](Remove-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinitionInheritPermissionFrom.md)
+
 ### [Remove-MgBetaRoleManagementEnterpriseAppResourceNamespace](Remove-MgBetaRoleManagementEnterpriseAppResourceNamespace.md)
 
 ### [Remove-MgBetaRoleManagementEnterpriseAppResourceNamespaceResourceAction](Remove-MgBetaRoleManagementEnterpriseAppResourceNamespaceResourceAction.md)
@@ -3174,6 +3322,12 @@ Microsoft Graph PowerShell Cmdlets
 ### [Remove-MgBetaRoleManagementEnterpriseAppTransitiveRoleAssignmentAppScope](Remove-MgBetaRoleManagementEnterpriseAppTransitiveRoleAssignmentAppScope.md)
 
 ### [Remove-MgBetaRoleManagementEntitlementManagement](Remove-MgBetaRoleManagementEntitlementManagement.md)
+
+### [Remove-MgBetaRoleManagementEntitlementManagementDeletedItem](Remove-MgBetaRoleManagementEntitlementManagementDeletedItem.md)
+
+### [Remove-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinition](Remove-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinition.md)
+
+### [Remove-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinitionInheritPermissionFrom](Remove-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinitionInheritPermissionFrom.md)
 
 ### [Remove-MgBetaRoleManagementEntitlementManagementResourceNamespace](Remove-MgBetaRoleManagementEntitlementManagementResourceNamespace.md)
 
@@ -3235,7 +3389,39 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Restore-MgBetaIdentityGovernanceLifecycleWorkflow](Restore-MgBetaIdentityGovernanceLifecycleWorkflow.md)
 
+### [Restore-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicy](Restore-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicy.md)
+
+### [Restore-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyVersion](Restore-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyVersion.md)
+
 ### [Restore-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemWorkflow](Restore-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemWorkflow.md)
+
+### [Restore-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicy](Restore-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicy.md)
+
+### [Restore-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyVersion](Restore-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyVersion.md)
+
+### [Restore-MgBetaRoleManagementDirectoryDeletedItemRoleDefinition](Restore-MgBetaRoleManagementDirectoryDeletedItemRoleDefinition.md)
+
+### [Restore-MgBetaRoleManagementDirectoryDeletedItemRoleDefinitionInheritsPermissionsFrom](Restore-MgBetaRoleManagementDirectoryDeletedItemRoleDefinitionInheritsPermissionsFrom.md)
+
+### [Restore-MgBetaRoleManagementDirectoryRoleDefinition](Restore-MgBetaRoleManagementDirectoryRoleDefinition.md)
+
+### [Restore-MgBetaRoleManagementDirectoryRoleDefinitionInheritsPermissionsFrom](Restore-MgBetaRoleManagementDirectoryRoleDefinitionInheritsPermissionsFrom.md)
+
+### [Restore-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinition](Restore-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinition.md)
+
+### [Restore-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinitionInheritsPermissionsFrom](Restore-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinitionInheritsPermissionsFrom.md)
+
+### [Restore-MgBetaRoleManagementEnterpriseAppRoleDefinition](Restore-MgBetaRoleManagementEnterpriseAppRoleDefinition.md)
+
+### [Restore-MgBetaRoleManagementEnterpriseAppRoleDefinitionInheritsPermissionsFrom](Restore-MgBetaRoleManagementEnterpriseAppRoleDefinitionInheritsPermissionsFrom.md)
+
+### [Restore-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinition](Restore-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinition.md)
+
+### [Restore-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinitionInheritsPermissionsFrom](Restore-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinitionInheritsPermissionsFrom.md)
+
+### [Restore-MgBetaRoleManagementEntitlementManagementRoleDefinition](Restore-MgBetaRoleManagementEntitlementManagementRoleDefinition.md)
+
+### [Restore-MgBetaRoleManagementEntitlementManagementRoleDefinitionInheritsPermissionsFrom](Restore-MgBetaRoleManagementEntitlementManagementRoleDefinitionInheritsPermissionsFrom.md)
 
 ### [Resume-MgBetaEntitlementManagementAccessPackageAssignmentRequest](Resume-MgBetaEntitlementManagementAccessPackageAssignmentRequest.md)
 
@@ -3745,6 +3931,8 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Update-MgBetaIdentityGovernanceLifecycleWorkflowLastModifiedByMailboxSetting](Update-MgBetaIdentityGovernanceLifecycleWorkflowLastModifiedByMailboxSetting.md)
 
+### [Update-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyPriorityConfiguration](Update-MgBetaIdentityGovernanceLifecycleWorkflowLifecyclePolicyPriorityConfiguration.md)
+
 ### [Update-MgBetaIdentityGovernanceLifecycleWorkflowRunSubjectProcessingResultTaskProcessingResultSubjectMailboxSetting](Update-MgBetaIdentityGovernanceLifecycleWorkflowRunSubjectProcessingResultTaskProcessingResultSubjectMailboxSetting.md)
 
 ### [Update-MgBetaIdentityGovernanceLifecycleWorkflowRunTaskProcessingResultSubjectMailboxSetting](Update-MgBetaIdentityGovernanceLifecycleWorkflowRunTaskProcessingResultSubjectMailboxSetting.md)
@@ -3927,6 +4115,12 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Update-MgBetaRoleManagementDirectory](Update-MgBetaRoleManagementDirectory.md)
 
+### [Update-MgBetaRoleManagementDirectoryDeletedItem](Update-MgBetaRoleManagementDirectoryDeletedItem.md)
+
+### [Update-MgBetaRoleManagementDirectoryDeletedItemRoleDefinition](Update-MgBetaRoleManagementDirectoryDeletedItemRoleDefinition.md)
+
+### [Update-MgBetaRoleManagementDirectoryDeletedItemRoleDefinitionInheritPermissionFrom](Update-MgBetaRoleManagementDirectoryDeletedItemRoleDefinitionInheritPermissionFrom.md)
+
 ### [Update-MgBetaRoleManagementDirectoryResourceNamespace](Update-MgBetaRoleManagementDirectoryResourceNamespace.md)
 
 ### [Update-MgBetaRoleManagementDirectoryResourceNamespaceResourceAction](Update-MgBetaRoleManagementDirectoryResourceNamespaceResourceAction.md)
@@ -3963,6 +4157,12 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Update-MgBetaRoleManagementEnterpriseApp](Update-MgBetaRoleManagementEnterpriseApp.md)
 
+### [Update-MgBetaRoleManagementEnterpriseAppDeletedItem](Update-MgBetaRoleManagementEnterpriseAppDeletedItem.md)
+
+### [Update-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinition](Update-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinition.md)
+
+### [Update-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinitionInheritPermissionFrom](Update-MgBetaRoleManagementEnterpriseAppDeletedItemRoleDefinitionInheritPermissionFrom.md)
+
 ### [Update-MgBetaRoleManagementEnterpriseAppResourceNamespace](Update-MgBetaRoleManagementEnterpriseAppResourceNamespace.md)
 
 ### [Update-MgBetaRoleManagementEnterpriseAppResourceNamespaceResourceAction](Update-MgBetaRoleManagementEnterpriseAppResourceNamespaceResourceAction.md)
@@ -3998,6 +4198,12 @@ Microsoft Graph PowerShell Cmdlets
 ### [Update-MgBetaRoleManagementEnterpriseAppTransitiveRoleAssignmentAppScope](Update-MgBetaRoleManagementEnterpriseAppTransitiveRoleAssignmentAppScope.md)
 
 ### [Update-MgBetaRoleManagementEntitlementManagement](Update-MgBetaRoleManagementEntitlementManagement.md)
+
+### [Update-MgBetaRoleManagementEntitlementManagementDeletedItem](Update-MgBetaRoleManagementEntitlementManagementDeletedItem.md)
+
+### [Update-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinition](Update-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinition.md)
+
+### [Update-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinitionInheritPermissionFrom](Update-MgBetaRoleManagementEntitlementManagementDeletedItemRoleDefinitionInheritPermissionFrom.md)
 
 ### [Update-MgBetaRoleManagementEntitlementManagementResourceNamespace](Update-MgBetaRoleManagementEntitlementManagementResourceNamespace.md)
 
