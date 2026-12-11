@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.BackupRestore-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.backuprestore/update-mgbetasolutionbackuprestoreactivitylog
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.BackupRestore
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaSolutionBackupRestoreActivityLog
 ---
@@ -26,7 +26,7 @@ Update-MgBetaSolutionBackupRestoreActivityLog -ActivityLogBaseId <string>
  [-PerformedBy <string>] [-ResultStatus <string>] [-ServiceType <string>] [-Severity <string>]
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Update
@@ -36,7 +36,7 @@ Update-MgBetaSolutionBackupRestoreActivityLog -ActivityLogBaseId <string>
  -BodyParameter <IMicrosoftGraphActivityLogBase> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### UpdateViaIdentityExpanded
@@ -48,7 +48,7 @@ Update-MgBetaSolutionBackupRestoreActivityLog -InputObject <IBackupRestoreIdenti
  [-PerformedBy <string>] [-ResultStatus <string>] [-ServiceType <string>] [-Severity <string>]
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### UpdateViaIdentity
@@ -58,7 +58,7 @@ Update-MgBetaSolutionBackupRestoreActivityLog -InputObject <IBackupRestoreIdenti
  -BodyParameter <IMicrosoftGraphActivityLogBase> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -254,7 +254,7 @@ HelpMessage: ''
 
 ### -EventDateTime
 
-
+Timestamp of activity completion.
 
 ```yaml
 Type: System.DateTime
@@ -400,7 +400,7 @@ HelpMessage: ''
 
 ### -PerformedBy
 
-
+The identity of the person who performed the activity.
 
 ```yaml
 Type: System.String
@@ -667,8 +667,8 @@ Read-only.
       [Target <String>]: The target of the error.
     [Message <String>]: A non-localized message for the developer.
     [Target <String>]: The target of the error.
-  [EventDateTime <DateTime?>]: 
-  [PerformedBy <String>]: 
+  [EventDateTime <DateTime?>]: Timestamp of activity completion.
+  [PerformedBy <String>]: The identity of the person who performed the activity.
   [ResultStatus <String>]: activityLogResultStatus
   [ServiceType <String>]: serviceType
   [Severity <String>]: activityLogSeverity
@@ -699,6 +699,7 @@ INPUTOBJECT `<IBackupRestoreIdentity>`: Identity Parameter
   [DriveProtectionUnitsBulkAdditionJobId <String>]: The unique identifier of driveProtectionUnitsBulkAdditionJob
   [DriveRestoreArtifactId <String>]: The unique identifier of driveRestoreArtifact
   [DriveRestoreArtifactsBulkAdditionRequestId <String>]: The unique identifier of driveRestoreArtifactsBulkAdditionRequest
+  [EntraProtectionPolicyId <String>]: The unique identifier of entraProtectionPolicy
   [ExchangeProtectionPolicyId <String>]: The unique identifier of exchangeProtectionPolicy
   [ExchangeRestoreSessionId <String>]: The unique identifier of exchangeRestoreSession
   [ExclusionUnitBaseId <String>]: The unique identifier of exclusionUnitBase
