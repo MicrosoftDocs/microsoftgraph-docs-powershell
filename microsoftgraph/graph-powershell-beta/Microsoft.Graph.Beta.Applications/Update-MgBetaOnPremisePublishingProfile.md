@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Applications-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.applications/update-mgbetaonpremisepublishingprofile
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Applications
-ms.date: 09/30/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaOnPremisePublishingProfile
 ---
@@ -30,6 +30,7 @@ Update-MgBetaOnPremisePublishingProfile -OnPremisesPublishingProfileId <string>
  [-Sensors <IMicrosoftGraphPrivateAccessSensor[]>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Update
@@ -39,7 +40,7 @@ Update-MgBetaOnPremisePublishingProfile -OnPremisesPublishingProfileId <string>
  -BodyParameter <IMicrosoftGraphOnPremisesPublishingProfile> [-ResponseHeadersVariable <string>]
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### UpdateViaIdentityExpanded
@@ -55,6 +56,7 @@ Update-MgBetaOnPremisePublishingProfile -InputObject <IApplicationsIdentity>
  [-Sensors <IMicrosoftGraphPrivateAccessSensor[]>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### UpdateViaIdentity
@@ -64,7 +66,7 @@ Update-MgBetaOnPremisePublishingProfile -InputObject <IApplicationsIdentity>
  -BodyParameter <IMicrosoftGraphOnPremisesPublishingProfile> [-ResponseHeadersVariable <string>]
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -843,6 +845,9 @@ Both the client and the web API app must be registered in the same tenant.
       [Oauth2PermissionScopes <IMicrosoftGraphPermissionScope[]>]: The definition of the delegated permissions exposed by the web API represented by this application registration.
 These delegated permissions may be requested by a client application, and may be granted by users or administrators during consent.
 Delegated permissions are sometimes referred to as OAuth 2.0 scopes.
+These scopes and the application's appRoles share a default limit of 700 permission definitions per application.
+Enabled and disabled definitions both count.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
         [AdminConsentDescription <String>]: A description of the delegated permissions, intended to be read by an administrator granting the permission on behalf of all users.
 This text appears in tenant-wide admin consent experiences.
         [AdminConsentDisplayName <String>]: The permission's title, intended to be read by an administrator granting the permission on behalf of all users.
@@ -1035,6 +1040,10 @@ Applications created before this date are not affected.
     [AppRoles <IMicrosoftGraphAppRole[]>]: The collection of roles defined for the application.
 With app role assignments, these roles can be assigned to users, groups, or service principals associated with other applications.
 Not nullable.
+App roles and exposed delegated permission scopes (api.oauth2PermissionScopes) share a default limit of 700 permission definitions per application.
+Enabled and disabled definitions both count.
+This limit is separate from the aggregate 1,200-entry application manifest limit and from app role assignment limits.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
       [AllowedMemberTypes <String[]>]: Specifies whether this app role can be assigned to users and groups (by setting to ['User']), to other application's (by setting to ['Application'], or both (by setting to ['User', 'Application']).
 App roles supporting assignment to other applications' service principals are also known as application permissions.
 The 'Application' value is only supported for app roles defined on application entities.
@@ -1284,7 +1293,8 @@ For all new Application Proxy apps, the property is set to true by default.
 For all existing apps, the property is set to false.
       [IsContinuousAccessEvaluationEnabled <Boolean?>]: Indicates whether continuous access evaluation is enabled for Application Proxy application.
 For all Application Proxy apps, the property is set to true by default.
-      [IsDeviceAccessEnabled <Boolean?>]: 
+      [IsDeviceAccessEnabled <Boolean?>]: Indicates whether the Microsoft Entra Private Access application is accessible or available in device access mode.
+false by default.
       [IsDnsResolutionEnabled <Boolean?>]: Indicates Microsoft Entra Private Access should handle DNS resolution.
 false by default.
       [IsHttpOnlyCookieEnabled <Boolean?>]: Indicates if the HTTPOnly cookie flag should be set in the HTTP response headers.
@@ -1850,6 +1860,9 @@ Both the client and the web API app must be registered in the same tenant.
         [Oauth2PermissionScopes <IMicrosoftGraphPermissionScope[]>]: The definition of the delegated permissions exposed by the web API represented by this application registration.
 These delegated permissions may be requested by a client application, and may be granted by users or administrators during consent.
 Delegated permissions are sometimes referred to as OAuth 2.0 scopes.
+These scopes and the application's appRoles share a default limit of 700 permission definitions per application.
+Enabled and disabled definitions both count.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
           [AdminConsentDescription <String>]: A description of the delegated permissions, intended to be read by an administrator granting the permission on behalf of all users.
 This text appears in tenant-wide admin consent experiences.
           [AdminConsentDisplayName <String>]: The permission's title, intended to be read by an administrator granting the permission on behalf of all users.
@@ -2042,6 +2055,10 @@ Applications created before this date are not affected.
       [AppRoles <IMicrosoftGraphAppRole[]>]: The collection of roles defined for the application.
 With app role assignments, these roles can be assigned to users, groups, or service principals associated with other applications.
 Not nullable.
+App roles and exposed delegated permission scopes (api.oauth2PermissionScopes) share a default limit of 700 permission definitions per application.
+Enabled and disabled definitions both count.
+This limit is separate from the aggregate 1,200-entry application manifest limit and from app role assignment limits.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
         [AllowedMemberTypes <String[]>]: Specifies whether this app role can be assigned to users and groups (by setting to ['User']), to other application's (by setting to ['Application'], or both (by setting to ['User', 'Application']).
 App roles supporting assignment to other applications' service principals are also known as application permissions.
 The 'Application' value is only supported for app roles defined on application entities.
@@ -2291,7 +2308,8 @@ For all new Application Proxy apps, the property is set to true by default.
 For all existing apps, the property is set to false.
         [IsContinuousAccessEvaluationEnabled <Boolean?>]: Indicates whether continuous access evaluation is enabled for Application Proxy application.
 For all Application Proxy apps, the property is set to true by default.
-        [IsDeviceAccessEnabled <Boolean?>]: 
+        [IsDeviceAccessEnabled <Boolean?>]: Indicates whether the Microsoft Entra Private Access application is accessible or available in device access mode.
+false by default.
         [IsDnsResolutionEnabled <Boolean?>]: Indicates Microsoft Entra Private Access should handle DNS resolution.
 false by default.
         [IsHttpOnlyCookieEnabled <Boolean?>]: Indicates if the HTTPOnly cookie flag should be set in the HTTP response headers.
@@ -2844,6 +2862,9 @@ Both the client and the web API app must be registered in the same tenant.
       [Oauth2PermissionScopes <IMicrosoftGraphPermissionScope[]>]: The definition of the delegated permissions exposed by the web API represented by this application registration.
 These delegated permissions may be requested by a client application, and may be granted by users or administrators during consent.
 Delegated permissions are sometimes referred to as OAuth 2.0 scopes.
+These scopes and the application's appRoles share a default limit of 700 permission definitions per application.
+Enabled and disabled definitions both count.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
         [AdminConsentDescription <String>]: A description of the delegated permissions, intended to be read by an administrator granting the permission on behalf of all users.
 This text appears in tenant-wide admin consent experiences.
         [AdminConsentDisplayName <String>]: The permission's title, intended to be read by an administrator granting the permission on behalf of all users.
@@ -3036,6 +3057,10 @@ Applications created before this date are not affected.
     [AppRoles <IMicrosoftGraphAppRole[]>]: The collection of roles defined for the application.
 With app role assignments, these roles can be assigned to users, groups, or service principals associated with other applications.
 Not nullable.
+App roles and exposed delegated permission scopes (api.oauth2PermissionScopes) share a default limit of 700 permission definitions per application.
+Enabled and disabled definitions both count.
+This limit is separate from the aggregate 1,200-entry application manifest limit and from app role assignment limits.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
       [AllowedMemberTypes <String[]>]: Specifies whether this app role can be assigned to users and groups (by setting to ['User']), to other application's (by setting to ['Application'], or both (by setting to ['User', 'Application']).
 App roles supporting assignment to other applications' service principals are also known as application permissions.
 The 'Application' value is only supported for app roles defined on application entities.
@@ -3264,7 +3289,8 @@ For all new Application Proxy apps, the property is set to true by default.
 For all existing apps, the property is set to false.
       [IsContinuousAccessEvaluationEnabled <Boolean?>]: Indicates whether continuous access evaluation is enabled for Application Proxy application.
 For all Application Proxy apps, the property is set to true by default.
-      [IsDeviceAccessEnabled <Boolean?>]: 
+      [IsDeviceAccessEnabled <Boolean?>]: Indicates whether the Microsoft Entra Private Access application is accessible or available in device access mode.
+false by default.
       [IsDnsResolutionEnabled <Boolean?>]: Indicates Microsoft Entra Private Access should handle DNS resolution.
 false by default.
       [IsHttpOnlyCookieEnabled <Boolean?>]: Indicates if the HTTPOnly cookie flag should be set in the HTTP response headers.
@@ -3806,6 +3832,9 @@ Both the client and the web API app must be registered in the same tenant.
         [Oauth2PermissionScopes <IMicrosoftGraphPermissionScope[]>]: The definition of the delegated permissions exposed by the web API represented by this application registration.
 These delegated permissions may be requested by a client application, and may be granted by users or administrators during consent.
 Delegated permissions are sometimes referred to as OAuth 2.0 scopes.
+These scopes and the application's appRoles share a default limit of 700 permission definitions per application.
+Enabled and disabled definitions both count.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
           [AdminConsentDescription <String>]: A description of the delegated permissions, intended to be read by an administrator granting the permission on behalf of all users.
 This text appears in tenant-wide admin consent experiences.
           [AdminConsentDisplayName <String>]: The permission's title, intended to be read by an administrator granting the permission on behalf of all users.
@@ -3998,6 +4027,10 @@ Applications created before this date are not affected.
       [AppRoles <IMicrosoftGraphAppRole[]>]: The collection of roles defined for the application.
 With app role assignments, these roles can be assigned to users, groups, or service principals associated with other applications.
 Not nullable.
+App roles and exposed delegated permission scopes (api.oauth2PermissionScopes) share a default limit of 700 permission definitions per application.
+Enabled and disabled definitions both count.
+This limit is separate from the aggregate 1,200-entry application manifest limit and from app role assignment limits.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
         [AllowedMemberTypes <String[]>]: Specifies whether this app role can be assigned to users and groups (by setting to ['User']), to other application's (by setting to ['Application'], or both (by setting to ['User', 'Application']).
 App roles supporting assignment to other applications' service principals are also known as application permissions.
 The 'Application' value is only supported for app roles defined on application entities.
@@ -4226,7 +4259,8 @@ For all new Application Proxy apps, the property is set to true by default.
 For all existing apps, the property is set to false.
         [IsContinuousAccessEvaluationEnabled <Boolean?>]: Indicates whether continuous access evaluation is enabled for Application Proxy application.
 For all Application Proxy apps, the property is set to true by default.
-        [IsDeviceAccessEnabled <Boolean?>]: 
+        [IsDeviceAccessEnabled <Boolean?>]: Indicates whether the Microsoft Entra Private Access application is accessible or available in device access mode.
+false by default.
         [IsDnsResolutionEnabled <Boolean?>]: Indicates Microsoft Entra Private Access should handle DNS resolution.
 false by default.
         [IsHttpOnlyCookieEnabled <Boolean?>]: Indicates if the HTTPOnly cookie flag should be set in the HTTP response headers.
@@ -4752,6 +4786,7 @@ INPUTOBJECT `<IApplicationsIdentity>`: Identity Parameter
   [ApplicationTemplateId <String>]: The unique identifier of applicationTemplate
   [ApprovedClientAppId <String>]: The unique identifier of approvedClientApp
   [ClaimsMappingPolicyId <String>]: The unique identifier of claimsMappingPolicy
+  [ComplianceIssueId <String>]: The unique identifier of complianceIssue
   [ConnectorGroupId <String>]: The unique identifier of connectorGroup
   [ConnectorId <String>]: The unique identifier of connector
   [DelegatedPermissionClassificationId <String>]: The unique identifier of delegatedPermissionClassification

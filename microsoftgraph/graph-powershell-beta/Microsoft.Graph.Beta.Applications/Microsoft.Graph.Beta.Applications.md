@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Beta.Applications
-Module Guid: e164fadb-dcd2-4723-a48c-2e89bfd8a422
+Module Guid: 428c461b-c747-4b24-8911-31a50ec4d100
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.beta.applications/?view=graph-powershell-beta
 Help Version: 1.0.0.0
 Locale: en-US
@@ -285,6 +285,14 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Get-MgBetaServicePrincipalLicenseDetailTeamLicensingDetail](Get-MgBetaServicePrincipalLicenseDetailTeamLicensingDetail.md)
 
+### [Get-MgBetaServicePrincipalLifecycle](Get-MgBetaServicePrincipalLifecycle.md)
+
+### [Get-MgBetaServicePrincipalLifecycleComplianceIssue](Get-MgBetaServicePrincipalLifecycleComplianceIssue.md)
+
+### [Get-MgBetaServicePrincipalLifecycleComplianceIssueCount](Get-MgBetaServicePrincipalLifecycleComplianceIssueCount.md)
+
+### [Get-MgBetaServicePrincipalLifecycleEffectiveGoverningPolicy](Get-MgBetaServicePrincipalLifecycleEffectiveGoverningPolicy.md)
+
 ### [Get-MgBetaServicePrincipalMemberGroup](Get-MgBetaServicePrincipalMemberGroup.md)
 
 ### [Get-MgBetaServicePrincipalMemberObject](Get-MgBetaServicePrincipalMemberObject.md)
@@ -434,6 +442,8 @@ Microsoft Graph PowerShell Cmdlets
 ### [Get-MgBetaUserAppRoleAssignment](Get-MgBetaUserAppRoleAssignment.md)
 
 ### [Get-MgBetaUserAppRoleAssignmentCount](Get-MgBetaUserAppRoleAssignmentCount.md)
+
+### [Invoke-MgBetaAttestServicePrincipal](Invoke-MgBetaAttestServicePrincipal.md)
 
 ### [Invoke-MgBetaCategoryApplicationTemplate](Invoke-MgBetaCategoryApplicationTemplate.md)
 
@@ -665,6 +675,8 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Remove-MgBetaServicePrincipalLicenseDetail](Remove-MgBetaServicePrincipalLicenseDetail.md)
 
+### [Remove-MgBetaServicePrincipalLifecycle](Remove-MgBetaServicePrincipalLifecycle.md)
+
 ### [Remove-MgBetaServicePrincipalOwnerDirectoryObjectByRef](Remove-MgBetaServicePrincipalOwnerDirectoryObjectByRef.md)
 
 ### [Remove-MgBetaServicePrincipalPasswordSingleSignOnCredential](Remove-MgBetaServicePrincipalPasswordSingleSignOnCredential.md)
@@ -806,6 +818,8 @@ Microsoft Graph PowerShell Cmdlets
 ### [Update-MgBetaServicePrincipalEndpoint](Update-MgBetaServicePrincipalEndpoint.md)
 
 ### [Update-MgBetaServicePrincipalLicenseDetail](Update-MgBetaServicePrincipalLicenseDetail.md)
+
+### [Update-MgBetaServicePrincipalLifecycle](Update-MgBetaServicePrincipalLifecycle.md)
 
 ### [Update-MgBetaServicePrincipalPasswordSingleSignOnCredential](Update-MgBetaServicePrincipalPasswordSingleSignOnCredential.md)
 
