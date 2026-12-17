@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Teams-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/set-mgbetachatrscconfiguration
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Teams
-ms.date: 10/02/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Set-MgBetaChatRscConfiguration
 ---
@@ -23,7 +23,7 @@ Update Chat RSC configuration for tenant.
 Set-MgBetaChatRscConfiguration -State <MicrosoftGraphRscConfigurationState>
  [-AdditionalProperties <hashtable>] [-Break] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

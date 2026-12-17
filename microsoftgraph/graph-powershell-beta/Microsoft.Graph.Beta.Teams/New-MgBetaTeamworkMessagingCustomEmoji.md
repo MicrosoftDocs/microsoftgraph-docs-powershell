@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Teams-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/new-mgbetateamworkmessagingcustomemoji
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Teams
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgBetaTeamworkMessagingCustomEmoji
 ---
@@ -23,9 +23,10 @@ The emoji image is provided as base64-encoded content bytes.
 ```
 New-MgBetaTeamworkMessagingCustomEmoji [-ResponseHeadersVariable <string>]
  [-AdditionalProperties <hashtable>] [-ContentBytes <string>] [-CreatedBy <hashtable>]
- [-CreatedDateTime <datetime>] [-DisplayName <string>] [-Break] [-Headers <IDictionary>]
- [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
- [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-CreatedDateTime <datetime>] [-DisplayName <string>] [-Id <string>] [-Break]
+ [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
+ [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Create
@@ -35,6 +36,7 @@ New-MgBetaTeamworkMessagingCustomEmoji -BodyParameter <IMicrosoftGraphTeamworkCu
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -287,6 +289,28 @@ AcceptedValues: []
 HelpMessage: ''
 ```
 
+### -Id
+
+The unique identifier for an entity.
+Read-only.
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: CreateExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
 ### -Proxy
 
 The URI for the proxy server to use
@@ -426,6 +450,8 @@ For information on hash tables, run Get-Help about_Hash_Tables.
 
 BODYPARAMETER `<IMicrosoftGraphTeamworkCustomEmoji>`: teamworkCustomEmoji
   [(Any) <Object>]: This indicates any property can be added to this object.
+  [Id <String>]: The unique identifier for an entity.
+Read-only.
   [ContentBytes <String>]: The base64-encoded image content of the emoji.
 Supported formats include PNG and GIF.
   [CreatedBy <IMicrosoftGraphCustomEmojiFromIdentitySet>]: customEmojiFromIdentitySet
