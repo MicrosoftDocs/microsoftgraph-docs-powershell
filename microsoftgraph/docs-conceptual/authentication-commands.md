@@ -16,7 +16,7 @@ ms.author: eunicewaweru
 Microsoft Graph PowerShell supports two types of authentication: delegated and app-only access. There are a number of cmdlets that can be used to manage the different parameters required during authentication. For example, you can manage environment, application ID, and certificate settings. In this article, we look at the different cmdlets that are associated with authentication.
 
 > [!IMPORTANT]
-> When you use Microsoft Graph PowerShell with the **Microsoft Graph Command Line Tools** application, use Microsoft Graph PowerShell version 2.37.0 or later. If you use an earlier version, [learn about the upcoming interactive sign-in change](<developer-blog-url>).
+> When you use Microsoft Graph PowerShell with the **Microsoft Graph Command Line Tools** application, use Microsoft Graph PowerShell version 2.37.0 or later. If you use an earlier version, [learn about the upcoming interactive sign-in change](https://devblogs.microsoft.com/microsoft365dev/upcoming-security-change-to-microsoft-graph-powershell-interactive-sign-in/).
 
 ## Use Connect-MgGraph
 
