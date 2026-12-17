@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Applications-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.applications/update-mgapplication
 Locale: en-US
 Module Name: Microsoft.Graph.Applications
-ms.date: 09/30/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgApplication
 ---
@@ -57,7 +57,7 @@ Update-MgApplication -ApplicationId <string> [-ResponseHeadersVariable <string>]
  [-VerifiedPublisher <IMicrosoftGraphVerifiedPublisher>] [-Web <IMicrosoftGraphWebApplication>]
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Update
@@ -67,6 +67,7 @@ Update-MgApplication -ApplicationId <string> -BodyParameter <IMicrosoftGraphAppl
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### UpdateViaIdentityExpanded
@@ -105,7 +106,7 @@ Update-MgApplication -InputObject <IApplicationsIdentity> [-ResponseHeadersVaria
  [-VerifiedPublisher <IMicrosoftGraphVerifiedPublisher>] [-Web <IMicrosoftGraphWebApplication>]
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### UpdateViaIdentity
@@ -115,7 +116,7 @@ Update-MgApplication -InputObject <IApplicationsIdentity>
  -BodyParameter <IMicrosoftGraphApplication> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -356,6 +357,10 @@ HelpMessage: ''
 The collection of roles defined for the application.
 With app role assignments, these roles can be assigned to users, groups, or service principals associated with other applications.
 Not nullable.
+App roles and exposed delegated permission scopes (api.oauth2PermissionScopes) share a default limit of 700 permission definitions per application.
+Enabled and disabled definitions both count.
+This limit is separate from the aggregate 1,200-entry application manifest limit and from app role assignment limits.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
 To construct, see NOTES section for APPROLES properties and create a hash table.
 
 ```yaml
@@ -2060,6 +2065,9 @@ Both the client and the web API app must be registered in the same tenant.
   [Oauth2PermissionScopes <IMicrosoftGraphPermissionScope[]>]: The definition of the delegated permissions exposed by the web API represented by this application registration.
 These delegated permissions may be requested by a client application, and may be granted by users or administrators during consent.
 Delegated permissions are sometimes referred to as OAuth 2.0 scopes.
+These scopes and the application's appRoles share a default limit of 700 permission definitions per application.
+Enabled and disabled definitions both count.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
     [AdminConsentDescription <String>]: A description of the delegated permissions, intended to be read by an administrator granting the permission on behalf of all users.
 This text appears in tenant-wide admin consent experiences.
     [AdminConsentDisplayName <String>]: The permission's title, intended to be read by an administrator granting the permission on behalf of all users.
@@ -2153,6 +2161,10 @@ For existing applications, the enforcement date can be retroactively applied.
 APPROLES <IMicrosoftGraphAppRole[]>: The collection of roles defined for the application.
 With app role assignments, these roles can be assigned to users, groups, or service principals associated with other applications.
 Not nullable.
+App roles and exposed delegated permission scopes (api.oauth2PermissionScopes) share a default limit of 700 permission definitions per application.
+Enabled and disabled definitions both count.
+This limit is separate from the aggregate 1,200-entry application manifest limit and from app role assignment limits.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
   [AllowedMemberTypes <String[]>]: Specifies whether this app role can be assigned to users and groups (by setting to ['User']), to other application's (by setting to ['Application'], or both (by setting to ['User', 'Application']).
 App roles supporting assignment to other applications' service principals are also known as application permissions.
 The 'Application' value is only supported for app roles defined on application entities.
@@ -2212,6 +2224,9 @@ Both the client and the web API app must be registered in the same tenant.
     [Oauth2PermissionScopes <IMicrosoftGraphPermissionScope[]>]: The definition of the delegated permissions exposed by the web API represented by this application registration.
 These delegated permissions may be requested by a client application, and may be granted by users or administrators during consent.
 Delegated permissions are sometimes referred to as OAuth 2.0 scopes.
+These scopes and the application's appRoles share a default limit of 700 permission definitions per application.
+Enabled and disabled definitions both count.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
       [AdminConsentDescription <String>]: A description of the delegated permissions, intended to be read by an administrator granting the permission on behalf of all users.
 This text appears in tenant-wide admin consent experiences.
       [AdminConsentDisplayName <String>]: The permission's title, intended to be read by an administrator granting the permission on behalf of all users.
@@ -2308,6 +2323,10 @@ For existing applications, the enforcement date can be retroactively applied.
   [AppRoles <IMicrosoftGraphAppRole[]>]: The collection of roles defined for the application.
 With app role assignments, these roles can be assigned to users, groups, or service principals associated with other applications.
 Not nullable.
+App roles and exposed delegated permission scopes (api.oauth2PermissionScopes) share a default limit of 700 permission definitions per application.
+Enabled and disabled definitions both count.
+This limit is separate from the aggregate 1,200-entry application manifest limit and from app role assignment limits.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
     [AllowedMemberTypes <String[]>]: Specifies whether this app role can be assigned to users and groups (by setting to ['User']), to other application's (by setting to ['Application'], or both (by setting to ['User', 'Application']).
 App roles supporting assignment to other applications' service principals are also known as application permissions.
 The 'Application' value is only supported for app roles defined on application entities.
