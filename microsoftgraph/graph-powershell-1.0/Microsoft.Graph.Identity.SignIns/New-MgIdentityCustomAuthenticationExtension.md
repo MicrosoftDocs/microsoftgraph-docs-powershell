@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Identity.SignIns-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.identity.signins/new-mgidentitycustomauthenticationextension
 Locale: en-US
 Module Name: Microsoft.Graph.Identity.SignIns
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgIdentityCustomAuthenticationExtension
 ---
@@ -31,7 +31,7 @@ New-MgIdentityCustomAuthenticationExtension [-ResponseHeadersVariable <string>]
  [-DisplayName <string>] [-EndpointConfiguration <hashtable>] [-Id <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Create
@@ -41,7 +41,7 @@ New-MgIdentityCustomAuthenticationExtension
  -BodyParameter <IMicrosoftGraphCustomAuthenticationExtension> [-ResponseHeadersVariable <string>]
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -635,11 +635,12 @@ BODYPARAMETER `<IMicrosoftGraphCustomAuthenticationExtension>`: customAuthentica
   [ClientConfiguration <IMicrosoftGraphCustomExtensionClientConfiguration>]: customExtensionClientConfiguration
     [(Any) <Object>]: This indicates any property can be added to this object.
     [MaximumRetries <Int32?>]: The max number of retries that Microsoft Entra ID makes to the external API.
-Values of 0 or 1 are supported.
+For a roleManagementCustomCalloutExtension, the valid range is from 0 through 5.
+For other custom extensions, values of 0 or 1 are supported.
 If null, the default for the service applies.
     [TimeoutInMilliseconds <Int32?>]: The max duration in milliseconds that Microsoft Entra ID waits for a response from the external app before it shuts down the connection.
-The valid range is between 200 and 2000 milliseconds.
-Default duration is 1000.
+For a roleManagementCustomCalloutExtension, the valid range is from 1000 through 60000 milliseconds.
+For other custom extensions, the valid range is from 200 through 2000 milliseconds and the default is 1000 milliseconds.
   [Description <String>]: Description for the customCalloutExtension object.
   [DisplayName <String>]: Display name for the customCalloutExtension object.
   [EndpointConfiguration <IMicrosoftGraphCustomExtensionEndpointConfiguration>]: customExtensionEndpointConfiguration
@@ -652,11 +653,12 @@ Read-only.
 CLIENTCONFIGURATION `<IMicrosoftGraphCustomExtensionClientConfiguration>`: customExtensionClientConfiguration
   [(Any) <Object>]: This indicates any property can be added to this object.
   [MaximumRetries <Int32?>]: The max number of retries that Microsoft Entra ID makes to the external API.
-Values of 0 or 1 are supported.
+For a roleManagementCustomCalloutExtension, the valid range is from 0 through 5.
+For other custom extensions, values of 0 or 1 are supported.
 If null, the default for the service applies.
   [TimeoutInMilliseconds <Int32?>]: The max duration in milliseconds that Microsoft Entra ID waits for a response from the external app before it shuts down the connection.
-The valid range is between 200 and 2000 milliseconds.
-Default duration is 1000.
+For a roleManagementCustomCalloutExtension, the valid range is from 1000 through 60000 milliseconds.
+For other custom extensions, the valid range is from 200 through 2000 milliseconds and the default is 1000 milliseconds.
 
 
 ## RELATED LINKS
