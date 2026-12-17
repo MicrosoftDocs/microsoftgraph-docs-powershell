@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Planner-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/update-mgbetaplannerrostermember
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Planner
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaPlannerRosterMember
 ---
@@ -25,6 +25,7 @@ Update-MgBetaPlannerRosterMember -PlannerRosterId <string> -PlannerRosterMemberI
  [-Roles <string[]>] [-TenantId <string>] [-UserId <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Update
@@ -34,7 +35,7 @@ Update-MgBetaPlannerRosterMember -PlannerRosterId <string> -PlannerRosterMemberI
  -BodyParameter <IMicrosoftGraphPlannerRosterMember> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### UpdateViaIdentityExpanded
@@ -44,7 +45,7 @@ Update-MgBetaPlannerRosterMember -InputObject <IPlannerIdentity> [-ResponseHeade
  [-AdditionalProperties <hashtable>] [-Id <string>] [-Roles <string[]>] [-TenantId <string>]
  [-UserId <string>] [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### UpdateViaIdentity
@@ -54,7 +55,7 @@ Update-MgBetaPlannerRosterMember -InputObject <IPlannerIdentity>
  -BodyParameter <IMicrosoftGraphPlannerRosterMember> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -574,8 +575,19 @@ Currently only the users from the same tenant can be added to a plannerRoster.
   [UserId <String>]: Identifier of the user.
 
 INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
+  [BucketId <String>]: The unique identifier of bucket
+  [ChecklistItemV4Id <String>]: The unique identifier of checklistItemV4
+  [ContentLinkId <String>]: The unique identifier of contentLink
+  [CustomFieldDefinitionId <String>]: The unique identifier of customFieldDefinition
+  [CustomFieldValueId <String>]: The unique identifier of customFieldValue
+  [DependencyId <String>]: The unique identifier of dependency
+  [GoalId <String>]: The unique identifier of goal
   [GroupId <String>]: The unique identifier of group
+  [HistoryItemId <String>]: The unique identifier of historyItem
+  [PlanContextLinkId <String>]: The unique identifier of planContextLink
+  [PlanId <String>]: The unique identifier of plan
   [PlannerBucketId <String>]: The unique identifier of plannerBucket
+  [PlannerChatMessageId <String>]: The unique identifier of plannerChatMessage
   [PlannerDeltaId <String>]: The unique identifier of plannerDelta
   [PlannerGoalId <String>]: The unique identifier of plannerGoal
   [PlannerHistoryItemId <String>]: The unique identifier of plannerHistoryItem
@@ -584,6 +596,8 @@ INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
   [PlannerRosterMemberId <String>]: The unique identifier of plannerRosterMember
   [PlannerTaskChatMessageId <String>]: The unique identifier of plannerTaskChatMessage
   [PlannerTaskId <String>]: The unique identifier of plannerTask
+  [TaskId <String>]: The unique identifier of task
+  [UserAssignmentId <String>]: The unique identifier of userAssignment
   [UserId <String>]: The unique identifier of user
 
 
