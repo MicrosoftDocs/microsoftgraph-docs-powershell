@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Security-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/update-mgbetasecurityzone
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Security
-ms.date: 09/22/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaSecurityZone
 ---
@@ -28,6 +28,7 @@ Update-MgBetaSecurityZone -ZoneId <string> [-ResponseHeadersVariable <string>]
  [-Modified <IMicrosoftGraphSecurityAuditInfo>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Update
@@ -37,6 +38,7 @@ Update-MgBetaSecurityZone -ZoneId <string> -BodyParameter <IMicrosoftGraphSecuri
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### UpdateViaIdentityExpanded
@@ -50,6 +52,7 @@ Update-MgBetaSecurityZone -InputObject <ISecurityIdentity> [-ResponseHeadersVari
  [-Modified <IMicrosoftGraphSecurityAuditInfo>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### UpdateViaIdentity
@@ -59,7 +62,7 @@ Update-MgBetaSecurityZone -InputObject <ISecurityIdentity>
  -BodyParameter <IMicrosoftGraphSecurityZone> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -133,7 +136,7 @@ HelpMessage: ''
 
 ### -BodyParameter
 
-zone
+A security zone grouping cloud environments under a common posture boundary.
 To construct, see NOTES section for BODYPARAMETER properties and create a hash table.
 
 ```yaml
@@ -204,7 +207,7 @@ HelpMessage: ''
 
 ### -Created
 
-auditInfo
+Captures who performed an action and when.
 To construct, see NOTES section for CREATED properties and create a hash table.
 
 ```yaml
@@ -440,7 +443,7 @@ HelpMessage: ''
 
 ### -Modified
 
-auditInfo
+Captures who performed an action and when.
 To construct, see NOTES section for MODIFIED properties and create a hash table.
 
 ```yaml
@@ -641,7 +644,7 @@ For example, $filter=aggregations/any(a: a/kind eq 'azureSubscription').
   [Count <Int32?>]: Number of environments of this type.
   [Kind <String>]: Environment type.
 
-BODYPARAMETER `<IMicrosoftGraphSecurityZone>`: zone
+BODYPARAMETER `<IMicrosoftGraphSecurityZone>`: A security zone grouping cloud environments under a common posture boundary.
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -651,7 +654,7 @@ Supports $filter (eq) on the kind property.
 For example, $filter=aggregations/any(a: a/kind eq 'azureSubscription').
     [Count <Int32?>]: Number of environments of this type.
     [Kind <String>]: Environment type.
-  [Created <IMicrosoftGraphSecurityAuditInfo>]: auditInfo
+  [Created <IMicrosoftGraphSecurityAuditInfo>]: Captures who performed an action and when.
     [(Any) <Object>]: This indicates any property can be added to this object.
     [By <String>]: Display name of the user or application that performed the action.
     [DateTime <DateTime?>]: Timestamp of the action.
@@ -669,10 +672,10 @@ For example, $filter=displayName eq 'Production Zone' or $orderby=displayName as
 Supports $expand.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [Kind <String>]: environmentKind
-  [Modified <IMicrosoftGraphSecurityAuditInfo>]: auditInfo
+    [Kind <EnvironmentKind?>]: The kind of cloud environment onboarded to security posture management.
+  [Modified <IMicrosoftGraphSecurityAuditInfo>]: Captures who performed an action and when.
 
-CREATED `<IMicrosoftGraphSecurityAuditInfo>`: auditInfo
+CREATED `<IMicrosoftGraphSecurityAuditInfo>`: Captures who performed an action and when.
   [(Any) <Object>]: This indicates any property can be added to this object.
   [By <String>]: Display name of the user or application that performed the action.
   [DateTime <DateTime?>]: Timestamp of the action.
@@ -683,7 +686,7 @@ ENVIRONMENTS <IMicrosoftGraphSecurityEnvironment[]>: Collection of attached envi
 Supports $expand.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
-  [Kind <String>]: environmentKind
+  [Kind <EnvironmentKind?>]: The kind of cloud environment onboarded to security posture management.
 
 INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
   [ActivityId <String>]: The unique identifier of activity
@@ -800,10 +803,11 @@ INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
   [VulnerabilityId <String>]: The unique identifier of vulnerability
   [WhoisHistoryRecordId <String>]: The unique identifier of whoisHistoryRecord
   [WhoisRecordId <String>]: The unique identifier of whoisRecord
+  [WorkbookId <String>]: The unique identifier of workbook
   [WorkspaceId <String>]: The unique identifier of workspace
   [ZoneId <String>]: The unique identifier of zone
 
-MODIFIED `<IMicrosoftGraphSecurityAuditInfo>`: auditInfo
+MODIFIED `<IMicrosoftGraphSecurityAuditInfo>`: Captures who performed an action and when.
   [(Any) <Object>]: This indicates any property can be added to this object.
   [By <String>]: Display name of the user or application that performed the action.
   [DateTime <DateTime?>]: Timestamp of the action.
