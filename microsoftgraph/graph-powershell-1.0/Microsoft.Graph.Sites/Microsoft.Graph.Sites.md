@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Sites
-Module Guid: 7bae318d-65fe-4c33-9847-ea3e7e4069af
+Module Guid: 76352d92-dae4-45a2-b6c5-adb3279c18e6
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.sites/?view=graph-powershell-1.0
 Help Version: 1.0.0.0
 Locale: en-US
@@ -294,6 +294,8 @@ Microsoft Graph PowerShell Cmdlets
 ### [Get-MgGroupSiteListSubscription](Get-MgGroupSiteListSubscription.md)
 
 ### [Get-MgGroupSiteListSubscriptionCount](Get-MgGroupSiteListSubscriptionCount.md)
+
+### [Get-MgGroupSiteListSubscriptionVapidPublicKey](Get-MgGroupSiteListSubscriptionVapidPublicKey.md)
 
 ### [Get-MgGroupSiteOnenote](Get-MgGroupSiteOnenote.md)
 
@@ -896,6 +898,8 @@ Microsoft Graph PowerShell Cmdlets
 ### [Get-MgSiteListSubscription](Get-MgSiteListSubscription.md)
 
 ### [Get-MgSiteListSubscriptionCount](Get-MgSiteListSubscriptionCount.md)
+
+### [Get-MgSiteListSubscriptionVapidPublicKey](Get-MgSiteListSubscriptionVapidPublicKey.md)
 
 ### [Get-MgSiteOperation](Get-MgSiteOperation.md)
 
@@ -1802,6 +1806,18 @@ Microsoft Graph PowerShell Cmdlets
 ### [Restore-MgSiteListItemDocumentSetVersion](Restore-MgSiteListItemDocumentSetVersion.md)
 
 ### [Restore-MgSiteListItemVersion](Restore-MgSiteListItemVersion.md)
+
+### [Revoke-MgGroupSiteListItemPermissionGrant](Revoke-MgGroupSiteListItemPermissionGrant.md)
+
+### [Revoke-MgGroupSiteListPermissionGrant](Revoke-MgGroupSiteListPermissionGrant.md)
+
+### [Revoke-MgGroupSitePermissionGrant](Revoke-MgGroupSitePermissionGrant.md)
+
+### [Revoke-MgSiteListItemPermissionGrant](Revoke-MgSiteListItemPermissionGrant.md)
+
+### [Revoke-MgSiteListPermissionGrant](Revoke-MgSiteListPermissionGrant.md)
+
+### [Revoke-MgSitePermissionGrant](Revoke-MgSitePermissionGrant.md)
 
 ### [Set-MgGroupSiteAnalyticItemActivityStatActivityDriveItemContent](Set-MgGroupSiteAnalyticItemActivityStatActivityDriveItemContent.md)
 
