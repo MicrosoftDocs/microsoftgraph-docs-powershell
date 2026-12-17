@@ -3,7 +3,7 @@ title: "Use Microsoft Graph PowerShell authentication commands"
 description: "Learn how to use the authentication cmdlets in Microsoft Graph PowerShell"
 
 ms.topic: how-to
-ms.date: 11/24/2026
+ms.date: 12/17/2026
 author: msewaweru
 manager: mwongerapk
 ms.author: eunicewaweru
