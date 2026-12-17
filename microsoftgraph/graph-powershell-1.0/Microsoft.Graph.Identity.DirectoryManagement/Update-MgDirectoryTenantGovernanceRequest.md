@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/update-mgdirectorytenantgovernancerequest
 Locale: en-US
 Module Name: Microsoft.Graph.Identity.DirectoryManagement
-ms.date: 10/02/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgDirectoryTenantGovernanceRequest
 ---
@@ -13,7 +13,8 @@ title: Update-MgDirectoryTenantGovernanceRequest
 
 ## SYNOPSIS
 
-Update the navigation property governanceRequests in directory
+Update the status property of a governanceRequest to accept or reject the governance request.
+Only the governed tenant can update the request status.
 
 > [!NOTE]
 > To view the beta release of this cmdlet, view [Update-MgBetaDirectoryTenantGovernanceRequest](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/Update-MgBetaDirectoryTenantGovernanceRequest?view=graph-powershell-beta)
@@ -32,7 +33,7 @@ Update-MgDirectoryTenantGovernanceRequest -GovernanceRequestId <string>
  [-PolicySnapshot <IMicrosoftGraphRelationshipPolicy>] [-RequestDateTime <datetime>]
  [-Status <RequestStatus>] [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Update
@@ -42,7 +43,7 @@ Update-MgDirectoryTenantGovernanceRequest -GovernanceRequestId <string>
  -BodyParameter <IMicrosoftGraphGovernanceRequest> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### UpdateViaIdentityExpanded
@@ -57,7 +58,7 @@ Update-MgDirectoryTenantGovernanceRequest -InputObject <IIdentityDirectoryManage
  [-PolicySnapshot <IMicrosoftGraphRelationshipPolicy>] [-RequestDateTime <datetime>]
  [-Status <RequestStatus>] [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### UpdateViaIdentity
@@ -67,7 +68,7 @@ Update-MgDirectoryTenantGovernanceRequest -InputObject <IIdentityDirectoryManage
  -BodyParameter <IMicrosoftGraphGovernanceRequest> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -77,7 +78,8 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Update the navigation property governanceRequests in directory
+Update the status property of a governanceRequest to accept or reject the governance request.
+Only the governed tenant can update the request status.
 
 ## PARAMETERS
 
@@ -181,7 +183,9 @@ HelpMessage: ''
 
 ### -ExpirationDateTime
 
-
+The date and time when the request expires if not accepted or rejected.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
+Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.
 
 ```yaml
 Type: System.DateTime
@@ -263,7 +267,8 @@ HelpMessage: ''
 
 ### -GovernedTenantId
 
-
+The Microsoft Entra tenant ID of the governed tenant.
+Supports $filter (eq, ne) and $orderBy.
 
 ```yaml
 Type: System.String
@@ -290,7 +295,8 @@ HelpMessage: ''
 
 ### -GovernedTenantName
 
-
+The display name of the governed tenant.
+Supports $filter (eq, ne) and $orderBy.
 
 ```yaml
 Type: System.String
@@ -317,7 +323,8 @@ HelpMessage: ''
 
 ### -GoverningTenantId
 
-
+The Microsoft Entra tenant ID of the governing tenant.
+Supports $filter (eq, ne) and $orderBy.
 
 ```yaml
 Type: System.String
@@ -344,7 +351,8 @@ HelpMessage: ''
 
 ### -GoverningTenantName
 
-
+The display name of the governing tenant.
+Supports $filter (eq, ne) and $orderBy.
 
 ```yaml
 Type: System.String
@@ -581,7 +589,9 @@ HelpMessage: ''
 
 ### -RequestDateTime
 
-
+The date and time when the request was created.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
+Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.
 
 ```yaml
 Type: System.DateTime
@@ -715,13 +725,17 @@ BODYPARAMETER `<IMicrosoftGraphGovernanceRequest>`: governanceRequest
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
-  [ExpirationDateTime <DateTime?>]: 
+  [ExpirationDateTime <DateTime?>]: The date and time when the request expires if not accepted or rejected.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
+Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.
   [GovernancePolicyTemplate <IMicrosoftGraphTenantGovernancePolicyTemplate>]: tenantGovernancePolicyTemplate
     [(Any) <Object>]: This indicates any property can be added to this object.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
-    [CreatedDateTime <DateTime?>]: 
-    [DelegatedAdministrationRoleAssignments <IMicrosoftGraphDelegatedAdministrationRoleAssignment[]>]: 
+    [CreatedDateTime <DateTime?>]: The date and time when the template was created.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
+Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.
+    [DelegatedAdministrationRoleAssignments <IMicrosoftGraphDelegatedAdministrationRoleAssignment[]>]: A collection of delegated administration role assignments to be applied in the governed tenant when the governance relationship is established.
       [Group <IMicrosoftGraphGroup>]: group
         [(Any) <Object>]: This indicates any property can be added to this object.
         [DeletedDateTime <DateTime?>]: Date and time when this object was deleted.
@@ -774,8 +788,8 @@ Requires $select to retrieve.
 This property can be specified during group creation or update.
 However, for cloud security groups, it's immutable once set.
 This property can be updated only in delegated scenarios where the caller requires both the Microsoft Graph permission and a supported administrator role.
-See Key differences from Microsoft 365 group labeling to learn more about managing this property for Microsoft 365 vs.
-cloud security groups.
+To learn more about managing this property for Microsoft 365 vs.
+cloud security groups, see Key differences from Microsoft 365 group labeling.
           [DisplayName <String>]: The display name of the label.
 Read-only.
           [LabelId <String>]: The unique identifier of the label.
@@ -1561,6 +1575,13 @@ Read-only.
                 [DisplayName <String>]: The name of the device on which Platform Credential is registered.
                 [KeyStrength <String>]: authenticationMethodKeyStrength
                 [Platform <String>]: authenticationMethodPlatform
+              [ResourceAccountKeyAuthenticationMethods <IMicrosoftGraphResourceAccountKeyAuthenticationMethod[]>]: Represents the resource account key credentials registered to a user for authentication on shared devices.
+                [CreatedDateTime <DateTime?>]: Represents the date and time when an entity was created.
+Read-only.
+                [Id <String>]: The unique identifier for an entity.
+Read-only.
+                [Device <IMicrosoftGraphDevice>]: device
+                [DisplayName <String>]: The display name of the resource account key credential as shown in the Teams Room interface.
               [SoftwareOathMethods <IMicrosoftGraphSoftwareOathAuthenticationMethod[]>]: The software OATH time-based one-time password (TOTP) applications registered to a user for authentication.
                 [CreatedDateTime <DateTime?>]: Represents the date and time when an entity was created.
 Read-only.
@@ -2792,6 +2813,26 @@ The value allows the client to validate the authenticity of the notification rec
 Specifies the resource that is monitored for changes.
 Don't include the base URL (https://graph.microsoft.com/v1.0/).
 See the possible resource path values for each supported resource.
+                        [VapidPublicKey <String>]: Optional.
+The application server's VAPID public key, base64url-encoded (P-256 uncompressed point, 65 bytes pre-encoding).
+Obtained by calling the getVapidPublicKey function on the subscription collection.
+The browser passes this value to PushManager.subscribe({ applicationServerKey: vapidPublicKey }) to bind the push subscription to this server identity.
+Required when notificationUrl targets a known Web Push service origin (for example, *.push.apple.com, fcm.googleapis.com, updates.push.services.mozilla.com); rejected with 400 Bad Request if supplied on a standard webhook subscription.
+For more information, see RFC 8292.
+                        [WebPushEncryptionP256DhPublicKey <String>]: Optional.
+The subscriber's ECDH public key, base64url-encoded (P-256 uncompressed point, 65 bytes pre-encoding).
+Obtained from the browser via PushSubscription.getKey('p256dh').
+Used as the peer public key during ECDH key agreement to derive the per-message content encryption key for RFC 8291 payload encryption.
+Required when notificationUrl targets a known Web Push service origin; rejected with 400 Bad Request if supplied on a standard webhook subscription.
+For more information, see RFC 8291 Section 3.
+                        [WebPushEncryptionSecret <String>]: Optional.
+The subscriber's auth secret, base64url-encoded (16 bytes pre-encoding).
+Obtained from the browser via PushSubscription.getKey('auth').
+Used as the HMAC-SHA-256 salt for the HKDF combine step that derives key material for RFC 8291 payload encryption.
+Write-only: this value is never returned in GET responses (returned as null).
+Treat as a secret.
+Required when notificationUrl targets a known Web Push service origin; rejected with 400 Bad Request if supplied on a standard webhook subscription.
+For more information, see RFC 8291 Section 3.
                       [Thumbnails <IMicrosoftGraphThumbnailSet[]>]: Collection of thumbnailSet objects associated with the item.
 For more information, see getting thumbnails.
 Read-only.
@@ -5169,9 +5210,9 @@ This attribute returns an empty string.Requires $select to retrieve.
               [Id <String>]: The unique identifier for an entity.
 Read-only.
               [Activity <String>]: The supplemental information to a user's availability.
-Possible values are available, away, beRightBack, busy, doNotDisturb, offline, outOfOffice, presenceUnknown.
+Possible values are Available, Away, BeRightBack, Busy, DoNotDisturb, Offline, OutOfOffice, PresenceUnknown.
               [Availability <String>]: The base presence information for a user.
-Possible values are available, away, beRightBack, busy, doNotDisturb, focusing, inACall, inAMeeting, offline, presenting, presenceUnknown.
+Possible values are Available, Away, BeRightBack, Busy, DoNotDisturb, Focusing, InACall, InAMeeting, Offline, Presenting, PresenceUnknown.
               [OutOfOfficeSettings <IMicrosoftGraphOutOfOfficeSettings>]: outOfOfficeSettings
                 [(Any) <Object>]: This indicates any property can be added to this object.
                 [IsOutOfOffice <Boolean?>]: If true, either of the following is met:The current time falls within the out-of-office window configured in Outlook or Teams.An event marked as 'Show as Out of Office' appears on the user's calendar.Otherwise, false.
@@ -6072,51 +6113,67 @@ To learn more, see group visibility options.
 Returned by default.
 Nullable.
         [WelcomeMessageEnabled <Boolean?>]: 
-      [GroupDisplayName <String>]: 
-      [RoleTemplates <IMicrosoftGraphRoleTemplate[]>]: 
-        [Id <String>]: 
-        [Name <String>]: 
-    [Description <String>]: 
-    [DisplayName <String>]: 
-    [GovernedTenantCanTerminate <Boolean?>]: 
-    [LastModifiedDateTime <DateTime?>]: 
-    [MultiTenantApplicationsToProvision <IMicrosoftGraphMultiTenantApplicationsToProvision[]>]: 
-      [AppId <String>]: 
-      [DisplayName <String>]: 
-      [ObjectId <String>]: 
-      [RequiredResourceAccesses <IMicrosoftGraphApplicationsRequiredResourceAccess[]>]: 
-        [Permissions <IMicrosoftGraphApplicationResourcePermission[]>]: 
-          [Id <String>]: 
-          [Name <String>]: 
+      [GroupDisplayName <String>]: The display name of the security group referenced by the group navigation property.
+Server-populated and read-only; returns null if the referenced group has been deleted.
+      [RoleTemplates <IMicrosoftGraphRoleTemplate[]>]: A collection of role templates that define the roles to be assigned to the group in the governed tenant.
+        [Id <String>]: The template ID of the Microsoft Entra role (e.g., 62e90394-69f5-4237-9190-012177145e10 for Global Administrator).
+        [Name <String>]: The display name of the role (e.g., 'Global Administrator', 'Helpdesk Administrator').
+    [Description <String>]: A description of the policy template.
+Supports $filter (eq, ne) and $orderBy.
+    [DisplayName <String>]: The display name of the policy template.
+Supports $filter (eq, ne) and $orderBy.
+    [GovernedTenantCanTerminate <Boolean?>]: Not implemented.
+    [LastModifiedDateTime <DateTime?>]: The date and time when the template was last modified.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
+Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.
+    [MultiTenantApplicationsToProvision <IMicrosoftGraphMultiTenantApplicationsToProvision[]>]: A collection of multi-tenant applications to be provisioned in the governed tenant when the governance relationship is established.
+      [AppId <String>]: The appId (client ID) of the multi-tenant application.
+      [DisplayName <String>]: The display name of the application.
+      [ObjectId <String>]: The object ID of the service principal in the governing tenant.
+      [RequiredResourceAccesses <IMicrosoftGraphApplicationsRequiredResourceAccess[]>]: The collection of resource accesses (permissions) required by the application.
+        [Permissions <IMicrosoftGraphApplicationResourcePermission[]>]: The collection of resource permissions required by the application.
+          [Id <String>]: The unique identifier of the permission.
+          [Name <String>]: The name of the permission.
           [Type <ApplicationPermissionType?>]: applicationPermissionType
-        [ResourceAppId <String>]: 
-    [Version <String>]: 
-  [GovernedTenantId <String>]: 
-  [GovernedTenantName <String>]: 
-  [GoverningTenantId <String>]: 
-  [GoverningTenantName <String>]: 
+        [ResourceAppId <String>]: The appId (client ID) of the resource that the application needs to access.
+    [Version <String>]: The version of the policy template.
+Version count increased by 1 when updated.
+Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.
+  [GovernedTenantId <String>]: The Microsoft Entra tenant ID of the governed tenant.
+Supports $filter (eq, ne) and $orderBy.
+  [GovernedTenantName <String>]: The display name of the governed tenant.
+Supports $filter (eq, ne) and $orderBy.
+  [GoverningTenantId <String>]: The Microsoft Entra tenant ID of the governing tenant.
+Supports $filter (eq, ne) and $orderBy.
+  [GoverningTenantName <String>]: The display name of the governing tenant.
+Supports $filter (eq, ne) and $orderBy.
   [PolicySnapshot <IMicrosoftGraphRelationshipPolicy>]: relationshipPolicy
     [(Any) <Object>]: This indicates any property can be added to this object.
-    [DelegatedAdministrationRoleAssignments <IMicrosoftGraphDelegatedAdministrationRoleAssignmentSnapshot[]>]: 
-      [GroupDisplayName <String>]: 
-      [GroupId <String>]: 
-      [RoleTemplates <IMicrosoftGraphRoleTemplate[]>]: 
-    [GovernedTenantCanTerminate <Boolean?>]: 
-    [MultiTenantApplicationsToProvision <IMicrosoftGraphMultiTenantApplicationsToProvisionSnapshot[]>]: 
-      [AppId <String>]: 
-      [DisplayName <String>]: 
-      [ObjectId <String>]: 
-      [RequiredResourceAccesses <IMicrosoftGraphApplicationsRequiredResourceAccess[]>]: 
-    [PolicyId <String>]: 
-  [RequestDateTime <DateTime?>]: 
+    [DelegatedAdministrationRoleAssignments <IMicrosoftGraphDelegatedAdministrationRoleAssignmentSnapshot[]>]: A snapshot of the delegated administration role assignments configured in this policy.
+      [GroupDisplayName <String>]: The display name of the security group identified by groupId at the time the snapshot was created.
+Read-only.
+      [GroupId <String>]: The object ID of the role-assignable security group in the governing tenant that will be assigned the specified roles.
+      [RoleTemplates <IMicrosoftGraphRoleTemplate[]>]: The collection of role templates that define the Microsoft Entra roles to be assigned.
+    [GovernedTenantCanTerminate <Boolean?>]: Indicates whether the governed tenant can terminate the relationship.
+    [MultiTenantApplicationsToProvision <IMicrosoftGraphMultiTenantApplicationsToProvisionSnapshot[]>]: A snapshot of the multi-tenant applications to be provisioned in the governed tenant.
+      [AppId <String>]: The appId (client ID) of the multi-tenant application.
+      [DisplayName <String>]: The display name of the application.
+      [ObjectId <String>]: The object ID of the service principal in the governing tenant.
+      [RequiredResourceAccesses <IMicrosoftGraphApplicationsRequiredResourceAccess[]>]: The collection of resource accesses (permissions) required by the application.
+    [PolicyId <String>]: The identifier of the source policy template from which this snapshot was created.
+  [RequestDateTime <DateTime?>]: The date and time when the request was created.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
+Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.
   [Status <RequestStatus?>]: requestStatus
 
 GOVERNANCEPOLICYTEMPLATE `<IMicrosoftGraphTenantGovernancePolicyTemplate>`: tenantGovernancePolicyTemplate
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
-  [CreatedDateTime <DateTime?>]: 
-  [DelegatedAdministrationRoleAssignments <IMicrosoftGraphDelegatedAdministrationRoleAssignment[]>]: 
+  [CreatedDateTime <DateTime?>]: The date and time when the template was created.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
+Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.
+  [DelegatedAdministrationRoleAssignments <IMicrosoftGraphDelegatedAdministrationRoleAssignment[]>]: A collection of delegated administration role assignments to be applied in the governed tenant when the governance relationship is established.
     [Group <IMicrosoftGraphGroup>]: group
       [(Any) <Object>]: This indicates any property can be added to this object.
       [DeletedDateTime <DateTime?>]: Date and time when this object was deleted.
@@ -6169,8 +6226,8 @@ Requires $select to retrieve.
 This property can be specified during group creation or update.
 However, for cloud security groups, it's immutable once set.
 This property can be updated only in delegated scenarios where the caller requires both the Microsoft Graph permission and a supported administrator role.
-See Key differences from Microsoft 365 group labeling to learn more about managing this property for Microsoft 365 vs.
-cloud security groups.
+To learn more about managing this property for Microsoft 365 vs.
+cloud security groups, see Key differences from Microsoft 365 group labeling.
         [DisplayName <String>]: The display name of the label.
 Read-only.
         [LabelId <String>]: The unique identifier of the label.
@@ -6956,6 +7013,13 @@ Read-only.
               [DisplayName <String>]: The name of the device on which Platform Credential is registered.
               [KeyStrength <String>]: authenticationMethodKeyStrength
               [Platform <String>]: authenticationMethodPlatform
+            [ResourceAccountKeyAuthenticationMethods <IMicrosoftGraphResourceAccountKeyAuthenticationMethod[]>]: Represents the resource account key credentials registered to a user for authentication on shared devices.
+              [CreatedDateTime <DateTime?>]: Represents the date and time when an entity was created.
+Read-only.
+              [Id <String>]: The unique identifier for an entity.
+Read-only.
+              [Device <IMicrosoftGraphDevice>]: device
+              [DisplayName <String>]: The display name of the resource account key credential as shown in the Teams Room interface.
             [SoftwareOathMethods <IMicrosoftGraphSoftwareOathAuthenticationMethod[]>]: The software OATH time-based one-time password (TOTP) applications registered to a user for authentication.
               [CreatedDateTime <DateTime?>]: Represents the date and time when an entity was created.
 Read-only.
@@ -8187,6 +8251,26 @@ The value allows the client to validate the authenticity of the notification rec
 Specifies the resource that is monitored for changes.
 Don't include the base URL (https://graph.microsoft.com/v1.0/).
 See the possible resource path values for each supported resource.
+                      [VapidPublicKey <String>]: Optional.
+The application server's VAPID public key, base64url-encoded (P-256 uncompressed point, 65 bytes pre-encoding).
+Obtained by calling the getVapidPublicKey function on the subscription collection.
+The browser passes this value to PushManager.subscribe({ applicationServerKey: vapidPublicKey }) to bind the push subscription to this server identity.
+Required when notificationUrl targets a known Web Push service origin (for example, *.push.apple.com, fcm.googleapis.com, updates.push.services.mozilla.com); rejected with 400 Bad Request if supplied on a standard webhook subscription.
+For more information, see RFC 8292.
+                      [WebPushEncryptionP256DhPublicKey <String>]: Optional.
+The subscriber's ECDH public key, base64url-encoded (P-256 uncompressed point, 65 bytes pre-encoding).
+Obtained from the browser via PushSubscription.getKey('p256dh').
+Used as the peer public key during ECDH key agreement to derive the per-message content encryption key for RFC 8291 payload encryption.
+Required when notificationUrl targets a known Web Push service origin; rejected with 400 Bad Request if supplied on a standard webhook subscription.
+For more information, see RFC 8291 Section 3.
+                      [WebPushEncryptionSecret <String>]: Optional.
+The subscriber's auth secret, base64url-encoded (16 bytes pre-encoding).
+Obtained from the browser via PushSubscription.getKey('auth').
+Used as the HMAC-SHA-256 salt for the HKDF combine step that derives key material for RFC 8291 payload encryption.
+Write-only: this value is never returned in GET responses (returned as null).
+Treat as a secret.
+Required when notificationUrl targets a known Web Push service origin; rejected with 400 Bad Request if supplied on a standard webhook subscription.
+For more information, see RFC 8291 Section 3.
                     [Thumbnails <IMicrosoftGraphThumbnailSet[]>]: Collection of thumbnailSet objects associated with the item.
 For more information, see getting thumbnails.
 Read-only.
@@ -10564,9 +10648,9 @@ This attribute returns an empty string.Requires $select to retrieve.
             [Id <String>]: The unique identifier for an entity.
 Read-only.
             [Activity <String>]: The supplemental information to a user's availability.
-Possible values are available, away, beRightBack, busy, doNotDisturb, offline, outOfOffice, presenceUnknown.
+Possible values are Available, Away, BeRightBack, Busy, DoNotDisturb, Offline, OutOfOffice, PresenceUnknown.
             [Availability <String>]: The base presence information for a user.
-Possible values are available, away, beRightBack, busy, doNotDisturb, focusing, inACall, inAMeeting, offline, presenting, presenceUnknown.
+Possible values are Available, Away, BeRightBack, Busy, DoNotDisturb, Focusing, InACall, InAMeeting, Offline, Presenting, PresenceUnknown.
             [OutOfOfficeSettings <IMicrosoftGraphOutOfOfficeSettings>]: outOfOfficeSettings
               [(Any) <Object>]: This indicates any property can be added to this object.
               [IsOutOfOffice <Boolean?>]: If true, either of the following is met:The current time falls within the out-of-office window configured in Outlook or Teams.An event marked as 'Show as Out of Office' appears on the user's calendar.Otherwise, false.
@@ -11467,25 +11551,32 @@ To learn more, see group visibility options.
 Returned by default.
 Nullable.
       [WelcomeMessageEnabled <Boolean?>]: 
-    [GroupDisplayName <String>]: 
-    [RoleTemplates <IMicrosoftGraphRoleTemplate[]>]: 
-      [Id <String>]: 
-      [Name <String>]: 
-  [Description <String>]: 
-  [DisplayName <String>]: 
-  [GovernedTenantCanTerminate <Boolean?>]: 
-  [LastModifiedDateTime <DateTime?>]: 
-  [MultiTenantApplicationsToProvision <IMicrosoftGraphMultiTenantApplicationsToProvision[]>]: 
-    [AppId <String>]: 
-    [DisplayName <String>]: 
-    [ObjectId <String>]: 
-    [RequiredResourceAccesses <IMicrosoftGraphApplicationsRequiredResourceAccess[]>]: 
-      [Permissions <IMicrosoftGraphApplicationResourcePermission[]>]: 
-        [Id <String>]: 
-        [Name <String>]: 
+    [GroupDisplayName <String>]: The display name of the security group referenced by the group navigation property.
+Server-populated and read-only; returns null if the referenced group has been deleted.
+    [RoleTemplates <IMicrosoftGraphRoleTemplate[]>]: A collection of role templates that define the roles to be assigned to the group in the governed tenant.
+      [Id <String>]: The template ID of the Microsoft Entra role (e.g., 62e90394-69f5-4237-9190-012177145e10 for Global Administrator).
+      [Name <String>]: The display name of the role (e.g., 'Global Administrator', 'Helpdesk Administrator').
+  [Description <String>]: A description of the policy template.
+Supports $filter (eq, ne) and $orderBy.
+  [DisplayName <String>]: The display name of the policy template.
+Supports $filter (eq, ne) and $orderBy.
+  [GovernedTenantCanTerminate <Boolean?>]: Not implemented.
+  [LastModifiedDateTime <DateTime?>]: The date and time when the template was last modified.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
+Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.
+  [MultiTenantApplicationsToProvision <IMicrosoftGraphMultiTenantApplicationsToProvision[]>]: A collection of multi-tenant applications to be provisioned in the governed tenant when the governance relationship is established.
+    [AppId <String>]: The appId (client ID) of the multi-tenant application.
+    [DisplayName <String>]: The display name of the application.
+    [ObjectId <String>]: The object ID of the service principal in the governing tenant.
+    [RequiredResourceAccesses <IMicrosoftGraphApplicationsRequiredResourceAccess[]>]: The collection of resource accesses (permissions) required by the application.
+      [Permissions <IMicrosoftGraphApplicationResourcePermission[]>]: The collection of resource permissions required by the application.
+        [Id <String>]: The unique identifier of the permission.
+        [Name <String>]: The name of the permission.
         [Type <ApplicationPermissionType?>]: applicationPermissionType
-      [ResourceAppId <String>]: 
-  [Version <String>]: 
+      [ResourceAppId <String>]: The appId (client ID) of the resource that the application needs to access.
+  [Version <String>]: The version of the policy template.
+Version count increased by 1 when updated.
+Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.
 
 INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
   [AdministrativeUnitId <String>]: The unique identifier of administrativeUnit
@@ -11534,29 +11625,31 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 
 POLICYSNAPSHOT `<IMicrosoftGraphRelationshipPolicy>`: relationshipPolicy
   [(Any) <Object>]: This indicates any property can be added to this object.
-  [DelegatedAdministrationRoleAssignments <IMicrosoftGraphDelegatedAdministrationRoleAssignmentSnapshot[]>]: 
-    [GroupDisplayName <String>]: 
-    [GroupId <String>]: 
-    [RoleTemplates <IMicrosoftGraphRoleTemplate[]>]: 
-      [Id <String>]: 
-      [Name <String>]: 
-  [GovernedTenantCanTerminate <Boolean?>]: 
-  [MultiTenantApplicationsToProvision <IMicrosoftGraphMultiTenantApplicationsToProvisionSnapshot[]>]: 
-    [AppId <String>]: 
-    [DisplayName <String>]: 
-    [ObjectId <String>]: 
-    [RequiredResourceAccesses <IMicrosoftGraphApplicationsRequiredResourceAccess[]>]: 
-      [Permissions <IMicrosoftGraphApplicationResourcePermission[]>]: 
-        [Id <String>]: 
-        [Name <String>]: 
+  [DelegatedAdministrationRoleAssignments <IMicrosoftGraphDelegatedAdministrationRoleAssignmentSnapshot[]>]: A snapshot of the delegated administration role assignments configured in this policy.
+    [GroupDisplayName <String>]: The display name of the security group identified by groupId at the time the snapshot was created.
+Read-only.
+    [GroupId <String>]: The object ID of the role-assignable security group in the governing tenant that will be assigned the specified roles.
+    [RoleTemplates <IMicrosoftGraphRoleTemplate[]>]: The collection of role templates that define the Microsoft Entra roles to be assigned.
+      [Id <String>]: The template ID of the Microsoft Entra role (e.g., 62e90394-69f5-4237-9190-012177145e10 for Global Administrator).
+      [Name <String>]: The display name of the role (e.g., 'Global Administrator', 'Helpdesk Administrator').
+  [GovernedTenantCanTerminate <Boolean?>]: Indicates whether the governed tenant can terminate the relationship.
+  [MultiTenantApplicationsToProvision <IMicrosoftGraphMultiTenantApplicationsToProvisionSnapshot[]>]: A snapshot of the multi-tenant applications to be provisioned in the governed tenant.
+    [AppId <String>]: The appId (client ID) of the multi-tenant application.
+    [DisplayName <String>]: The display name of the application.
+    [ObjectId <String>]: The object ID of the service principal in the governing tenant.
+    [RequiredResourceAccesses <IMicrosoftGraphApplicationsRequiredResourceAccess[]>]: The collection of resource accesses (permissions) required by the application.
+      [Permissions <IMicrosoftGraphApplicationResourcePermission[]>]: The collection of resource permissions required by the application.
+        [Id <String>]: The unique identifier of the permission.
+        [Name <String>]: The name of the permission.
         [Type <ApplicationPermissionType?>]: applicationPermissionType
-      [ResourceAppId <String>]: 
-  [PolicyId <String>]:
+      [ResourceAppId <String>]: The appId (client ID) of the resource that the application needs to access.
+  [PolicyId <String>]: The identifier of the source policy template from which this snapshot was created.
 
 
 ## RELATED LINKS
 
 - [Update-MgDirectoryTenantGovernanceRequest](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/update-mgdirectorytenantgovernancerequest)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/tenantgovernanceservices-governancerequest-update?view=graph-rest-1.0)
 
 
 

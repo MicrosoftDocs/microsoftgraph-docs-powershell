@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/get-mgdirectorytenantgovernancerelatedtenantb2bregistrationmetric
 Locale: en-US
 Module Name: Microsoft.Graph.Identity.DirectoryManagement
-ms.date: 10/02/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: Get-MgDirectoryTenantGovernanceRelatedTenantB2BRegistrationMetric
 ---
@@ -13,7 +13,8 @@ title: Get-MgDirectoryTenantGovernanceRelatedTenantB2BRegistrationMetric
 
 ## SYNOPSIS
 
-Get b2BRegistrationMetrics from directory
+B2B registration metrics for this related tenant.
+Expanded by default.
 
 > [!NOTE]
 > To view the beta release of this cmdlet, view [Get-MgBetaDirectoryTenantGovernanceRelatedTenantB2BRegistrationMetric](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/Get-MgBetaDirectoryTenantGovernanceRelatedTenantB2BRegistrationMetric?view=graph-powershell-beta)
@@ -27,7 +28,7 @@ Get-MgDirectoryTenantGovernanceRelatedTenantB2BRegistrationMetric -RelatedTenant
  [-ExpandProperty <string[]>] [-Property <string[]>] [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials]
+ [-ProxyUseDefaultCredentials] [<CommonParameters>]
 ```
 
 ### GetViaIdentity
@@ -37,7 +38,7 @@ Get-MgDirectoryTenantGovernanceRelatedTenantB2BRegistrationMetric
  -InputObject <IIdentityDirectoryManagementIdentity> [-ExpandProperty <string[]>]
  [-Property <string[]>] [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
- [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials]
+ [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -47,7 +48,8 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Get b2BRegistrationMetrics from directory
+B2B registration metrics for this related tenant.
+Expanded by default.
 
 ## PARAMETERS
 

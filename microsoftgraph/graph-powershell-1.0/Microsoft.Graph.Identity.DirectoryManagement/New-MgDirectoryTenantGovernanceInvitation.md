@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/new-mgdirectorytenantgovernanceinvitation
 Locale: en-US
 Module Name: Microsoft.Graph.Identity.DirectoryManagement
-ms.date: 10/02/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgDirectoryTenantGovernanceInvitation
 ---
@@ -13,7 +13,8 @@ title: New-MgDirectoryTenantGovernanceInvitation
 
 ## SYNOPSIS
 
-Create new navigation property to governanceInvitations for directory
+Create a new governanceInvitation to establish a governance relationship with a governed tenant.
+Invitations provide an alternative mechanism to governance requests for initiating relationships.
 
 > [!NOTE]
 > To view the beta release of this cmdlet, view [New-MgBetaDirectoryTenantGovernanceInvitation](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/New-MgBetaDirectoryTenantGovernanceInvitation?view=graph-powershell-beta)
@@ -29,6 +30,7 @@ New-MgDirectoryTenantGovernanceInvitation [-ResponseHeadersVariable <string>]
  [-GoverningTenantName <string>] [-Id <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Create
@@ -38,6 +40,7 @@ New-MgDirectoryTenantGovernanceInvitation -BodyParameter <IMicrosoftGraphGoverna
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -47,7 +50,8 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Create new navigation property to governanceInvitations for directory
+Create a new governanceInvitation to establish a governance relationship with a governed tenant.
+Invitations provide an alternative mechanism to governance requests for initiating relationships.
 
 ## PARAMETERS
 
@@ -139,7 +143,9 @@ HelpMessage: ''
 
 ### -CreatedDateTime
 
-
+The date and time when the invitation was created.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
+Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.
 
 ```yaml
 Type: System.DateTime
@@ -160,7 +166,9 @@ HelpMessage: ''
 
 ### -ExpirationDateTime
 
-
+The date and time when the invitation expires.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
+Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.
 
 ```yaml
 Type: System.DateTime
@@ -181,7 +189,8 @@ HelpMessage: ''
 
 ### -GovernedTenantId
 
-
+The Microsoft Entra tenant ID of the governed tenant.
+Supports $filter (eq, ne) and $orderBy.
 
 ```yaml
 Type: System.String
@@ -202,7 +211,8 @@ HelpMessage: ''
 
 ### -GovernedTenantName
 
-
+The display name of the governed tenant.
+Supports $filter (eq, ne) and $orderBy.
 
 ```yaml
 Type: System.String
@@ -223,7 +233,8 @@ HelpMessage: ''
 
 ### -GoverningTenantId
 
-
+The Microsoft Entra tenant ID of the governing tenant.
+Supports $filter (eq, ne) and $orderBy.
 
 ```yaml
 Type: System.String
@@ -244,7 +255,8 @@ HelpMessage: ''
 
 ### -GoverningTenantName
 
-
+The display name of the governing tenant.
+Supports $filter (eq, ne) and $orderBy.
 
 ```yaml
 Type: System.String
@@ -489,17 +501,26 @@ BODYPARAMETER `<IMicrosoftGraphGovernanceInvitation>`: governanceInvitation
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
-  [CreatedDateTime <DateTime?>]: 
-  [ExpirationDateTime <DateTime?>]: 
-  [GovernedTenantId <String>]: 
-  [GovernedTenantName <String>]: 
-  [GoverningTenantId <String>]: 
-  [GoverningTenantName <String>]:
+  [CreatedDateTime <DateTime?>]: The date and time when the invitation was created.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
+Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.
+  [ExpirationDateTime <DateTime?>]: The date and time when the invitation expires.
+The timestamp type represents date and time information using ISO 8601 format and is always in UTC.
+Supports $filter (lt, le, gt, ge, eq, ne) and $orderBy.
+  [GovernedTenantId <String>]: The Microsoft Entra tenant ID of the governed tenant.
+Supports $filter (eq, ne) and $orderBy.
+  [GovernedTenantName <String>]: The display name of the governed tenant.
+Supports $filter (eq, ne) and $orderBy.
+  [GoverningTenantId <String>]: The Microsoft Entra tenant ID of the governing tenant.
+Supports $filter (eq, ne) and $orderBy.
+  [GoverningTenantName <String>]: The display name of the governing tenant.
+Supports $filter (eq, ne) and $orderBy.
 
 
 ## RELATED LINKS
 
 - [New-MgDirectoryTenantGovernanceInvitation](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/new-mgdirectorytenantgovernanceinvitation)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/tenantgovernanceservices-post-governanceinvitations?view=graph-rest-1.0)
 
 
 
