@@ -5,7 +5,7 @@ description: "Learn how to install the Microsoft Graph PowerShell SDK with Power
 author: msewaweru
 manager: mwongerapk
 ms.topic: how-to
-ms.date: 03/12/2025
+ms.date: 12/17/2026
 ms.author: eunicewaweru
 
 #customer intent: As a PowerShell user, I want to install the Microsoft Graph PowerShell SDK, so that I can use it to interact with Microsoft Graph and perform tasks using PowerShell.
@@ -82,10 +82,19 @@ The version in the output should match the latest version published on [the Powe
 
 ## Updating the SDK
 
+> [!IMPORTANT]
+> When you use Microsoft Graph PowerShell with the **Microsoft Graph Command Line Tools** application, use Microsoft Graph PowerShell version 2.37.0 or later. If you use an earlier version, [learn about the upcoming interactive sign-in change](https://devblogs.microsoft.com/microsoft365dev/upcoming-security-change-to-microsoft-graph-powershell-interactive-sign-in/).
+
 You can update the SDK and all of its dependencies using the following command.
 
 ```powershell
 Update-Module Microsoft.Graph
+```
+
+`Update-Module` only updates modules that were installed by using `Install-Module`. If it can't update your installation, install version 2.37.0 or later by using the following command.
+
+```powershell
+Install-Module Microsoft.Graph -MinimumVersion 2.37.0 -Scope CurrentUser -Repository PSGallery -Force
 ```
 
 ## Uninstalling the SDK
