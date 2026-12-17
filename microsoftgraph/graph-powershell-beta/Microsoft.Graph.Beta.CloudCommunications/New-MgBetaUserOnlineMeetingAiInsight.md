@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.CloudCommunications-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.cloudcommunications/new-mgbetauseronlinemeetingaiinsight
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.CloudCommunications
-ms.date: 08/07/2026
+ms.date: 12/11/2026
 PlatyPS schema version: 2024-05-01
 title: New-MgBetaUserOnlineMeetingAiInsight
 ---
@@ -24,10 +24,11 @@ New-MgBetaUserOnlineMeetingAiInsight -OnlineMeetingId <string> -UserId <string>
  [-ResponseHeadersVariable <string>] [-ActionItems <IMicrosoftGraphActionItem[]>]
  [-AdditionalProperties <hashtable>] [-CallId <string>] [-ContentCorrelationId <string>]
  [-CreatedDateTime <datetime>] [-EndDateTime <datetime>] [-Id <string>]
- [-MeetingNotes <IMicrosoftGraphMeetingNote[]>] [-Viewpoint <IMicrosoftGraphCallAiInsightViewPoint>]
- [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
- [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-MeetingNotes <IMicrosoftGraphMeetingNote[]>] [-RecapUrl <string>]
+ [-Viewpoint <IMicrosoftGraphCallAiInsightViewPoint>] [-Break] [-Headers <IDictionary>]
+ [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
+ [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Create
@@ -37,7 +38,7 @@ New-MgBetaUserOnlineMeetingAiInsight -OnlineMeetingId <string> -UserId <string>
  -BodyParameter <IMicrosoftGraphCallAiInsight> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### CreateViaIdentityExpanded
@@ -47,10 +48,11 @@ New-MgBetaUserOnlineMeetingAiInsight -InputObject <ICloudCommunicationsIdentity>
  [-ResponseHeadersVariable <string>] [-ActionItems <IMicrosoftGraphActionItem[]>]
  [-AdditionalProperties <hashtable>] [-CallId <string>] [-ContentCorrelationId <string>]
  [-CreatedDateTime <datetime>] [-EndDateTime <datetime>] [-Id <string>]
- [-MeetingNotes <IMicrosoftGraphMeetingNote[]>] [-Viewpoint <IMicrosoftGraphCallAiInsightViewPoint>]
- [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
- [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-MeetingNotes <IMicrosoftGraphMeetingNote[]>] [-RecapUrl <string>]
+ [-Viewpoint <IMicrosoftGraphCallAiInsightViewPoint>] [-Break] [-Headers <IDictionary>]
+ [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
+ [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### CreateViaIdentity
@@ -60,7 +62,7 @@ New-MgBetaUserOnlineMeetingAiInsight -InputObject <ICloudCommunicationsIdentity>
  -BodyParameter <IMicrosoftGraphCallAiInsight> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -545,6 +547,33 @@ AcceptedValues: []
 HelpMessage: ''
 ```
 
+### -RecapUrl
+
+
+
+```yaml
+Type: System.String
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: CreateViaIdentityExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+- Name: CreateExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
 ### -ResponseHeadersVariable
 
 Optional Response Headers Variable.
@@ -701,6 +730,7 @@ Read-only.
       [Title <String>]: 
     [Text <String>]: 
     [Title <String>]: 
+  [RecapUrl <String>]: 
   [Viewpoint <IMicrosoftGraphCallAiInsightViewPoint>]: callAiInsightViewPoint
     [(Any) <Object>]: This indicates any property can be added to this object.
     [MentionEvents <IMicrosoftGraphMentionEvent[]>]: 
