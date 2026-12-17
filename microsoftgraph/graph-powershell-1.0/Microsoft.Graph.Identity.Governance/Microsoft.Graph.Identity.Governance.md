@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Identity.Governance
-Module Guid: 0b164235-aeb1-403b-a0ae-7514127fca44
+Module Guid: bb43485e-7f7c-42cf-bcd7-607f70b39a65
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.identity.governance/?view=graph-powershell-1.0
 Help Version: 1.0.0.0
 Locale: en-US
@@ -1303,6 +1303,10 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Get-MgIdentityGovernancePrivilegedAccess](Get-MgIdentityGovernancePrivilegedAccess.md)
 
+### [Get-MgIdentityGovernancePrivilegedAccessCustomExtension](Get-MgIdentityGovernancePrivilegedAccessCustomExtension.md)
+
+### [Get-MgIdentityGovernancePrivilegedAccessCustomExtensionCount](Get-MgIdentityGovernancePrivilegedAccessCustomExtensionCount.md)
+
 ### [Get-MgIdentityGovernancePrivilegedAccessGroup](Get-MgIdentityGovernancePrivilegedAccessGroup.md)
 
 ### [Get-MgIdentityGovernancePrivilegedAccessGroupAssignmentApproval](Get-MgIdentityGovernancePrivilegedAccessGroupAssignmentApproval.md)
@@ -1783,6 +1787,12 @@ Microsoft Graph PowerShell Cmdlets
 
 ### [Invoke-MgTopIdentityGovernanceLifecycleWorkflowInsightWorkflowProcessedSummary](Invoke-MgTopIdentityGovernanceLifecycleWorkflowInsightWorkflowProcessedSummary.md)
 
+### [Invoke-MgUpdateIdentityGovernancePrivilegedAccessGroupAssignmentScheduleRequest](Invoke-MgUpdateIdentityGovernancePrivilegedAccessGroupAssignmentScheduleRequest.md)
+
+### [Invoke-MgUpdateRoleManagementDirectoryRoleAssignmentScheduleRequest](Invoke-MgUpdateRoleManagementDirectoryRoleAssignmentScheduleRequest.md)
+
+### [Invoke-MgUpdateRoleManagementEntitlementManagementRoleAssignmentScheduleRequest](Invoke-MgUpdateRoleManagementEntitlementManagementRoleAssignmentScheduleRequest.md)
+
 ### [Invoke-MgUploadEntitlementManagementCatalogResourceRoleResourceScopeResourceUploadSessionFile](Invoke-MgUploadEntitlementManagementCatalogResourceRoleResourceScopeResourceUploadSessionFile.md)
 
 ### [Invoke-MgUploadEntitlementManagementCatalogResourceRoleResourceUploadSessionFile](Invoke-MgUploadEntitlementManagementCatalogResourceRoleResourceUploadSessionFile.md)
@@ -2118,6 +2128,8 @@ Microsoft Graph PowerShell Cmdlets
 ### [New-MgIdentityGovernanceLifecycleWorkflowTask](New-MgIdentityGovernanceLifecycleWorkflowTask.md)
 
 ### [New-MgIdentityGovernanceLifecycleWorkflowVersionTask](New-MgIdentityGovernanceLifecycleWorkflowVersionTask.md)
+
+### [New-MgIdentityGovernancePrivilegedAccessCustomExtension](New-MgIdentityGovernancePrivilegedAccessCustomExtension.md)
 
 ### [New-MgIdentityGovernancePrivilegedAccessGroupAssignmentApproval](New-MgIdentityGovernancePrivilegedAccessGroupAssignmentApproval.md)
 
@@ -2624,6 +2636,8 @@ Microsoft Graph PowerShell Cmdlets
 ### [Remove-MgIdentityGovernanceLifecycleWorkflowVersionTask](Remove-MgIdentityGovernanceLifecycleWorkflowVersionTask.md)
 
 ### [Remove-MgIdentityGovernancePrivilegedAccess](Remove-MgIdentityGovernancePrivilegedAccess.md)
+
+### [Remove-MgIdentityGovernancePrivilegedAccessCustomExtension](Remove-MgIdentityGovernancePrivilegedAccessCustomExtension.md)
 
 ### [Remove-MgIdentityGovernancePrivilegedAccessGroup](Remove-MgIdentityGovernancePrivilegedAccessGroup.md)
 
@@ -3224,6 +3238,8 @@ Microsoft Graph PowerShell Cmdlets
 ### [Update-MgIdentityGovernanceLifecycleWorkflowVersionTaskProcessingResultSubjectMailboxSetting](Update-MgIdentityGovernanceLifecycleWorkflowVersionTaskProcessingResultSubjectMailboxSetting.md)
 
 ### [Update-MgIdentityGovernancePrivilegedAccess](Update-MgIdentityGovernancePrivilegedAccess.md)
+
+### [Update-MgIdentityGovernancePrivilegedAccessCustomExtension](Update-MgIdentityGovernancePrivilegedAccessCustomExtension.md)
 
 ### [Update-MgIdentityGovernancePrivilegedAccessGroup](Update-MgIdentityGovernancePrivilegedAccessGroup.md)
 
