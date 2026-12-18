@@ -663,7 +663,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER <IMicrosoftGraphBucket>: bucket
+BODYPARAMETER `<IMicrosoftGraphBucket>`: bucket
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -699,11 +699,11 @@ Read-only.
   [PlanId <String>]: ID of the plan that contains the bucket.
 Immutable after creation.
 
-CAPABILITIES <IMicrosoftGraphBucketCapability>: bucketCapability
+CAPABILITIES `<IMicrosoftGraphBucketCapability>`: bucketCapability
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Extensions <Boolean?>]: Indicates whether custom extension fields are enabled for the bucket.
 
-CREATIONINFO <IMicrosoftGraphCreationInfo>: creationInfo
+CREATIONINFO `<IMicrosoftGraphCreationInfo>`: creationInfo
   [(Any) <Object>]: This indicates any property can be added to this object.
   [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -723,7 +723,7 @@ For example, in the access reviews decisions API, this property might record the
   [ScenarioId <String>]: Identifier of the scenario or workflow that created the entity.
   [Scope <String>]: Scope the entity was created in.
 
-INPUTOBJECT <IPlannerIdentity>: Identity Parameter
+INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
   [BucketId <String>]: The unique identifier of bucket
   [ChecklistItemV4Id <String>]: The unique identifier of checklistItemV4
   [ContentLinkId <String>]: The unique identifier of contentLink
@@ -749,7 +749,7 @@ INPUTOBJECT <IPlannerIdentity>: Identity Parameter
   [UserAssignmentId <String>]: The unique identifier of userAssignment
   [UserId <String>]: The unique identifier of user
 
-LASTMODIFIEDBY <IMicrosoftGraphIdentitySet>: identitySet
+LASTMODIFIEDBY `<IMicrosoftGraphIdentitySet>`: identitySet
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Application <IMicrosoftGraphIdentity>]: identity
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -765,3 +765,25 @@ For example, in the access reviews decisions API, this property might record the
 ## RELATED LINKS
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/new-mgbetaplannerplanv2bucket)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
