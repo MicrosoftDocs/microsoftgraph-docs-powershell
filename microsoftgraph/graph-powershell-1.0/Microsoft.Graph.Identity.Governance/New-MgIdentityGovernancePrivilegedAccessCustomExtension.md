@@ -50,16 +50,6 @@ This cmdlet has the following aliases,
 
 Create a new roleManagementCustomCalloutExtension object for Privileged Identity Management (PIM).
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -577,6 +567,7 @@ For other custom extensions, the valid range is from 200 through 2000 millisecon
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.governance/new-mgidentitygovernanceprivilegedaccesscustomextension)
 - [](https://learn.microsoft.com/graph/api/privilegedaccessroot-post-customextensions?view=graph-rest-1.0)
+
 
 
 
