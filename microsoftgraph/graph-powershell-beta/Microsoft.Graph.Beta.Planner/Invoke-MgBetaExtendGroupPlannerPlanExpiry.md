@@ -405,7 +405,7 @@ INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/invoke-mgbetaextendgroupplannerplanexpiry)
+- [Invoke-MgBetaExtendGroupPlannerPlanExpiry](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/invoke-mgbetaextendgroupplannerplanexpiry)
 
 
 

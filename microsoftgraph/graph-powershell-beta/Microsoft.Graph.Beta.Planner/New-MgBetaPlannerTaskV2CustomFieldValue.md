@@ -546,7 +546,7 @@ INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/new-mgbetaplannertaskv2customfieldvalue)
+- [New-MgBetaPlannerTaskV2CustomFieldValue](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/new-mgbetaplannertaskv2customfieldvalue)
 
 
 
