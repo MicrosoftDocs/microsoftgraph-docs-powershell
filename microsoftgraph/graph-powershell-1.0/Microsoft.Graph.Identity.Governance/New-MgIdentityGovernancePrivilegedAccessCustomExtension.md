@@ -565,8 +565,8 @@ For other custom extensions, the valid range is from 200 through 2000 millisecon
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.governance/new-mgidentitygovernanceprivilegedaccesscustomextension)
-- [](https://learn.microsoft.com/graph/api/privilegedaccessroot-post-customextensions?view=graph-rest-1.0)
+- [New-MgIdentityGovernancePrivilegedAccessCustomExtension](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.governance/new-mgidentitygovernanceprivilegedaccesscustomextension)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/privilegedaccessroot-post-customextensions?view=graph-rest-1.0)
 
 
 
