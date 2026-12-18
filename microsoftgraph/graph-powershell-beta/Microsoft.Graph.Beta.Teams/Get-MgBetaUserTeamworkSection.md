@@ -64,26 +64,6 @@ Read the properties of a section in a user's teamwork.
 | Delegated (personal Microsoft account) | Not supported |
 | Application | TeamworkSection.Read.All, TeamworkSection.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Beta.Teams
-
-Get-MgBetaUserTeamworkSection -UserId $userId -TeamworkSectionId $teamworkSectionId
-
-### EXAMPLE 2
-
-Import-Module Microsoft.Graph.Beta.Teams
-
-Get-MgBetaUserTeamworkSection -UserId $userId -TeamworkSectionId $teamworkSectionId -ExpandProperty "items"
-
-### EXAMPLE 3
-
-Import-Module Microsoft.Graph.Beta.Teams
-
-Get-MgBetaUserTeamworkSection -UserId $userId -TeamworkSectionId $teamworkSectionId -ExpandProperty "items"
-
 ## PARAMETERS
 
 ### -All
@@ -633,6 +613,8 @@ INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/get-mgbetauserteamworksection)
 - [](https://learn.microsoft.com/graph/api/teamworksection-get?view=graph-rest-beta)
 - [](https://learn.microsoft.com/graph/api/userteamwork-list-sections?view=graph-rest-beta)
+
+
 
 
 
