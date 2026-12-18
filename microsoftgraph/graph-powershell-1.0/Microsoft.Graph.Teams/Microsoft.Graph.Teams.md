@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Teams
-Module Guid: f7d83925-deaf-40d4-bfe1-3c519aeb6af9
+Module Guid: 320004af-bc6f-4791-a6ca-ddc8b5140c80
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.teams/?view=graph-powershell-1.0
 Help Version: 1.0.0.0
 Locale: en-US
