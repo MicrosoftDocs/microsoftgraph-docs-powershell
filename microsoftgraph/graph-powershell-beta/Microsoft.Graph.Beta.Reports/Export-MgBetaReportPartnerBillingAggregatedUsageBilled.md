@@ -363,8 +363,8 @@ BODYPARAMETER `<IPathsF71T3CReportsPartnersBillingAggregatedusageBilledMicrosoft
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/export-mgbetareportpartnerbillingaggregatedusagebilled)
-- [](https://learn.microsoft.com/graph/api/partners-billing-billedaggregatedusage-export?view=graph-rest-beta)
+- [Export-MgBetaReportPartnerBillingAggregatedUsageBilled](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/export-mgbetareportpartnerbillingaggregatedusagebilled)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/partners-billing-billedaggregatedusage-export?view=graph-rest-beta)
 
 
 
