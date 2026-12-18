@@ -94,38 +94,6 @@ For more information about sensitivity labels from an administrator's perspectiv
 | Delegated (personal Microsoft account) | Not supported |
 | Application | Files.ReadWrite.All, Sites.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Files
-
-$params = @{
-	sensitivityLabelId = "5feba255-812e-446a-ac59-a7044ef827b5"
-	assignmentMethod = "standard"
-	justificationText = "test_justification"
-	appliedByUser = @{
-		id = "4a2ec3c4-1b2d-3e4f-5a6b-7c8d9e0f1a2b"
-	}
-}
-
-Set-MgDriveItemSensitivityLabel -DriveId $driveId -DriveItemId $driveItemId -BodyParameter $params
-
-### EXAMPLE 2
-
-Import-Module Microsoft.Graph.Files
-
-$params = @{
-	sensitivityLabelId = "5feba255-812e-446a-ac59-a7044ef827b5"
-	assignmentMethod = "standard"
-	justificationText = "test_justification"
-	appliedByUser = @{
-		userPrincipalName = "adelev@contoso.com"
-	}
-}
-
-Set-MgDriveItemSensitivityLabel -DriveId $driveId -DriveItemId $driveItemId -BodyParameter $params
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -651,6 +619,7 @@ INPUTOBJECT `<IFilesIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.files/set-mgdriveitemsensitivitylabel)
 - [](https://learn.microsoft.com/graph/api/driveitem-assignsensitivitylabel?view=graph-rest-1.0)
+
 
 
 
