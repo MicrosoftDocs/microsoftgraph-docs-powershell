@@ -15,6 +15,9 @@ title: Get-MgDirectoryTenantGovernance
 
 Container for Microsoft Entra Tenant Governance capabilities.
 
+> [!NOTE]
+> To view the beta release of this cmdlet, view [Get-MgBetaDirectoryTenantGovernance](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/Get-MgBetaDirectoryTenantGovernance?view=graph-powershell-beta)
+
 ## SYNTAX
 
 ### Get (Default)

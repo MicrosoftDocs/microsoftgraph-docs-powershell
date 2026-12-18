@@ -16,6 +16,9 @@ title: Enable-MgDirectoryTenantGovernanceSettingRelatedTenant
 Enable the related tenants feature for tenant discovery.
 After calling this action, the isRelatedTenantsEnabled property of tenantGovernanceSetting is set to true, which allows the use of related tenant APIs.
 
+> [!NOTE]
+> To view the beta release of this cmdlet, view [Enable-MgBetaDirectoryTenantGovernanceSettingRelatedTenant](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/Enable-MgBetaDirectoryTenantGovernanceSettingRelatedTenant?view=graph-powershell-beta)
+
 ## SYNTAX
 
 ### Enable (Default)
