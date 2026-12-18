@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/update-mgbetadirectoryrecoverysnapshot
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Identity.DirectoryManagement
-ms.date: 10/02/2026
+ms.date: 12/18/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaDirectoryRecoverySnapshot
 ---
@@ -14,9 +14,6 @@ title: Update-MgBetaDirectoryRecoverySnapshot
 ## SYNOPSIS
 
 Update the navigation property snapshots in directory
-
-> [!NOTE]
-> To view the v1.0 release of this cmdlet, view [Update-MgDirectoryRecoverySnapshot](/powershell/module/Microsoft.Graph.Identity.DirectoryManagement/Update-MgDirectoryRecoverySnapshot?view=graph-powershell-1.0)
 
 ## SYNTAX
 
@@ -30,6 +27,7 @@ Update-MgBetaDirectoryRecoverySnapshot -SnapshotId <string> [-ResponseHeadersVar
  [-TotalChangedObjects <int>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Update
@@ -39,7 +37,7 @@ Update-MgBetaDirectoryRecoverySnapshot -SnapshotId <string>
  -BodyParameter <IMicrosoftGraphEntraRecoveryServicesSnapshot> [-ResponseHeadersVariable <string>]
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### UpdateViaIdentityExpanded
@@ -53,6 +51,7 @@ Update-MgBetaDirectoryRecoverySnapshot -InputObject <IIdentityDirectoryManagemen
  [-TotalChangedObjects <int>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### UpdateViaIdentity
@@ -62,7 +61,7 @@ Update-MgBetaDirectoryRecoverySnapshot -InputObject <IIdentityDirectoryManagemen
  -BodyParameter <IMicrosoftGraphEntraRecoveryServicesSnapshot> [-ResponseHeadersVariable <string>]
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -73,6 +72,16 @@ This cmdlet has the following aliases,
 ## DESCRIPTION
 
 Update the navigation property snapshots in directory
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -571,7 +580,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-BODYPARAMETER `<IMicrosoftGraphEntraRecoveryServicesSnapshot>`: snapshot
+BODYPARAMETER <IMicrosoftGraphEntraRecoveryServicesSnapshot>: snapshot
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -616,7 +625,7 @@ Not all calculated object changes may be successfully applied; see totalObjectsM
 Read-only.
   [TotalChangedObjects <Int32?>]: The total number of changed objects identified in this snapshot.
 
-INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
+INPUTOBJECT <IIdentityDirectoryManagementIdentity>: Identity Parameter
   [AdministrativeUnitId <String>]: The unique identifier of administrativeUnit
   [AllowedValueId <String>]: The unique identifier of allowedValue
   [AttributeSetId <String>]: The unique identifier of attributeSet
@@ -728,27 +737,4 @@ Read-only.
 
 ## RELATED LINKS
 
-- [Update-MgBetaDirectoryRecoverySnapshot](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/update-mgbetadirectoryrecoverysnapshot)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/update-mgbetadirectoryrecoverysnapshot)

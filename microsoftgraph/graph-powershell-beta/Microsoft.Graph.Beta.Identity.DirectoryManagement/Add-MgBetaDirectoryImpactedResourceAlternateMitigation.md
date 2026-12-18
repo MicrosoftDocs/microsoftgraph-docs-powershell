@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/add-mgbetadirectoryimpactedresourcealternatemitigation
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Identity.DirectoryManagement
-ms.date: 09/22/2026
+ms.date: 12/18/2026
 PlatyPS schema version: 2024-05-01
 title: Add-MgBetaDirectoryImpactedResourceAlternateMitigation
 ---
@@ -13,7 +13,7 @@ title: Add-MgBetaDirectoryImpactedResourceAlternateMitigation
 
 ## SYNOPSIS
 
-Invoke action applyAlternateMitigation
+Apply an alternate mitigation for an impactedResource object and update its status to alternateMitigation.
 
 ## SYNTAX
 
@@ -24,6 +24,7 @@ Add-MgBetaDirectoryImpactedResourceAlternateMitigation -ImpactedResourceId <stri
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### ApplyViaIdentity
@@ -33,7 +34,7 @@ Add-MgBetaDirectoryImpactedResourceAlternateMitigation
  -InputObject <IIdentityDirectoryManagementIdentity> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -43,7 +44,17 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Invoke action applyAlternateMitigation
+Apply an alternate mitigation for an impactedResource object and update its status to alternateMitigation.
+
+## EXAMPLES
+
+### EXAMPLE 1
+
+{{ Add code here }}
+
+### EXAMPLE 2
+
+{{ Add code here }}
 
 ## PARAMETERS
 
@@ -333,7 +344,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
+INPUTOBJECT <IIdentityDirectoryManagementIdentity>: Identity Parameter
   [AdministrativeUnitId <String>]: The unique identifier of administrativeUnit
   [AllowedValueId <String>]: The unique identifier of allowedValue
   [AttributeSetId <String>]: The unique identifier of attributeSet
@@ -404,27 +415,5 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [Add-MgBetaDirectoryImpactedResourceAlternateMitigation](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/add-mgbetadirectoryimpactedresourcealternatemitigation)
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/add-mgbetadirectoryimpactedresourcealternatemitigation)
+- [](https://learn.microsoft.com/graph/api/impactedresource-applyalternatemitigation?view=graph-rest-beta)
