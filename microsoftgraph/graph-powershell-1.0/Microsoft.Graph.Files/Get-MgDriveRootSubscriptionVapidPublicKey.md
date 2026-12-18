@@ -15,6 +15,9 @@ title: Get-MgDriveRootSubscriptionVapidPublicKey
 
 Get the public key information required to validate push notifications according to RFC 8292 specifications.
 
+> [!NOTE]
+> To view the beta release of this cmdlet, view [Get-MgBetaDriveRootSubscriptionVapidPublicKey](/powershell/module/Microsoft.Graph.Beta.Files/Get-MgBetaDriveRootSubscriptionVapidPublicKey?view=graph-powershell-beta)
+
 ## SYNTAX
 
 ### Get (Default)
