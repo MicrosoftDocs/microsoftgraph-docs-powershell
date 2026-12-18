@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Calendar
-Module Guid: 4cf20749-9110-47da-be9c-f3a6e9c330e2
+Module Guid: 470f1178-86e7-4d2f-a24e-e66023e16170
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.calendar/?view=graph-powershell-1.0
 Help Version: 1.0.0.0
 Locale: en-US
