@@ -85,23 +85,6 @@ If you encounter errors with files uploaded or need to start fresh, you can dele
 The following table lists the derived types of customDataProvidedResourceUploadSession that can be created.
 Specify the @odata.type in the request body to indicate the derived type.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Identity.Governance
-
-$params = @{
-	"@odata.type" = "#microsoft.graph.customDataProvidedResourceAccessReviewUploadSession"
-	data = @{
-		"@odata.type" = "#microsoft.graph.customDataProvidedResourcePayloads.accessReviewContextData"
-		reviewDefinitionId = "9e4b1c6f-2a3d-4f8e-9b7a-5c1e2d3f4a6b"
-		reviewInstanceId = "15eeb4df-8a4d-4f8e-9b7a-6b3e1c7f5a9d"
-	}
-}
-
-New-MgEntitlementManagementCatalogResourceUploadSession -AccessPackageCatalogId $accessPackageCatalogId -AccessPackageResourceId $accessPackageResourceId -BodyParameter $params
-
 ## PARAMETERS
 
 ### -AccessPackageCatalogId
@@ -847,6 +830,7 @@ STATS `<IMicrosoftGraphCustomDataProvidedResourceUploadStats>`: customDataProvid
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.governance/new-mgentitlementmanagementcatalogresourceuploadsession)
 - [](https://learn.microsoft.com/graph/api/accesspackageresource-post-uploadsessions?view=graph-rest-1.0)
+
 
 
 
