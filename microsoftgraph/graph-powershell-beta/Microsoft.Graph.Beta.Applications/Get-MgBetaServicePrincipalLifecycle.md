@@ -49,16 +49,6 @@ Read the properties and relationships of an microsoft.graph.identityGovernance.i
 Use $expand=effectiveGoverningPolicy to retrieve the highest-priority policy governing the identity.
 The lastAttestationDateTime property can be null for an identity that hasn't yet been attested.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -Break
@@ -391,6 +381,7 @@ INPUTOBJECT `<IApplicationsIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.applications/get-mgbetaserviceprincipallifecycle)
 - [](https://learn.microsoft.com/graph/api/identitygovernance-identitylifecycle-get?view=graph-rest-beta)
+
 
 
 
