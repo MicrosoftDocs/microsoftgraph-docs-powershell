@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/add-mgbetadirectoryrecommendationtag
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Identity.DirectoryManagement
-ms.date: 09/22/2026
+ms.date: 12/18/2026
 PlatyPS schema version: 2024-05-01
 title: Add-MgBetaDirectoryRecommendationTag
 ---
@@ -13,7 +13,8 @@ title: Add-MgBetaDirectoryRecommendationTag
 
 ## SYNOPSIS
 
-Invoke action addTag
+Add a user-defined tag to a recommendation object.
+Tags help you organize, group, and filter recommendations in the Microsoft Entra admin center.
 
 ## SYNTAX
 
@@ -24,6 +25,7 @@ Add-MgBetaDirectoryRecommendationTag -RecommendationId <string> [-ResponseHeader
  [-AdditionalProperties <hashtable>] [-DisplayName <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Add
@@ -34,6 +36,7 @@ Add-MgBetaDirectoryRecommendationTag -RecommendationId <string>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### AddViaIdentityExpanded
@@ -43,7 +46,7 @@ Add-MgBetaDirectoryRecommendationTag -InputObject <IIdentityDirectoryManagementI
  [-ResponseHeadersVariable <string>] [-AdditionalProperties <hashtable>] [-DisplayName <string>]
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### AddViaIdentity
@@ -54,6 +57,7 @@ Add-MgBetaDirectoryRecommendationTag -InputObject <IIdentityDirectoryManagementI
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -63,7 +67,8 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Invoke action addTag
+Add a user-defined tag to a recommendation object.
+Tags help you organize, group, and filter recommendations in the Microsoft Entra admin center.
 
 **Permissions**
 
@@ -535,6 +540,7 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 ## RELATED LINKS
 
 - [Add-MgBetaDirectoryRecommendationTag](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/add-mgbetadirectoryrecommendationtag)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/recommendation-addtag?view=graph-rest-beta)
 
 
 

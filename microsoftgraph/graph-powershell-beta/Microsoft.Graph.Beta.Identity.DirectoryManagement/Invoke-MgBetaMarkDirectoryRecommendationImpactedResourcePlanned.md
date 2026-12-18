@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/invoke-mgbetamarkdirectoryrecommendationimpactedresourceplanned
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Identity.DirectoryManagement
-ms.date: 09/22/2026
+ms.date: 12/18/2026
 PlatyPS schema version: 2024-05-01
 title: Invoke-MgBetaMarkDirectoryRecommendationImpactedResourcePlanned
 ---
@@ -13,7 +13,7 @@ title: Invoke-MgBetaMarkDirectoryRecommendationImpactedResourcePlanned
 
 ## SYNOPSIS
 
-Invoke action markPlanned
+Mark an impactedResource object as planned and update its status to planned.
 
 ## SYNTAX
 
@@ -24,6 +24,7 @@ Invoke-MgBetaMarkDirectoryRecommendationImpactedResourcePlanned -ImpactedResourc
  -RecommendationId <string> [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### MarkViaIdentity
@@ -33,7 +34,7 @@ Invoke-MgBetaMarkDirectoryRecommendationImpactedResourcePlanned
  -InputObject <IIdentityDirectoryManagementIdentity> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -43,7 +44,7 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Invoke action markPlanned
+Mark an impactedResource object as planned and update its status to planned.
 
 **Permissions**
 
@@ -434,6 +435,7 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 ## RELATED LINKS
 
 - [Invoke-MgBetaMarkDirectoryRecommendationImpactedResourcePlanned](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/invoke-mgbetamarkdirectoryrecommendationimpactedresourceplanned)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/impactedresource-markplanned?view=graph-rest-beta)
 
 
 
