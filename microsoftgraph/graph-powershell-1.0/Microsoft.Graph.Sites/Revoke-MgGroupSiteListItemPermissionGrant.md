@@ -633,8 +633,8 @@ INPUTOBJECT `<ISitesIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.sites/revoke-mggroupsitelistitempermissiongrant)
-- [](https://learn.microsoft.com/graph/api/permission-revokegrants?view=graph-rest-1.0)
+- [Revoke-MgGroupSiteListItemPermissionGrant](https://learn.microsoft.com/powershell/module/microsoft.graph.sites/revoke-mggroupsitelistitempermissiongrant)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/permission-revokegrants?view=graph-rest-1.0)
 
 
 
