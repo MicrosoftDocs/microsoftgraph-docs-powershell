@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Planner
-Module Guid: fc42f1fd-077e-4838-8bba-722e7507883f
+Module Guid: a152b32e-4bb6-4e74-aae6-26bbf0f9a91c
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.planner/?view=graph-powershell-1.0
 Help Version: 1.0.0.0
 Locale: en-US
