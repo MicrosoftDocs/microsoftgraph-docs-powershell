@@ -46,16 +46,6 @@ This cmdlet has the following aliases,
 
 Restore a soft-deleted custom unifiedRoleDefinition object to the active role definitions collection for Microsoft Entra directory role management.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -Break
@@ -378,6 +368,7 @@ INPUTOBJECT `<IDeviceManagementEnrollmentIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.devicemanagement.enrollment/restore-mgbetarolemanagementexchangeroledefinition)
 - [](https://learn.microsoft.com/graph/api/unifiedroledefinition-restore?view=graph-rest-beta)
+
 
 
 
