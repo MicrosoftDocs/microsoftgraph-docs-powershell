@@ -650,8 +650,8 @@ INPUTOBJECT `<ISitesIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.sites/get-mgbetasitelistpermission)
-- [](https://learn.microsoft.com/graph/api/list-list-permissions?view=graph-rest-beta)
+- [Get-MgBetaSiteListPermission](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.sites/get-mgbetasitelistpermission)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/list-list-permissions?view=graph-rest-beta)
 
 
 
