@@ -47,16 +47,6 @@ This cmdlet has the following aliases,
 
 Invoke action removeTag
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -397,6 +387,7 @@ BODYPARAMETER `<IPaths1T0TwwpDirectoryImpactedresourcesMicrosoftGraphRemovetagPo
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/remove-mgbetabulkdirectoryimpactedresourcetag)
 - [](https://learn.microsoft.com/graph/api/impactedresource-removetag-collection?view=graph-rest-beta)
+
 
 
 
