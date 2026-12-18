@@ -61,16 +61,6 @@ Get the properties and relationships of a unifiedRoleDefinition object of an RBA
 For the directory provider, you can also get a soft-deleted custom role definition from the deleted-items collection.
 The following RBAC providers are currently supported:\r- Cloud PC \r- device management (Intune)\r- Defender (Microsoft Defender XDR Unified RBAC)\r- directory (Microsoft Entra directory roles)\r- entitlement management (Microsoft Entra entitlement management)\r- Exchange Online (Except China operated by 21Vianet)
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -All
@@ -655,6 +645,7 @@ INPUTOBJECT `<IIdentityGovernanceIdentity>`: Identity Parameter
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/get-mgbetarolemanagementdirectorydeleteditemroledefinition)
 - [](https://learn.microsoft.com/graph/api/unifiedroledefinition-get?view=graph-rest-beta)
 - [](https://learn.microsoft.com/graph/api/directoryrolemanagementdeleteditemcontainer-list-roledefinitions?view=graph-rest-beta)
+
 
 
 
