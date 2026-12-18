@@ -61,6 +61,14 @@ If a mailbox has reached its applicable storage quota, a mail folder delta reque
 Reduce mailbox usage below the quota and retry the delta request.
 Applications should handle this error and direct affected users or administrators to address mailbox storage usage.
 
+**Permissions**
+
+| Permission type | Permissions (from least to most privileged) |
+| --------------- | ------------------------------------------  |
+| Delegated (work or school account) | Mail.ReadBasic, Mail.Read, Mail.ReadWrite,  |
+| Delegated (personal Microsoft account) | Mail.ReadBasic, Mail.Read, Mail.ReadWrite,  |
+| Application | Mail.ReadBasic.All, Mail.Read, Mail.ReadWrite,  |
+
 ## EXAMPLES
 
 ### EXAMPLE 1
