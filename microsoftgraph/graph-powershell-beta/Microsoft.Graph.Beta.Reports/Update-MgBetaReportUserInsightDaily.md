@@ -607,7 +607,7 @@ Supports $filter (eq).
   [SuccessCount <Int64?>]: Number of successful authentication requests.
 Supports $filter (eq).
 
-BODYPARAMETER <IMicrosoftGraphDailyUserInsightMetricsRoot>: dailyUserInsightMetricsRoot
+BODYPARAMETER `<IMicrosoftGraphDailyUserInsightMetricsRoot>`: dailyUserInsightMetricsRoot
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -823,3 +823,25 @@ Read-only.
 ## RELATED LINKS
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/update-mgbetareportuserinsightdaily)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
