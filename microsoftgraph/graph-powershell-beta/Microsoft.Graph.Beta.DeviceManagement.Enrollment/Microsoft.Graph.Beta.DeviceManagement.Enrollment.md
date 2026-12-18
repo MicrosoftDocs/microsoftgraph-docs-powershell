@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Beta.DeviceManagement.Enrollment
-Module Guid: 80c5f6e1-8859-458f-8da4-4ccddcb1e64f
+Module Guid: e60c0f75-f866-443b-8fde-f22e4a4818a7
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.beta.devicemanagement.enrollment/?view=graph-powershell-beta
 Help Version: 1.0.0.0
 Locale: en-US
@@ -456,6 +456,12 @@ Microsoft Graph PowerShell Cmdlets
 ### [Remove-MgBetaRoleManagementExchangeTransitiveRoleAssignment](Remove-MgBetaRoleManagementExchangeTransitiveRoleAssignment.md)
 
 ### [Remove-MgBetaRoleManagementExchangeTransitiveRoleAssignmentAppScope](Remove-MgBetaRoleManagementExchangeTransitiveRoleAssignmentAppScope.md)
+
+### [Restore-MgBetaRoleManagementCloudPcRoleDefinition](Restore-MgBetaRoleManagementCloudPcRoleDefinition.md)
+
+### [Restore-MgBetaRoleManagementDeviceManagementRoleDefinition](Restore-MgBetaRoleManagementDeviceManagementRoleDefinition.md)
+
+### [Restore-MgBetaRoleManagementExchangeRoleDefinition](Restore-MgBetaRoleManagementExchangeRoleDefinition.md)
 
 ### [Revoke-MgBetaDeviceManagementAndroidDeviceOwnerEnrollmentProfileToken](Revoke-MgBetaDeviceManagementAndroidDeviceOwnerEnrollmentProfileToken.md)
 
