@@ -85,46 +85,6 @@ Update the properties of a microsoft.graph.security.caseManagement.case object.
 | Delegated (personal Microsoft account) | Not supported |
 | Application | CaseManagement.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Beta.Security
-
-$params = @{
-	"@odata.type" = "#microsoft.graph.security.caseManagement.genericCase"
-	displayName = "Case MS-001"
-	status = "Open"
-	description = "Investigating potential credential compromise."
-	assignedTo = "john.doe@contoso.com"
-	priority = "high"
-	dueDateTime = "2026-06-29T17:54:43Z"
-	closingNotes = "Follow up with the account owner."
-	customFields = @{
-		"Customer impact" = @{
-			"@odata.type" = "#microsoft.graph.security.caseManagement.customFieldStringValue"
-			value = "Multiple executive mailboxes affected"
-		}
-	}
-}
-
-Update-MgBetaSecurityCaseManagementCase -CaseId $caseId -BodyParameter $params
-
-### EXAMPLE 2
-
-Import-Module Microsoft.Graph.Beta.Security
-
-$params = @{
-	"@odata.type" = "#microsoft.graph.security.caseManagement.incidentCase"
-	displayName = "Incident Case MS-002"
-	status = "InProgress"
-	classification = "truePositive"
-	determination = "phishing"
-	severity = "high"
-}
-
-Update-MgBetaSecurityCaseManagementCase -CaseId $caseId -BodyParameter $params
-
 ## PARAMETERS
 
 ### -Activities
@@ -1082,6 +1042,7 @@ Supports $filter.
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/update-mgbetasecuritycasemanagementcase)
 - [](https://learn.microsoft.com/graph/api/security-casemanagement-case-update?view=graph-rest-beta)
+
 
 
 

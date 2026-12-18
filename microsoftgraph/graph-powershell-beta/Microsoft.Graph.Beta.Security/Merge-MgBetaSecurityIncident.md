@@ -50,23 +50,6 @@ This cmdlet has the following aliases,
 
 Merge multiple incident resources into a single incident.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Beta.Security
-
-$params = @{
-	incidentIds = @(
-	"2972395"
-"2972396"
-)
-incidentComment = "Merging related incidents from the same campaign"
-mergeReasons = "sameCampaign, sameActor"
-}
-
-Merge-MgBetaSecurityIncident -BodyParameter $params
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -429,6 +412,7 @@ BODYPARAMETER `<IPaths135V4JsSecurityIncidentsMicrosoftGraphSecurityMergeinciden
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/merge-mgbetasecurityincident)
 - [](https://learn.microsoft.com/graph/api/security-incident-mergeincidents?view=graph-rest-beta)
+
 
 
 
