@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Beta.BusinessScenario
-Module Guid: 37d2f5f5-2731-4c3f-bc62-57eaa148c2ba
+Module Guid: 3a1a76df-5a51-4173-8e5b-f4818b1e7fbb
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.beta.businessscenario/?view=graph-powershell-beta
 Help Version: 1.0.0.0
 Locale: en-US
