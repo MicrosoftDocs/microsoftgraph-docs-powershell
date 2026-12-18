@@ -48,16 +48,6 @@ This cmdlet has the following aliases,
 Create a workbook with a server-generated ID.
 To deploy a workbook with a stable, client-selected GUID, use Update workbook instead.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -427,6 +417,7 @@ Maximum length is 256 characters.
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecurityworkbook)
 - [](https://learn.microsoft.com/graph/api/security-post-workbooks?view=graph-rest-beta)
+
 
 
 
