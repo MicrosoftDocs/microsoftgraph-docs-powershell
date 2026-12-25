@@ -50,16 +50,6 @@ This cmdlet has the following aliases,
 
 Update the navigation property sensorCandidateActivationConfiguration in security
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -ActivationMode
@@ -401,6 +391,7 @@ Read-only.
 ## RELATED LINKS
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/update-mgbetasecurityidentitysensorcandidateactivationconfiguration)
+
 
 
 
