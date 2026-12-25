@@ -68,16 +68,6 @@ This cmdlet has the following aliases,
 
 Update the properties of a teamsChannelPlanner object.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -2032,6 +2022,7 @@ Nullable.
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/update-mgbetateamchannelplanner)
 - [](https://learn.microsoft.com/graph/api/teamschannelplanner-update?view=graph-rest-beta)
+
 
 
 

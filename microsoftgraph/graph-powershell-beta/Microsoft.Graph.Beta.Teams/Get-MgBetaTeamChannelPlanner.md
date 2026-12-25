@@ -44,16 +44,6 @@ This cmdlet has the following aliases,
 
 Read the properties and relationships of teamsChannelPlanner object.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -Break
@@ -424,6 +414,7 @@ INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/get-mgbetateamchannelplanner)
 - [](https://learn.microsoft.com/graph/api/teamschannelplanner-get?view=graph-rest-beta)
+
 
 
 
