@@ -51,16 +51,6 @@ This cmdlet has the following aliases,
 Delete a tenantGovernancePolicyTemplate object.
 You can't delete the default template or templates currently used by active relationships.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -Break
@@ -441,6 +431,7 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/remove-mgdirectorytenantgovernancepolicytemplate)
 - [](https://learn.microsoft.com/graph/api/tenantgovernanceservices-delete-governancepolicytemplates?view=graph-rest-1.0)
+
 
 
 
