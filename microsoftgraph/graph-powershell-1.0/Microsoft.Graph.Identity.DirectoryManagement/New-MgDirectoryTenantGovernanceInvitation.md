@@ -16,6 +16,9 @@ title: New-MgDirectoryTenantGovernanceInvitation
 Create a new governanceInvitation to establish a governance relationship with a governed tenant.
 Invitations provide an alternative mechanism to governance requests for initiating relationships.
 
+> [!NOTE]
+> To view the beta release of this cmdlet, view [New-MgBetaDirectoryTenantGovernanceInvitation](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/New-MgBetaDirectoryTenantGovernanceInvitation?view=graph-powershell-beta)
+
 ## SYNTAX
 
 ### CreateExpanded (Default)
