@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/invoke-mgbetaacceptdirectoryimpactedresourcerisk
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Identity.DirectoryManagement
-ms.date: 09/22/2026
+ms.date: 12/25/2026
 PlatyPS schema version: 2024-05-01
 title: Invoke-MgBetaAcceptDirectoryImpactedResourceRisk
 ---
@@ -13,7 +13,7 @@ title: Invoke-MgBetaAcceptDirectoryImpactedResourceRisk
 
 ## SYNOPSIS
 
-Invoke action acceptRisk
+Accept the risk for an impactedResource object and update its status to riskAccepted.
 
 ## SYNTAX
 
@@ -24,6 +24,7 @@ Invoke-MgBetaAcceptDirectoryImpactedResourceRisk -ImpactedResourceId <string>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### AcceptViaIdentity
@@ -33,6 +34,7 @@ Invoke-MgBetaAcceptDirectoryImpactedResourceRisk -InputObject <IIdentityDirector
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -42,7 +44,7 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Invoke action acceptRisk
+Accept the risk for an impactedResource object and update its status to riskAccepted.
 
 ## PARAMETERS
 
@@ -404,6 +406,7 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 ## RELATED LINKS
 
 - [Invoke-MgBetaAcceptDirectoryImpactedResourceRisk](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/invoke-mgbetaacceptdirectoryimpactedresourcerisk)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/impactedresource-acceptrisk?view=graph-rest-beta)
 
 
 

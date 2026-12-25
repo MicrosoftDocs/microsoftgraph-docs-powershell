@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/enable-mgbetadirectorytenantgovernancesettingrelatedtenant
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Identity.DirectoryManagement
-ms.date: 08/07/2026
+ms.date: 12/25/2026
 PlatyPS schema version: 2024-05-01
 title: Enable-MgBetaDirectoryTenantGovernanceSettingRelatedTenant
 ---
@@ -16,6 +16,9 @@ title: Enable-MgBetaDirectoryTenantGovernanceSettingRelatedTenant
 Enable the related tenants feature for tenant discovery.
 After calling this action, the isRelatedTenantsEnabled property of tenantGovernanceSetting is set to true, which allows the use of related tenant APIs.
 
+> [!NOTE]
+> To view the v1.0 release of this cmdlet, view [Enable-MgDirectoryTenantGovernanceSettingRelatedTenant](/powershell/module/Microsoft.Graph.Identity.DirectoryManagement/Enable-MgDirectoryTenantGovernanceSettingRelatedTenant?view=graph-powershell-1.0)
+
 ## SYNTAX
 
 ### Enable (Default)
@@ -25,6 +28,7 @@ Enable-MgBetaDirectoryTenantGovernanceSettingRelatedTenant [-ResponseHeadersVari
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

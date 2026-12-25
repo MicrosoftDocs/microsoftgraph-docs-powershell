@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/add-mgbetadirectoryrecommendationalternatemitigation
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Identity.DirectoryManagement
-ms.date: 09/22/2026
+ms.date: 12/25/2026
 PlatyPS schema version: 2024-05-01
 title: Add-MgBetaDirectoryRecommendationAlternateMitigation
 ---
@@ -13,7 +13,7 @@ title: Add-MgBetaDirectoryRecommendationAlternateMitigation
 
 ## SYNOPSIS
 
-Invoke action applyAlternateMitigation
+Apply an alternate mitigation for a recommendation object and update its status to alternateMitigation.
 
 ## SYNTAX
 
@@ -24,6 +24,7 @@ Add-MgBetaDirectoryRecommendationAlternateMitigation -RecommendationId <string>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### ApplyViaIdentity
@@ -33,7 +34,7 @@ Add-MgBetaDirectoryRecommendationAlternateMitigation
  -InputObject <IIdentityDirectoryManagementIdentity> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -43,7 +44,7 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Invoke action applyAlternateMitigation
+Apply an alternate mitigation for a recommendation object and update its status to alternateMitigation.
 
 **Permissions**
 
@@ -413,6 +414,7 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 ## RELATED LINKS
 
 - [Add-MgBetaDirectoryRecommendationAlternateMitigation](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/add-mgbetadirectoryrecommendationalternatemitigation)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/recommendation-applyalternatemitigation?view=graph-rest-beta)
 
 
 
