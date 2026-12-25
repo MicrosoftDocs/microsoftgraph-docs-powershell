@@ -60,16 +60,6 @@ This cmdlet has the following aliases,
 Read the properties and relationships of a microsoft.graph.identityGovernance.complianceIssue object for the identityLifecycle of a servicePrincipal.
 The ruleType property indicates which rule caused the noncompliance.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -All
@@ -602,6 +592,7 @@ INPUTOBJECT `<IApplicationsIdentity>`: Identity Parameter
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.applications/get-mgbetaserviceprincipallifecyclecomplianceissue)
 - [](https://learn.microsoft.com/graph/api/identitygovernance-complianceissue-get?view=graph-rest-beta)
 - [](https://learn.microsoft.com/graph/api/identitygovernance-identitylifecycle-list-complianceissues?view=graph-rest-beta)
+
 
 
 
