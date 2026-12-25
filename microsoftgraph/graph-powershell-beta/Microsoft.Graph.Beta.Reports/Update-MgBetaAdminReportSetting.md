@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Reports-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/update-mgbetaadminreportsetting
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Reports
-ms.date: 09/22/2026
+ms.date: 12/25/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaAdminReportSetting
 ---
@@ -28,6 +28,7 @@ Update-MgBetaAdminReportSetting [-ResponseHeadersVariable <string>]
  [-SharePoint <IMicrosoftGraphSharePointReportSettings>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Update
@@ -37,6 +38,7 @@ Update-MgBetaAdminReportSetting -BodyParameter <IMicrosoftGraphAdminReportSettin
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -443,7 +445,7 @@ Required.
 Read-only.
     [ApiUsageReportMetrics <IMicrosoftGraphApiUsageReportEnablementStatus[]>]: The collection of API usage report metrics and the status of their enablement.
       [Metric <String>]: The name of the API usage report metric.
-The supported values are: egressReport, throttlingReport.
+The supported values are: egressReport, sharePointServicePrioritizationReport, throttlingReport.
       [OnboardingStatus <String>]: apiUsageReportOnboardingStatus
 
 SHAREPOINT `<IMicrosoftGraphSharePointReportSettings>`: sharePointReportSettings
@@ -452,7 +454,7 @@ SHAREPOINT `<IMicrosoftGraphSharePointReportSettings>`: sharePointReportSettings
 Read-only.
   [ApiUsageReportMetrics <IMicrosoftGraphApiUsageReportEnablementStatus[]>]: The collection of API usage report metrics and the status of their enablement.
     [Metric <String>]: The name of the API usage report metric.
-The supported values are: egressReport, throttlingReport.
+The supported values are: egressReport, sharePointServicePrioritizationReport, throttlingReport.
     [OnboardingStatus <String>]: apiUsageReportOnboardingStatus
 
 

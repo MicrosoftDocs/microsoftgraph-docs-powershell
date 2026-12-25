@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.Reports-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/update-mgbetareportpartnerbilling
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.Reports
-ms.date: 08/07/2026
+ms.date: 12/25/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgBetaReportPartnerBilling
 ---
@@ -24,13 +24,15 @@ Update the navigation property billing in reports
 
 ```
 Update-MgBetaReportPartnerBilling [-ResponseHeadersVariable <string>]
- [-AdditionalProperties <hashtable>] [-Id <string>]
+ [-AdditionalProperties <hashtable>]
+ [-AggregatedUsage <IMicrosoftGraphPartnersBillingAzureAggregatedUsage>] [-Id <string>]
  [-Manifests <IMicrosoftGraphPartnersBillingManifest[]>]
  [-Operations <IMicrosoftGraphPartnersBillingOperation[]>]
  [-Reconciliation <IMicrosoftGraphPartnersBillingReconciliation>]
  [-Usage <IMicrosoftGraphPartnersBillingAzureUsage>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Update
@@ -40,6 +42,7 @@ Update-MgBetaReportPartnerBilling -BodyParameter <IMicrosoftGraphPartnersBilling
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -59,6 +62,28 @@ Additional Parameters
 
 ```yaml
 Type: System.Collections.Hashtable
+DefaultValue: ''
+SupportsWildcards: false
+Aliases: []
+ParameterSets:
+- Name: UpdateExpanded
+  Position: Named
+  IsRequired: false
+  ValueFromPipeline: false
+  ValueFromPipelineByPropertyName: false
+  ValueFromRemainingArguments: false
+DontShow: false
+AcceptedValues: []
+HelpMessage: ''
+```
+
+### -AggregatedUsage
+
+azureAggregatedUsage
+To construct, see NOTES section for AGGREGATEDUSAGE properties and create a hash table.
+
+```yaml
+Type: Microsoft.Graph.Beta.PowerShell.Models.IMicrosoftGraphPartnersBillingAzureAggregatedUsage
 DefaultValue: ''
 SupportsWildcards: false
 Aliases: []
@@ -449,9 +474,26 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
+AGGREGATEDUSAGE `<IMicrosoftGraphPartnersBillingAzureAggregatedUsage>`: azureAggregatedUsage
+  [(Any) <Object>]: This indicates any property can be added to this object.
+  [Id <String>]: The unique identifier for an entity.
+Read-only.
+  [Billed <IMicrosoftGraphPartnersBillingBilledAggregatedUsage>]: billedAggregatedUsage
+    [(Any) <Object>]: This indicates any property can be added to this object.
+    [Id <String>]: The unique identifier for an entity.
+Read-only.
+
 BODYPARAMETER `<IMicrosoftGraphPartnersBilling>`: billing
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
+Read-only.
+  [AggregatedUsage <IMicrosoftGraphPartnersBillingAzureAggregatedUsage>]: azureAggregatedUsage
+    [(Any) <Object>]: This indicates any property can be added to this object.
+    [Id <String>]: The unique identifier for an entity.
+Read-only.
+    [Billed <IMicrosoftGraphPartnersBillingBilledAggregatedUsage>]: billedAggregatedUsage
+      [(Any) <Object>]: This indicates any property can be added to this object.
+      [Id <String>]: The unique identifier for an entity.
 Read-only.
   [Manifests <IMicrosoftGraphPartnersBillingManifest[]>]: Represents metadata for the exported data.
     [Id <String>]: The unique identifier for an entity.
