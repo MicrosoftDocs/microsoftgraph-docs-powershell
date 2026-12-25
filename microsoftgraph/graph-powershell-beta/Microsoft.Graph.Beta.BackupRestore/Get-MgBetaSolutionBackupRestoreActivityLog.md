@@ -564,8 +564,8 @@ INPUTOBJECT `<IBackupRestoreIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.backuprestore/get-mgbetasolutionbackuprestoreactivitylog)
-- [](https://learn.microsoft.com/graph/api/backuprestoreroot-list-activitylogs?view=graph-rest-beta)
+- [Get-MgBetaSolutionBackupRestoreActivityLog](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.backuprestore/get-mgbetasolutionbackuprestoreactivitylog)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/backuprestoreroot-list-activitylogs?view=graph-rest-beta)
 
 
 
