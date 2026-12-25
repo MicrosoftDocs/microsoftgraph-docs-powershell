@@ -15,6 +15,9 @@ title: Get-MgGroupSiteListSubscriptionVapidPublicKey
 
 Get the public key information required to validate push notifications according to RFC 8292 specifications.
 
+> [!NOTE]
+> To view the beta release of this cmdlet, view [Get-MgBetaGroupSiteListSubscriptionVapidPublicKey](/powershell/module/Microsoft.Graph.Beta.Sites/Get-MgBetaGroupSiteListSubscriptionVapidPublicKey?view=graph-powershell-beta)
+
 ## SYNTAX
 
 ### Get (Default)
