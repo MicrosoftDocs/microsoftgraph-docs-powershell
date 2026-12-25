@@ -50,16 +50,6 @@ This cmdlet has the following aliases,
 
 Create new navigation property to riskyAgents for identityProtection
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalInfo
@@ -858,6 +848,7 @@ RUNTIMERISK `<IMicrosoftGraphRuntimeRisk>`: runtimeRisk
 ## RELATED LINKS
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.signins/new-mgbetariskyagent)
+
 
 
 
