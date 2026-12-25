@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Security-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.security/update-mgsecurityauditlog
 Locale: en-US
 Module Name: Microsoft.Graph.Security
-ms.date: 09/22/2026
+ms.date: 12/25/2026
 PlatyPS schema version: 2024-05-01
 title: Update-MgSecurityAuditLog
 ---
@@ -27,7 +27,7 @@ Update-MgSecurityAuditLog [-ResponseHeadersVariable <string>] [-AdditionalProper
  [-Id <string>] [-Queries <IMicrosoftGraphSecurityAuditLogQuery[]>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### Update
@@ -37,6 +37,7 @@ Update-MgSecurityAuditLog -BodyParameter <IMicrosoftGraphSecurityAuditCoreRoot>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -392,7 +393,8 @@ Read-only.
     [FilterEndDateTime <DateTime?>]: The end date and time of the audit log query filter.
     [FilterStartDateTime <DateTime?>]: The start date and time of the audit log query filter.
     [IPAddressFilters <String[]>]: The collection of IP addresses to filter on.
-    [KeywordFilter <String>]: The keyword to filter on.
+    [KeywordFilter <String>]: Free text to match against the non-indexed content of each record: the workload-specific properties inside auditData, including its AppAccessContext object.
+The indexed common-schema properties, such as the operation name, aren't matched by keyword; use their own filters, such as operationFilters, for those.
     [ObjectIdFilters <String[]>]: The collection of object IDs to filter on.
     [OperationFilters <String[]>]: The collection of operations to filter on.
     [RecordTypeFilters <String[]>]: The collection of record types to filter on.
@@ -426,7 +428,8 @@ Read-only.
   [FilterEndDateTime <DateTime?>]: The end date and time of the audit log query filter.
   [FilterStartDateTime <DateTime?>]: The start date and time of the audit log query filter.
   [IPAddressFilters <String[]>]: The collection of IP addresses to filter on.
-  [KeywordFilter <String>]: The keyword to filter on.
+  [KeywordFilter <String>]: Free text to match against the non-indexed content of each record: the workload-specific properties inside auditData, including its AppAccessContext object.
+The indexed common-schema properties, such as the operation name, aren't matched by keyword; use their own filters, such as operationFilters, for those.
   [ObjectIdFilters <String[]>]: The collection of object IDs to filter on.
   [OperationFilters <String[]>]: The collection of operations to filter on.
   [RecordTypeFilters <String[]>]: The collection of record types to filter on.
