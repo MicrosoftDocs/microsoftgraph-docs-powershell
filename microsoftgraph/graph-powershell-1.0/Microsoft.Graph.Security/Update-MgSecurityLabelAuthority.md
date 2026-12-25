@@ -629,7 +629,7 @@ INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.security/update-mgsecuritylabelauthority)
+- [Update-MgSecurityLabelAuthority](https://learn.microsoft.com/powershell/module/microsoft.graph.security/update-mgsecuritylabelauthority)
 
 
 
