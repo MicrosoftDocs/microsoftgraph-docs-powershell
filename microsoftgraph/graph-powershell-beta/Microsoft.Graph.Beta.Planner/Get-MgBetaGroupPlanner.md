@@ -47,16 +47,6 @@ This cmdlet has the following aliases,
 
 Read the properties and relationships of plannerGroup object.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -Break
@@ -376,6 +366,7 @@ INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/get-mgbetagroupplanner)
 - [](https://learn.microsoft.com/graph/api/plannergroup-get?view=graph-rest-beta)
+
 
 
 
