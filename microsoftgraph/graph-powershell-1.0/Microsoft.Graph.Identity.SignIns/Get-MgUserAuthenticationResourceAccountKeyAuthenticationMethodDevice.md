@@ -16,6 +16,9 @@ title: Get-MgUserAuthenticationResourceAccountKeyAuthenticationMethodDevice
 The registered device on which this resource account key resides.
 Supports $expand.
 
+> [!NOTE]
+> To view the beta release of this cmdlet, view [Get-MgBetaUserAuthenticationResourceAccountKeyAuthenticationMethodDevice](/powershell/module/Microsoft.Graph.Beta.Identity.SignIns/Get-MgBetaUserAuthenticationResourceAccountKeyAuthenticationMethodDevice?view=graph-powershell-beta)
+
 ## SYNTAX
 
 ### Get (Default)

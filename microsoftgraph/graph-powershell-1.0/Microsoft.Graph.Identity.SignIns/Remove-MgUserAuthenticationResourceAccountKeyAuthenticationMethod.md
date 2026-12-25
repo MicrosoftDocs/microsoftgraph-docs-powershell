@@ -15,6 +15,9 @@ title: Remove-MgUserAuthenticationResourceAccountKeyAuthenticationMethod
 
 Delete a resourceAccountKeyAuthenticationMethod object.
 
+> [!NOTE]
+> To view the beta release of this cmdlet, view [Remove-MgBetaUserAuthenticationResourceAccountKeyAuthenticationMethod](/powershell/module/Microsoft.Graph.Beta.Identity.SignIns/Remove-MgBetaUserAuthenticationResourceAccountKeyAuthenticationMethod?view=graph-powershell-beta)
+
 ## SYNTAX
 
 ### Delete (Default)
