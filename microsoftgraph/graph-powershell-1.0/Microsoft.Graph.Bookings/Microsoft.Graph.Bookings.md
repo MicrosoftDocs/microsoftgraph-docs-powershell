@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Bookings
-Module Guid: 50ed6bac-dcb3-4789-8211-546fccd09714
+Module Guid: 56799255-96e7-4ccb-8ecf-e75e053a131b
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.bookings/?view=graph-powershell-1.0
 Help Version: 1.0.0.0
 Locale: en-US
