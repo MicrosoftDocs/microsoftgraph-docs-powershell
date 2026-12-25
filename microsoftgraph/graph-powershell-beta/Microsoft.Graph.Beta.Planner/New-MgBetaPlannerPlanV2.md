@@ -874,7 +874,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-ARCHIVALINFO <IMicrosoftGraphPlannerArchivalInfo>: plannerArchivalInfo
+ARCHIVALINFO `<IMicrosoftGraphPlannerArchivalInfo>`: plannerArchivalInfo
   [(Any) <Object>]: This indicates any property can be added to this object.
   [IsArchived <Boolean?>]: Read-only.
 Indicates whether the entity is archived.
@@ -897,7 +897,7 @@ Date and time at which the entity's archive status changed.
   [StatusChangedDateTime <DateTime?>]: Read-only.
 Date and time at which the entity's archive status changed.
 
-BODYPARAMETER <IMicrosoftGraphPlan>: plan
+BODYPARAMETER `<IMicrosoftGraphPlan>`: plan
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -1305,7 +1305,7 @@ Read-only.
   [PlanId <String>]: ID of the plan that contains the bucket.
 Immutable after creation.
 
-CALENDAR <IMicrosoftGraphPlanCalendar>: planCalendar
+CALENDAR `<IMicrosoftGraphPlanCalendar>`: planCalendar
   [(Any) <Object>]: This indicates any property can be added to this object.
   [TimeZone <String>]: Time zone the plan's calendar is expressed in.
   [WorkDayDefaults <IMicrosoftGraphWorkDayDefaults>]: workDayDefaults
@@ -1313,7 +1313,7 @@ CALENDAR <IMicrosoftGraphPlanCalendar>: planCalendar
     [EndTime <String>]: Default end time of the working day.
     [StartTime <String>]: Default start time of the working day.
 
-CAPABILITIES <IMicrosoftGraphPlanCapability>: planCapability
+CAPABILITIES `<IMicrosoftGraphPlanCapability>`: planCapability
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Calendar <Boolean?>]: Indicates whether calendar features are enabled for the plan.
   [CustomFields <Boolean?>]: Indicates whether custom fields are enabled for the plan.
@@ -1321,12 +1321,12 @@ CAPABILITIES <IMicrosoftGraphPlanCapability>: planCapability
   [Goals <Boolean?>]: Indicates whether goals are enabled for the plan.
   [Undo <Boolean?>]: Indicates whether undo is enabled for the plan.
 
-CONTAINER <IMicrosoftGraphPlanContainer>: planContainer
+CONTAINER `<IMicrosoftGraphPlanContainer>`: planContainer
   [(Any) <Object>]: This indicates any property can be added to this object.
   [ContainerId <String>]: ID of the container (group ID, user ID, or Teams channel ID).
   [ContainerType <String>]: plannerContainerType
 
-CONTENTSENSITIVITYLABELASSIGNMENT <IMicrosoftGraphContentSensitivityLabelAssignment>: contentSensitivityLabelAssignment
+CONTENTSENSITIVITYLABELASSIGNMENT `<IMicrosoftGraphContentSensitivityLabelAssignment>`: contentSensitivityLabelAssignment
   [(Any) <Object>]: This indicates any property can be added to this object.
   [AssignmentMethod <String>]: sensitivityLabelAssignmentMethod
   [JustificationText <String>]: The justification text provided when you change the sensitivity label.
@@ -1351,7 +1351,7 @@ Read-only.
   [OwnerAppId <String>]: Application ID of the app that owns the surface the plan is linked from.
   [WebUrl <String>]: URL of the surface where the plan is displayed.
 
-CREATIONINFO <IMicrosoftGraphCreationInfo>: creationInfo
+CREATIONINFO `<IMicrosoftGraphCreationInfo>`: creationInfo
   [(Any) <Object>]: This indicates any property can be added to this object.
   [CreatedBy <IMicrosoftGraphIdentitySet>]: identitySet
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -1712,7 +1712,7 @@ For example, in the access reviews decisions API, this property might record the
   [OldData <String>]: Serialized representation of the entity state before the change.
   [PlanId <String>]: ID of the plan the change occurred in.
 
-LASTMODIFIEDBY <IMicrosoftGraphIdentitySet>: identitySet
+LASTMODIFIEDBY `<IMicrosoftGraphIdentitySet>`: identitySet
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Application <IMicrosoftGraphIdentity>]: identity
     [(Any) <Object>]: This indicates any property can be added to this object.
@@ -1753,7 +1753,7 @@ Read-only.
   [LinkType <String>]: contentLinkType
   [WebUrl <String>]: URL the link points to.
 
-PLANVIEW <IMicrosoftGraphPlanView>: planView
+PLANVIEW `<IMicrosoftGraphPlanView>`: planView
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Categories <IMicrosoftGraphCategoryDefinition[]>]: 
     [Id <String>]: The unique identifier for an entity.
@@ -1981,3 +1981,25 @@ Read-only.
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.planner/new-mgbetaplannerplanv2)
 - [](https://learn.microsoft.com/graph/api/planner-post-plans_v2?view=graph-rest-beta)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
