@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Beta.DeviceManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.beta.devicemanagement/stop-mgbetadevicemanagementcomanageddeviceenhancedlogcollection
 Locale: en-US
 Module Name: Microsoft.Graph.Beta.DeviceManagement
-ms.date: 09/22/2026
+ms.date: 12/25/2026
 PlatyPS schema version: 2024-05-01
 title: Stop-MgBetaDeviceManagementComanagedDeviceEnhancedLogCollection
 ---
@@ -24,6 +24,7 @@ Stop-MgBetaDeviceManagementComanagedDeviceEnhancedLogCollection -ManagedDeviceId
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### CancelViaIdentity
@@ -34,6 +35,7 @@ Stop-MgBetaDeviceManagementComanagedDeviceEnhancedLogCollection
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
