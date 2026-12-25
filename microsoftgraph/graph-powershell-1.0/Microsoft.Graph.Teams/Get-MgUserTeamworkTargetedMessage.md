@@ -50,26 +50,6 @@ This cmdlet has the following aliases,
 
 Get all targeted messages sent to a specific user in group chats and channels.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Teams
-
-Get-MgUserTeamworkTargetedMessage -UserId $userId
-
-### EXAMPLE 2
-
-Import-Module Microsoft.Graph.Teams
-
-Get-MgUserTeamworkTargetedMessage -UserId $userId -Filter "lastModifiedDateTime gt 2024-01-01T00:00:00Z and lastModifiedDateTime lt 2024-12-31T23:59:59Z"
-
-### EXAMPLE 3
-
-Import-Module Microsoft.Graph.Teams
-
-Get-MgUserTeamworkTargetedMessage -UserId $userId -Filter "from/application/id eq '6d23e712-527b-406f-8d59-d02927885918'"
-
 ## PARAMETERS
 
 ### -Break
@@ -529,6 +509,7 @@ INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.teams/get-mguserteamworktargetedmessage)
 - [](https://learn.microsoft.com/graph/api/userteamwork-getalltargetedmessages?view=graph-rest-1.0)
+
 
 
 

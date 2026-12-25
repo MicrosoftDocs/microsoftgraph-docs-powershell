@@ -75,20 +75,6 @@ This cmdlet has the following aliases,
 Delete a specific targeted message from a channel context.
 Teams administrators can use this API to remove targeted messages by providing the message ID, team ID, and channel ID.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Teams
-
-$params = @{
-	teamId = "9dda0ae1-e007-4a1d-81ec-2cf4b1274610"
-	channelId = "19:eeaa4e946d674c4f8d4dded613780f45@thread.v2"
-	messageId = "1580849738240"
-}
-
-Remove-MgUserTeamworkTargetedMessage -UserId $userId -BodyParameter $params
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -599,6 +585,7 @@ INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.teams/remove-mguserteamworktargetedmessage)
 - [](https://learn.microsoft.com/graph/api/userteamwork-deletetargetedmessage?view=graph-rest-1.0)
+
 
 
 
