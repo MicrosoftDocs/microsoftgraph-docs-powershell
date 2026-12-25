@@ -2020,8 +2020,8 @@ Nullable.
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/update-mgbetateamchannelplanner)
-- [](https://learn.microsoft.com/graph/api/teamschannelplanner-update?view=graph-rest-beta)
+- [Update-MgBetaTeamChannelPlanner](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/update-mgbetateamchannelplanner)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/teamschannelplanner-update?view=graph-rest-beta)
 
 
 
