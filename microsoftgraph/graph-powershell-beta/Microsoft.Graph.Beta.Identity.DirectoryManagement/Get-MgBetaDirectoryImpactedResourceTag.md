@@ -59,16 +59,6 @@ This cmdlet has the following aliases,
 The user-defined free-form labels applied to the impactedResource.
 The collection isn't directly writable; tags are created and removed through the addTag and removeTag actions.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -All
@@ -628,6 +618,7 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 ## RELATED LINKS
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/get-mgbetadirectoryimpactedresourcetag)
+
 
 
 

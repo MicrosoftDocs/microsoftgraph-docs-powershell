@@ -88,16 +88,6 @@ This cmdlet has the following aliases,
 
 Delete navigation property tags for directory
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -652,6 +642,7 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/remove-mgbetadirectoryimpactedresourcetag)
 - [](https://learn.microsoft.com/graph/api/impactedresource-removetag?view=graph-rest-beta)
+
 
 
 

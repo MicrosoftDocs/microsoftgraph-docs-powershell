@@ -46,16 +46,6 @@ This cmdlet has the following aliases,
 
 Mark an impactedResource object as planned and update its status to planned.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -Break
@@ -417,6 +407,7 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.directorymanagement/invoke-mgbetamarkdirectoryimpactedresourceplanned)
 - [](https://learn.microsoft.com/graph/api/impactedresource-markplanned?view=graph-rest-beta)
+
 
 
 
