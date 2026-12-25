@@ -28748,8 +28748,8 @@ For more information, see RFC 8291 Section 3.
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.sites/new-mgsitelist)
-- [](https://learn.microsoft.com/graph/api/list-create?view=graph-rest-1.0)
+- [New-MgSiteList](https://learn.microsoft.com/powershell/module/microsoft.graph.sites/new-mgsitelist)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/list-create?view=graph-rest-1.0)
 
 
 
