@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Bookings-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.bookings/stop-mgvirtualeventtownhallregistrationemail
 Locale: en-US
 Module Name: Microsoft.Graph.Bookings
-ms.date: 09/22/2026
+ms.date: 01/01/2027
 PlatyPS schema version: 2024-05-01
 title: Stop-MgVirtualEventTownhallRegistrationEmail
 ---
@@ -15,9 +15,6 @@ title: Stop-MgVirtualEventTownhallRegistrationEmail
 
 Invoke action cancel
 
-> [!NOTE]
-> To view the beta release of this cmdlet, view [Stop-MgBetaVirtualEventTownhallRegistrationEmail](/powershell/module/Microsoft.Graph.Beta.Bookings/Stop-MgBetaVirtualEventTownhallRegistrationEmail?view=graph-powershell-beta)
-
 ## SYNTAX
 
 ### Cancel (Default)
@@ -27,6 +24,7 @@ Stop-MgVirtualEventTownhallRegistrationEmail -Email <string> -VirtualEventTownha
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### CancelViaIdentity
@@ -36,6 +34,7 @@ Stop-MgVirtualEventTownhallRegistrationEmail -InputObject <IBookingsIdentity>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru]
  [-Proxy <uri>] [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Bookings-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.bookings/stop-mgvirtualevent
 Locale: en-US
 Module Name: Microsoft.Graph.Bookings
-ms.date: 08/07/2026
+ms.date: 01/01/2027
 PlatyPS schema version: 2024-05-01
 title: Stop-MgVirtualEvent
 ---
@@ -15,9 +15,6 @@ title: Stop-MgVirtualEvent
 
 Invoke action cancel
 
-> [!NOTE]
-> To view the beta release of this cmdlet, view [Stop-MgBetaVirtualEvent](/powershell/module/Microsoft.Graph.Beta.Bookings/Stop-MgBetaVirtualEvent?view=graph-powershell-beta)
-
 ## SYNTAX
 
 ### Cancel (Default)
@@ -27,6 +24,7 @@ Stop-MgVirtualEvent -VirtualEventId <string> [-ResponseHeadersVariable <string>]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### CancelViaIdentity
@@ -36,6 +34,7 @@ Stop-MgVirtualEvent -InputObject <IBookingsIdentity> [-ResponseHeadersVariable <
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-PassThru] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
