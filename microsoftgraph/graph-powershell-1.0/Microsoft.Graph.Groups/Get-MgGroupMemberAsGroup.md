@@ -590,7 +590,7 @@ INPUTOBJECT `<IGroupsIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.groups/get-mggroupmemberasgroup)
+- [Get-MgGroupMemberAsGroup](https://learn.microsoft.com/powershell/module/microsoft.graph.groups/get-mggroupmemberasgroup)
 
 
 
