@@ -70,8 +70,9 @@ This cmdlet has the following aliases,
 Add a user as a registered owner of the device.
 
 ## EXAMPLES
+### Example 1: Code snippet
 
-### EXAMPLE 1
+```powershell
 
 Import-Module Microsoft.Graph.Identity.DirectoryManagement
 
@@ -80,6 +81,10 @@ $params = @{
 }
 
 New-MgDeviceRegisteredOwnerByRef -DeviceId $deviceId -BodyParameter $params
+
+```
+This example shows how to use the New-MgDeviceRegisteredOwnerByRef Cmdlet.
+
 
 ## PARAMETERS
 

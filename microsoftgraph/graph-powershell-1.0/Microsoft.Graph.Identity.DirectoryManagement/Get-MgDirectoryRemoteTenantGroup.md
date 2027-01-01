@@ -56,14 +56,6 @@ This cmdlet has the following aliases,
 
 Read the properties and relationships of a remoteTenantGroup object.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Identity.DirectoryManagement
-
-Get-MgDirectoryRemoteTenantGroup
-
 ## PARAMETERS
 
 ### -All
@@ -575,6 +567,8 @@ INPUTOBJECT `<IIdentityDirectoryManagementIdentity>`: Identity Parameter
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/get-mgdirectoryremotetenantgroup)
 - [](https://learn.microsoft.com/graph/api/remotetenantgroup-get?view=graph-rest-1.0)
 - [](https://learn.microsoft.com/graph/api/directory-list-remotetenantgroups?view=graph-rest-1.0)
+
+
 
 
 
