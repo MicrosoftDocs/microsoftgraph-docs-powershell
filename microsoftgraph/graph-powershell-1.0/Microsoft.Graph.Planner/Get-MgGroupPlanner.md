@@ -44,16 +44,6 @@ This cmdlet has the following aliases,
 
 Entry-point to Planner resource that might exist for a Unified Group.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -Break
@@ -353,6 +343,7 @@ INPUTOBJECT `<IPlannerIdentity>`: Identity Parameter
 ## RELATED LINKS
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.planner/get-mggroupplanner)
+
 
 
 
