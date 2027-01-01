@@ -379,8 +379,8 @@ INPUTOBJECT `<IApplicationsIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.applications/get-mgbetaserviceprincipallifecycle)
-- [](https://learn.microsoft.com/graph/api/identitygovernance-identitylifecycle-get?view=graph-rest-beta)
+- [Get-MgBetaServicePrincipalLifecycle](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.applications/get-mgbetaserviceprincipallifecycle)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/identitygovernance-identitylifecycle-get?view=graph-rest-beta)
 
 
 
