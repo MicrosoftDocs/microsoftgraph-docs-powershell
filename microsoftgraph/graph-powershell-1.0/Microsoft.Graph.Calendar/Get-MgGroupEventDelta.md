@@ -63,16 +63,6 @@ This allows you to maintain and synchronize a local store of events in the speci
 | Delegated (personal Microsoft account) | Calendars.Read, Calendars.ReadBasic, Calendars.ReadWrite,  |
 | Application | Calendars.Read, Calendars.ReadBasic, Calendars.ReadWrite,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -All
@@ -623,6 +613,7 @@ INPUTOBJECT `<ICalendarIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.calendar/get-mggroupeventdelta)
 - [](https://learn.microsoft.com/graph/api/event-delta?view=graph-rest-1.0)
+
 
 
 
