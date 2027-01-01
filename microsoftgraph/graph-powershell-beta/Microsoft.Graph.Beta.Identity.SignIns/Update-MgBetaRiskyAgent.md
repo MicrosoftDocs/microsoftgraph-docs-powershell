@@ -82,7 +82,7 @@ Update the navigation property riskyAgents in identityProtection
 
 ### -AdditionalInfo
 
-.
+
 
 ```yaml
 Type: System.String
@@ -164,7 +164,7 @@ HelpMessage: ''
 
 ### -AgentPlatform
 
-.
+
 
 ```yaml
 Type: System.String
@@ -191,7 +191,7 @@ HelpMessage: ''
 
 ### -AssociatedUserId
 
-.
+
 
 ```yaml
 Type: System.String
@@ -345,7 +345,7 @@ HelpMessage: ''
 
 ### -DeviceId
 
-.
+
 
 ```yaml
 Type: System.String
@@ -627,7 +627,7 @@ HelpMessage: ''
 
 ### -MachineId
 
-.
+
 
 ```yaml
 Type: System.String
@@ -905,7 +905,7 @@ HelpMessage: ''
 
 ### -Sources
 
-.
+
 
 ```yaml
 Type: System.String[]
