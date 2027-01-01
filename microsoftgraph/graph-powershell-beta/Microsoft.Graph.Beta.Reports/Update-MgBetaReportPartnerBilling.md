@@ -481,7 +481,7 @@ COMPLEX PARAMETER PROPERTIES
 To create the parameters described below, construct a hash table containing the appropriate properties.
 For information on hash tables, run Get-Help about_Hash_Tables.
 
-AGGREGATEDUSAGE <IMicrosoftGraphPartnersBillingAzureAggregatedUsage>: azureAggregatedUsage
+AGGREGATEDUSAGE `<IMicrosoftGraphPartnersBillingAzureAggregatedUsage>`: azureAggregatedUsage
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -490,7 +490,7 @@ Read-only.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
 
-BODYPARAMETER <IMicrosoftGraphPartnersBilling>: billing
+BODYPARAMETER `<IMicrosoftGraphPartnersBilling>`: billing
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -597,7 +597,7 @@ The timestamp type represents date and time information using ISO 8601 format an
 For example, midnight UTC on Jan 1, 2014 is 2014-01-01T00:00:00Z.
   [Status <String>]: longRunningOperationStatus
 
-RECONCILIATION <IMicrosoftGraphPartnersBillingReconciliation>: billingReconciliation
+RECONCILIATION `<IMicrosoftGraphPartnersBillingReconciliation>`: billingReconciliation
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -610,7 +610,7 @@ Read-only.
     [Id <String>]: The unique identifier for an entity.
 Read-only.
 
-USAGE <IMicrosoftGraphPartnersBillingAzureUsage>: azureUsage
+USAGE `<IMicrosoftGraphPartnersBillingAzureUsage>`: azureUsage
   [(Any) <Object>]: This indicates any property can be added to this object.
   [Id <String>]: The unique identifier for an entity.
 Read-only.
@@ -627,3 +627,25 @@ Read-only.
 ## RELATED LINKS
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.reports/update-mgbetareportpartnerbilling)
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
