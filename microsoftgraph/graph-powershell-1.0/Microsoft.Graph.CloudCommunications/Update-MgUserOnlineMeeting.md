@@ -122,8 +122,9 @@ Update the navigation property onlineMeetings in users
 | Application | OnlineMeetings.ReadWrite.All,  |
 
 ## EXAMPLES
+### Example 1: Code snippet
 
-### EXAMPLE 1
+```powershell
 
 Import-Module Microsoft.Graph.CloudCommunications
 
@@ -136,7 +137,12 @@ $params = @{
 # A UPN can also be used as -UserId.
 Update-MgUserOnlineMeeting -UserId $userId -OnlineMeetingId $onlineMeetingId -BodyParameter $params
 
-### EXAMPLE 2
+```
+This example shows how to use the Update-MgUserOnlineMeeting Cmdlet.
+
+### Example 2: Code snippet
+
+```powershell
 
 Import-Module Microsoft.Graph.CloudCommunications
 
@@ -148,6 +154,10 @@ $params = @{
 
 # A UPN can also be used as -UserId.
 Update-MgUserOnlineMeeting -UserId $userId -OnlineMeetingId $onlineMeetingId -BodyParameter $params
+
+```
+This example shows how to use the Update-MgUserOnlineMeeting Cmdlet.
+
 
 ## PARAMETERS
 
