@@ -52,16 +52,6 @@ Get the number of the resource
 | Delegated (personal Microsoft account) | Not supported |
 | Application | Bookings.Read.All, Bookings.Manage.All, Bookings.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -BookingBusinessId
@@ -373,6 +363,7 @@ INPUTOBJECT `<IBookingsIdentity>`: Identity Parameter
 ## RELATED LINKS
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.bookings/get-mgbookingbusinesscustomquestioncount)
+
 
 
 
