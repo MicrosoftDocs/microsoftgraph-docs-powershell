@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Beta.Search
-Module Guid: a9b76798-8d66-4a6c-b831-0bf7f950d2a6
+Module Guid: b126ca5f-a470-42d4-a2bb-1734ce8f7c42
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.beta.search/?view=graph-powershell-beta
 Help Version: 1.0.0.0
 Locale: en-US
