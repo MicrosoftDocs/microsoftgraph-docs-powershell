@@ -54,16 +54,6 @@ This cmdlet has the following aliases,
 
 Add new entity to shares
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -49392,6 +49382,7 @@ This relationship can only be used to load a specific term set.
 ## RELATED LINKS
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.files/new-mgshareshareddriveitemshareddriveitem)
+
 
 
 

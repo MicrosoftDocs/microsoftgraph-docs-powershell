@@ -71,8 +71,9 @@ This cmdlet has the following aliases,
 Restore a deleted driveItem that is currently in the recycle bin.
 
 ## EXAMPLES
+### Example 1: Code snippet
 
-### EXAMPLE 1
+```powershell
 
 Import-Module Microsoft.Graph.Files
 
@@ -84,6 +85,10 @@ $params = @{
 }
 
 Restore-MgDriveItem -DriveId $driveId -DriveItemId $driveItemId -BodyParameter $params
+
+```
+This example shows how to use the Restore-MgDriveItem Cmdlet.
+
 
 ## PARAMETERS
 
