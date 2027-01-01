@@ -46,16 +46,6 @@ This cmdlet has the following aliases,
 
 Create new navigation property to bookingCurrencies for solutions
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -399,6 +389,7 @@ For example, the currency symbol for the US dollar and for the Australian dollar
 ## RELATED LINKS
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.bookings/new-mgbookingcurrency)
+
 
 
 

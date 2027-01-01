@@ -79,8 +79,9 @@ Create a new bookingCustomQuestion object.
 | Application | Bookings.ReadWrite.All, Bookings.Manage.All,  |
 
 ## EXAMPLES
+### Example 1: Code snippet
 
-### EXAMPLE 1
+```powershell
 
 Import-Module Microsoft.Graph.Bookings
 
@@ -93,6 +94,10 @@ $params = @{
 }
 
 New-MgBookingBusinessCustomQuestion -BookingBusinessId $bookingBusinessId -BodyParameter $params
+
+```
+This example shows how to use the New-MgBookingBusinessCustomQuestion Cmdlet.
+
 
 ## PARAMETERS
 
