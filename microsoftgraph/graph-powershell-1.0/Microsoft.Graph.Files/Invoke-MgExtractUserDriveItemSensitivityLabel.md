@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Files-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.files/invoke-mgextractuserdriveitemsensitivitylabel
 Locale: en-US
 Module Name: Microsoft.Graph.Files
-ms.date: 08/07/2026
+ms.date: 01/01/2027
 PlatyPS schema version: 2024-05-01
 title: Invoke-MgExtractUserDriveItemSensitivityLabel
 ---
@@ -15,9 +15,6 @@ title: Invoke-MgExtractUserDriveItemSensitivityLabel
 
 Invoke action extractSensitivityLabels
 
-> [!NOTE]
-> To view the beta release of this cmdlet, view [Invoke-MgBetaExtractUserDriveItemSensitivityLabel](/powershell/module/Microsoft.Graph.Beta.Files/Invoke-MgBetaExtractUserDriveItemSensitivityLabel?view=graph-powershell-beta)
-
 ## SYNTAX
 
 ### Extract (Default)
@@ -27,6 +24,7 @@ Invoke-MgExtractUserDriveItemSensitivityLabel -DriveId <string> -DriveItemId <st
  -UserId <string> [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### ExtractViaIdentity
@@ -36,6 +34,7 @@ Invoke-MgExtractUserDriveItemSensitivityLabel -InputObject <IFilesIdentity>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES

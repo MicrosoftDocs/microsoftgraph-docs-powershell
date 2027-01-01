@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Files-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.files/invoke-mgfollowuserdriveroot
 Locale: en-US
 Module Name: Microsoft.Graph.Files
-ms.date: 08/07/2026
+ms.date: 01/01/2027
 PlatyPS schema version: 2024-05-01
 title: Invoke-MgFollowUserDriveRoot
 ---
@@ -15,9 +15,6 @@ title: Invoke-MgFollowUserDriveRoot
 
 Follow a driveItem.
 
-> [!NOTE]
-> To view the beta release of this cmdlet, view [Invoke-MgBetaFollowUserDriveRoot](/powershell/module/Microsoft.Graph.Beta.Files/Invoke-MgBetaFollowUserDriveRoot?view=graph-powershell-beta)
-
 ## SYNTAX
 
 ### Follow (Default)
@@ -26,7 +23,7 @@ Follow a driveItem.
 Invoke-MgFollowUserDriveRoot -DriveId <string> -UserId <string> [-ResponseHeadersVariable <string>]
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ### FollowViaIdentity
@@ -35,7 +32,7 @@ Invoke-MgFollowUserDriveRoot -DriveId <string> -UserId <string> [-ResponseHeader
 Invoke-MgFollowUserDriveRoot -InputObject <IFilesIdentity> [-ResponseHeadersVariable <string>]
  [-Break] [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES

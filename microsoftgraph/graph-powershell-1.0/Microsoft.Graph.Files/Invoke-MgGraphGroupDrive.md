@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Files-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.files/invoke-mggraphgroupdrive
 Locale: en-US
 Module Name: Microsoft.Graph.Files
-ms.date: 08/07/2026
+ms.date: 01/01/2027
 PlatyPS schema version: 2024-05-01
 title: Invoke-MgGraphGroupDrive
 ---
@@ -16,9 +16,6 @@ title: Invoke-MgGraphGroupDrive
 Get a list of driveItem objects shared with the owner of a drive.
 The driveItems returned from the sharedWithMe method always include the remoteItem facet that indicates they are items from a different drive.
 
-> [!NOTE]
-> To view the beta release of this cmdlet, view [Invoke-MgBetaGraphGroupDrive](/powershell/module/Microsoft.Graph.Beta.Files/Invoke-MgBetaGraphGroupDrive?view=graph-powershell-beta)
-
 ## SYNTAX
 
 ### Graph (Default)
@@ -28,7 +25,7 @@ Invoke-MgGraphGroupDrive -DriveId <string> -GroupId <string> [-Count] [-ExpandPr
  [-Filter <string>] [-Property <string[]>] [-Search <string>] [-Skip <int>] [-Sort <string[]>]
  [-Top <int>] [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
- [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials]
+ [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [<CommonParameters>]
 ```
 
 ### GraphViaIdentity
@@ -38,7 +35,7 @@ Invoke-MgGraphGroupDrive -InputObject <IFilesIdentity> [-Count] [-ExpandProperty
  [-Filter <string>] [-Property <string[]>] [-Search <string>] [-Skip <int>] [-Sort <string[]>]
  [-Top <int>] [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
- [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials]
+ [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [<CommonParameters>]
 ```
 
 ## ALIASES

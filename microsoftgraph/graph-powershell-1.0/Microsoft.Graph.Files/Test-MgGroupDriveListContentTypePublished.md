@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Files-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.files/test-mggroupdrivelistcontenttypepublished
 Locale: en-US
 Module Name: Microsoft.Graph.Files
-ms.date: 08/07/2026
+ms.date: 01/01/2027
 PlatyPS schema version: 2024-05-01
 title: Test-MgGroupDriveListContentTypePublished
 ---
@@ -15,9 +15,6 @@ title: Test-MgGroupDriveListContentTypePublished
 
 Check the publishing status of a contentType in a content type hub site.
 
-> [!NOTE]
-> To view the beta release of this cmdlet, view [Test-MgBetaGroupDriveListContentTypePublished](/powershell/module/Microsoft.Graph.Beta.Files/Test-MgBetaGroupDriveListContentTypePublished?view=graph-powershell-beta)
-
 ## SYNTAX
 
 ### Is (Default)
@@ -26,7 +23,7 @@ Check the publishing status of a contentType in a content type hub site.
 Test-MgGroupDriveListContentTypePublished -ContentTypeId <string> -DriveId <string>
  -GroupId <string> [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
- [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials]
+ [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [<CommonParameters>]
 ```
 
 ### IsViaIdentity
@@ -35,7 +32,7 @@ Test-MgGroupDriveListContentTypePublished -ContentTypeId <string> -DriveId <stri
 Test-MgGroupDriveListContentTypePublished -InputObject <IFilesIdentity>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
- [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials]
+ [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [<CommonParameters>]
 ```
 
 ## ALIASES

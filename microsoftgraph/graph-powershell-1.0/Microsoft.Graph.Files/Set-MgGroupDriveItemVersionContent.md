@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Files-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.files/set-mggroupdriveitemversioncontent
 Locale: en-US
 Module Name: Microsoft.Graph.Files
-ms.date: 08/07/2026
+ms.date: 01/01/2027
 PlatyPS schema version: 2024-05-01
 title: Set-MgGroupDriveItemVersionContent
 ---
@@ -14,9 +14,6 @@ title: Set-MgGroupDriveItemVersionContent
 ## SYNOPSIS
 
 The content stream for this version of the item.
-
-> [!NOTE]
-> To view the beta release of this cmdlet, view [Set-MgBetaGroupDriveItemVersionContent](/powershell/module/Microsoft.Graph.Beta.Files/Set-MgBetaGroupDriveItemVersionContent?view=graph-powershell-beta)
 
 ## SYNTAX
 
@@ -28,6 +25,7 @@ Set-MgGroupDriveItemVersionContent -DriveId <string> -DriveItemId <string>
  [-ResponseHeadersVariable <string>] [-Break] [-ContentType <string>] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### SetViaIdentity
@@ -37,6 +35,7 @@ Set-MgGroupDriveItemVersionContent -InputObject <IFilesIdentity> -InFile <string
  [-ResponseHeadersVariable <string>] [-Break] [-ContentType <string>] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## ALIASES
