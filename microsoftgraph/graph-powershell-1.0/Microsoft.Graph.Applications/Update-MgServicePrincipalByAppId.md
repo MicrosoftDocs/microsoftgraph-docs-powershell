@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Applications-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.applications/update-mgserviceprincipalbyappid
 Locale: en-US
 Module Name: Microsoft.Graph.Applications
-ms.date: 08/07/2026
+ms.date: 01/01/2027
 PlatyPS schema version: 2024-05-01
 title: Update-MgServicePrincipalByAppId
 ---
@@ -15,9 +15,6 @@ title: Update-MgServicePrincipalByAppId
 
 Create a new servicePrincipal object if it doesn't exist, or update the properties of an existing servicePrincipal object.
 This API can also create an agentIdentityBlueprintPrincipal object from an agentIdentityBlueprint if it doesn't exist, or update properties of an existing agentIdentityBlueprintPrincipal, when the @odata.type property is set to #microsoft.graph.agentIdentityBlueprintPrincipal.
-
-> [!NOTE]
-> To view the beta release of this cmdlet, view [Update-MgBetaServicePrincipalByAppId](/powershell/module/Microsoft.Graph.Beta.Applications/Update-MgBetaServicePrincipalByAppId?view=graph-powershell-beta)
 
 ## SYNTAX
 
@@ -59,6 +56,7 @@ Update-MgServicePrincipalByAppId -AppId <string> [-ResponseHeadersVariable <stri
  [-VerifiedPublisher <IMicrosoftGraphVerifiedPublisher>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### UpdateViaIdentityExpanded
@@ -99,6 +97,7 @@ Update-MgServicePrincipalByAppId -InputObject <IApplicationsIdentity> [-AppId <s
  [-VerifiedPublisher <IMicrosoftGraphVerifiedPublisher>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### Update
@@ -108,6 +107,7 @@ Update-MgServicePrincipalByAppId -AppId <string> -BodyParameter <IMicrosoftGraph
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
  [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ### UpdateViaIdentity
@@ -117,7 +117,7 @@ Update-MgServicePrincipalByAppId -InputObject <IApplicationsIdentity>
  -BodyParameter <IMicrosoftGraphServicePrincipal> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm]
+ [-ProxyUseDefaultCredentials] [-WhatIf] [-Confirm] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -569,6 +569,10 @@ HelpMessage: ''
 The roles exposed by the application that's linked to this service principal.
 For more information, see the appRoles property definition on the application entity.
 Not nullable.
+App roles and exposed delegated permission scopes (oauth2PermissionScopes) share a default limit of 700 permission definitions per service principal, including definitions inherited from the application and definitions added directly to the service principal.
+Enabled and disabled definitions both count.
+This limit counts definitions, not app role assignments.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
 To construct, see NOTES section for APPROLES properties and create a hash table.
 
 ```yaml
@@ -1419,6 +1423,9 @@ HelpMessage: ''
 The delegated permissions exposed by the application.
 For more information, see the oauth2PermissionScopes property on the application entity's api property.
 Not nullable.
+These scopes and appRoles share a default limit of 700 permission definitions per service principal.
+Enabled and disabled definitions both count.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
 To construct, see NOTES section for OAUTH2PERMISSIONSCOPES properties and create a hash table.
 
 ```yaml
@@ -2270,6 +2277,10 @@ Supports $filter (eq only).
 APPROLES <IMicrosoftGraphAppRole[]>: The roles exposed by the application that's linked to this service principal.
 For more information, see the appRoles property definition on the application entity.
 Not nullable.
+App roles and exposed delegated permission scopes (oauth2PermissionScopes) share a default limit of 700 permission definitions per service principal, including definitions inherited from the application and definitions added directly to the service principal.
+Enabled and disabled definitions both count.
+This limit counts definitions, not app role assignments.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
   [AllowedMemberTypes <String[]>]: Specifies whether this app role can be assigned to users and groups (by setting to ['User']), to other application's (by setting to ['Application'], or both (by setting to ['User', 'Application']).
 App roles supporting assignment to other applications' service principals are also known as application permissions.
 The 'Application' value is only supported for app roles defined on application entities.
@@ -2413,6 +2424,10 @@ Supports $expand.
   [AppRoles <IMicrosoftGraphAppRole[]>]: The roles exposed by the application that's linked to this service principal.
 For more information, see the appRoles property definition on the application entity.
 Not nullable.
+App roles and exposed delegated permission scopes (oauth2PermissionScopes) share a default limit of 700 permission definitions per service principal, including definitions inherited from the application and definitions added directly to the service principal.
+Enabled and disabled definitions both count.
+This limit counts definitions, not app role assignments.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
     [AllowedMemberTypes <String[]>]: Specifies whether this app role can be assigned to users and groups (by setting to ['User']), to other application's (by setting to ['Application'], or both (by setting to ['User', 'Application']).
 App roles supporting assignment to other applications' service principals are also known as application permissions.
 The 'Application' value is only supported for app roles defined on application entities.
@@ -2613,6 +2628,9 @@ Must not exceed 3,850 characters in length.
   [Oauth2PermissionScopes <IMicrosoftGraphPermissionScope[]>]: The delegated permissions exposed by the application.
 For more information, see the oauth2PermissionScopes property on the application entity's api property.
 Not nullable.
+These scopes and appRoles share a default limit of 700 permission definitions per service principal.
+Enabled and disabled definitions both count.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
     [AdminConsentDescription <String>]: A description of the delegated permissions, intended to be read by an administrator granting the permission on behalf of all users.
 This text appears in tenant-wide admin consent experiences.
     [AdminConsentDisplayName <String>]: The permission's title, intended to be read by an administrator granting the permission on behalf of all users.
@@ -3206,6 +3224,9 @@ Must not exceed 3,850 characters in length.
 OAUTH2PERMISSIONSCOPES <IMicrosoftGraphPermissionScope[]>: The delegated permissions exposed by the application.
 For more information, see the oauth2PermissionScopes property on the application entity's api property.
 Not nullable.
+These scopes and appRoles share a default limit of 700 permission definitions per service principal.
+Enabled and disabled definitions both count.
+For counting rules, behavior for existing objects above the limit, and design guidance, see App role limits.
   [AdminConsentDescription <String>]: A description of the delegated permissions, intended to be read by an administrator granting the permission on behalf of all users.
 This text appears in tenant-wide admin consent experiences.
   [AdminConsentDisplayName <String>]: The permission's title, intended to be read by an administrator granting the permission on behalf of all users.
