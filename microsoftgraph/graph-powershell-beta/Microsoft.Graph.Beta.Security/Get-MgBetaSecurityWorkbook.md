@@ -55,16 +55,6 @@ This cmdlet has the following aliases,
 
 Get a workbook by its ID.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -All
@@ -650,6 +640,7 @@ INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/get-mgbetasecurityworkbook)
 - [](https://learn.microsoft.com/graph/api/security-workbook-get?view=graph-rest-beta)
 - [](https://learn.microsoft.com/graph/api/security-list-workbooks?view=graph-rest-beta)
+
 
 
 
