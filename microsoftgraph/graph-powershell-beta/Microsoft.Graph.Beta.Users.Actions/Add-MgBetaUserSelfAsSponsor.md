@@ -46,16 +46,6 @@ This cmdlet has the following aliases,
 
 Invoke action addSelfAsSponsor
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -Break
@@ -372,6 +362,7 @@ INPUTOBJECT `<IUsersActionsIdentity>`: Identity Parameter
 ## RELATED LINKS
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.users.actions/add-mgbetauserselfassponsor)
+
 
 
 
