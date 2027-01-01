@@ -1288,7 +1288,7 @@ Read-only.
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.notes/new-mgsiteonenotesectionpage)
+- [New-MgSiteOnenoteSectionPage](https://learn.microsoft.com/powershell/module/microsoft.graph.notes/new-mgsiteonenotesectionpage)
 
 
 
