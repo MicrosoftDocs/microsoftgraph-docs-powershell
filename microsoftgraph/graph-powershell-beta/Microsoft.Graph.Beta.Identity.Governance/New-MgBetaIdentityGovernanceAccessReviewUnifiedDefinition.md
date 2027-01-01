@@ -69,58 +69,6 @@ The catalog is identified in the resourceScopes collection of the principalResou
 | Delegated (personal Microsoft account) | Not supported |
 | Application | AccessReview.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Beta.Identity.Governance
-
-$params = @{
-	displayName = "Catalog access review"
-	descriptionForAdmins = "Quarterly user-centric review of catalog resources"
-	scope = @{
-		"@odata.type" = "#microsoft.graph.principalResourceMembershipsScope"
-		principalScopes = @(
-			@{
-				"@odata.type" = "#microsoft.graph.accessReviewPrincipalScope"
-				scopeType = "allUsers"
-			}
-		)
-		resourceScopes = @(
-			@{
-				"@odata.type" = "#microsoft.graph.accessReviewResourceScope"
-				resourceId = "c6010d0c-ff41-4929-9776-fa03a03dd5ac"
-				scopeType = "catalog"
-			}
-		)
-	}
-	reviewers = @(
-		@{
-			"@odata.type" = "#microsoft.graph.accessReviewReviewerScope"
-			scopeType = "manager"
-		}
-	)
-	settings = @{
-		mailNotificationsEnabled = $true
-		reminderNotificationsEnabled = $true
-		justificationRequiredOnApproval = $true
-		instanceDurationInDays = 6
-		recommendationsEnabled = $true
-		recurrence = @{
-			pattern = @{
-				type = "absoluteMonthly"
-				interval = 1
-			}
-			range = @{
-				type = "noEnd"
-				startDate = "2026-08-31"
-			}
-		}
-	}
-}
-
-New-MgBetaIdentityGovernanceAccessReviewUnifiedDefinition -BodyParameter $params
-
 ## PARAMETERS
 
 ### -AdditionalNotificationRecipients
@@ -1652,6 +1600,7 @@ Required.
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/new-mgbetaidentitygovernanceaccessreviewunifieddefinition)
 - [](https://learn.microsoft.com/graph/api/unifiedroot-post-definitions?view=graph-rest-beta)
+
 
 
 
