@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Beta.Education
-Module Guid: 3429640d-c4a5-422b-9000-5a5f71a79cfb
+Module Guid: 18ea5f37-e267-4d63-bf1c-2fffaf0d0b5f
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.beta.education/?view=graph-powershell-beta
 Help Version: 1.0.0.0
 Locale: en-US
