@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/get-mgdirectorytenantgovernancerelatedtenantmultitenantapplicationmetric
 Locale: en-US
 Module Name: Microsoft.Graph.Identity.DirectoryManagement
-ms.date: 10/02/2026
+ms.date: 01/01/2027
 PlatyPS schema version: 2024-05-01
 title: Get-MgDirectoryTenantGovernanceRelatedTenantMultiTenantApplicationMetric
 ---
@@ -13,10 +13,8 @@ title: Get-MgDirectoryTenantGovernanceRelatedTenantMultiTenantApplicationMetric
 
 ## SYNOPSIS
 
-Get multiTenantApplicationMetrics from directory
-
-> [!NOTE]
-> To view the beta release of this cmdlet, view [Get-MgBetaDirectoryTenantGovernanceRelatedTenantMultiTenantApplicationMetric](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/Get-MgBetaDirectoryTenantGovernanceRelatedTenantMultiTenantApplicationMetric?view=graph-powershell-beta)
+Multi-tenant application usage metrics for this related tenant.
+Expanded by default.
 
 ## SYNTAX
 
@@ -27,7 +25,7 @@ Get-MgDirectoryTenantGovernanceRelatedTenantMultiTenantApplicationMetric -Relate
  [-ExpandProperty <string[]>] [-Property <string[]>] [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials]
+ [-ProxyUseDefaultCredentials] [<CommonParameters>]
 ```
 
 ### GetViaIdentity
@@ -37,7 +35,7 @@ Get-MgDirectoryTenantGovernanceRelatedTenantMultiTenantApplicationMetric
  -InputObject <IIdentityDirectoryManagementIdentity> [-ExpandProperty <string[]>]
  [-Property <string[]>] [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
- [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials]
+ [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -47,7 +45,8 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Get multiTenantApplicationMetrics from directory
+Multi-tenant application usage metrics for this related tenant.
+Expanded by default.
 
 ## PARAMETERS
 

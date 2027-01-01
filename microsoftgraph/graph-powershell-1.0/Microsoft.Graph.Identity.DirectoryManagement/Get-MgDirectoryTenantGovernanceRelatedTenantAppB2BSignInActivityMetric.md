@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/get-mgdirectorytenantgovernancerelatedtenantappb2bsigninactivitymetric
 Locale: en-US
 Module Name: Microsoft.Graph.Identity.DirectoryManagement
-ms.date: 10/02/2026
+ms.date: 01/01/2027
 PlatyPS schema version: 2024-05-01
 title: Get-MgDirectoryTenantGovernanceRelatedTenantAppB2BSignInActivityMetric
 ---
@@ -13,10 +13,8 @@ title: Get-MgDirectoryTenantGovernanceRelatedTenantAppB2BSignInActivityMetric
 
 ## SYNOPSIS
 
-Get appB2BSignInActivityMetrics from directory
-
-> [!NOTE]
-> To view the beta release of this cmdlet, view [Get-MgBetaDirectoryTenantGovernanceRelatedTenantAppB2BSignInActivityMetric](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/Get-MgBetaDirectoryTenantGovernanceRelatedTenantAppB2BSignInActivityMetric?view=graph-powershell-beta)
+B2B sign-in activity metrics for this related tenant.
+Expanded by default.
 
 ## SYNTAX
 
@@ -27,7 +25,7 @@ Get-MgDirectoryTenantGovernanceRelatedTenantAppB2BSignInActivityMetric -RelatedT
  [-ExpandProperty <string[]>] [-Property <string[]>] [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials]
+ [-ProxyUseDefaultCredentials] [<CommonParameters>]
 ```
 
 ### GetViaIdentity
@@ -37,7 +35,7 @@ Get-MgDirectoryTenantGovernanceRelatedTenantAppB2BSignInActivityMetric
  -InputObject <IIdentityDirectoryManagementIdentity> [-ExpandProperty <string[]>]
  [-Property <string[]>] [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
- [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials]
+ [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [<CommonParameters>]
 ```
 
 ## ALIASES
@@ -47,7 +45,8 @@ This cmdlet has the following aliases,
 
 ## DESCRIPTION
 
-Get appB2BSignInActivityMetrics from directory
+B2B sign-in activity metrics for this related tenant.
+Expanded by default.
 
 ## PARAMETERS
 

@@ -4,7 +4,7 @@ external help file: Microsoft.Graph.Identity.DirectoryManagement-Help.xml
 HelpUri: https://learn.microsoft.com/powershell/module/microsoft.graph.identity.directorymanagement/find-mgtenantrelationshiptenantinformationbydomainname
 Locale: en-US
 Module Name: Microsoft.Graph.Identity.DirectoryManagement
-ms.date: 10/02/2026
+ms.date: 01/01/2027
 PlatyPS schema version: 2024-05-01
 title: Find-MgTenantRelationshipTenantInformationByDomainName
 ---
@@ -16,9 +16,6 @@ title: Find-MgTenantRelationshipTenantInformationByDomainName
 Given a domain name, search for a tenant and read its tenantInformation.
 You can use this API to validate tenant information and use the tenantId to configure cross-tenant access settings between you and the tenant.
 
-> [!NOTE]
-> To view the beta release of this cmdlet, view [Find-MgBetaTenantRelationshipTenantInformationByDomainName](/powershell/module/Microsoft.Graph.Beta.Identity.DirectoryManagement/Find-MgBetaTenantRelationshipTenantInformationByDomainName?view=graph-powershell-beta)
-
 ## SYNTAX
 
 ### Find (Default)
@@ -27,7 +24,7 @@ You can use this API to validate tenant information and use the tenantId to conf
 Find-MgTenantRelationshipTenantInformationByDomainName -DomainName <string>
  [-ResponseHeadersVariable <string>] [-Break] [-Headers <IDictionary>]
  [-HttpPipelineAppend <SendAsyncStep[]>] [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>]
- [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials]
+ [-ProxyCredential <pscredential>] [-ProxyUseDefaultCredentials] [<CommonParameters>]
 ```
 
 ### FindViaIdentity
@@ -37,7 +34,7 @@ Find-MgTenantRelationshipTenantInformationByDomainName
  -InputObject <IIdentityDirectoryManagementIdentity> [-ResponseHeadersVariable <string>] [-Break]
  [-Headers <IDictionary>] [-HttpPipelineAppend <SendAsyncStep[]>]
  [-HttpPipelinePrepend <SendAsyncStep[]>] [-Proxy <uri>] [-ProxyCredential <pscredential>]
- [-ProxyUseDefaultCredentials]
+ [-ProxyUseDefaultCredentials] [<CommonParameters>]
 ```
 
 ## ALIASES
