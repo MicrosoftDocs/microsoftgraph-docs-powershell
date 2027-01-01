@@ -57,21 +57,6 @@ This action initiates the migration process for one or more Microsoft Defender f
 | Delegated (personal Microsoft account) | Not supported |
 | Application | SecurityIdentitiesMigration.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Beta.Security
-
-$params = @{
-	sensorIds = @(
-	"fdce0c43-15e8-e322-7656-aff297505af5"
-"a1b2c3d4-e5f6-7890-abcd-ef1234567890"
-)
-}
-
-Move-MgBetaSecurityIdentitySensorMigration -BodyParameter $params
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -390,6 +375,7 @@ BODYPARAMETER `<IPathsX2WxgdSecurityIdentitiesSensormigrationMicrosoftGraphSecur
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/move-mgbetasecurityidentitysensormigration)
 - [](https://learn.microsoft.com/graph/api/security-sensormigration-migrate?view=graph-rest-beta)
+
 
 
 

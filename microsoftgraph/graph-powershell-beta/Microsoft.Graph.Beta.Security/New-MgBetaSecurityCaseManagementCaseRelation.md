@@ -78,19 +78,6 @@ Create a concrete external resource relation for a case.
 | Delegated (personal Microsoft account) | Not supported |
 | Application | CaseManagement.ReadWrite.All,  |
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Beta.Security
-
-$params = @{
-	"@odata.type" = "#microsoft.graph.security.caseManagement.incidentRelation"
-	relatedResourceId = "987654321"
-}
-
-New-MgBetaSecurityCaseManagementCaseRelation -CaseId $caseId -BodyParameter $params
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -747,6 +734,7 @@ INPUTOBJECT `<ISecurityIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.security/new-mgbetasecuritycasemanagementcaserelation)
 - [](https://learn.microsoft.com/graph/api/security-casemanagement-case-post-relations?view=graph-rest-beta)
+
 
 
 
