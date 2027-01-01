@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.ConfigurationManagement
-Module Guid: 989680cd-2373-46f0-bdb0-6c6f99a4e760
+Module Guid: e0a21c77-386a-4db7-a694-1c0098aff7e4
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.configurationmanagement/?view=graph-powershell-1.0
 Help Version: 1.0.0.0
 Locale: en-US
