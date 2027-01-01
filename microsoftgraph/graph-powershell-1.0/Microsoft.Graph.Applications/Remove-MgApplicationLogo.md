@@ -409,7 +409,7 @@ INPUTOBJECT `<IApplicationsIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.applications/remove-mgapplicationlogo)
+- [Remove-MgApplicationLogo](https://learn.microsoft.com/powershell/module/microsoft.graph.applications/remove-mgapplicationlogo)
 
 
 
