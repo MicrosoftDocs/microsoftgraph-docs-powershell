@@ -713,7 +713,7 @@ Not supported for custom roles.
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/new-mgbetarolemanagementdirectorydeleteditemroledefinition)
+- [New-MgBetaRoleManagementDirectoryDeletedItemRoleDefinition](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/new-mgbetarolemanagementdirectorydeleteditemroledefinition)
 
 
 

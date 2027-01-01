@@ -694,7 +694,7 @@ INPUTOBJECT `<IIdentityGovernanceIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/get-mgbetaidentitygovernancelifecycleworkflowdeleteditemlifecyclepolicyversionreportsubject)
+- [Get-MgBetaIdentityGovernanceLifecycleWorkflowDeletedItemLifecyclePolicyVersionReportSubject](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/get-mgbetaidentitygovernancelifecycleworkflowdeleteditemlifecyclepolicyversionreportsubject)
 
 
 

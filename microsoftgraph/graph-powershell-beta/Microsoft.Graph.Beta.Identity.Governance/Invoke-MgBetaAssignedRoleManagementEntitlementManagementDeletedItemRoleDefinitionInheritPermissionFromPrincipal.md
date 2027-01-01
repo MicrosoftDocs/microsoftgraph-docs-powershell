@@ -677,8 +677,8 @@ INPUTOBJECT `<IIdentityGovernanceIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/invoke-mgbetaassignedrolemanagemententitlementmanagementdeleteditemroledefinitioninheritpermissionfromprincipal)
-- [](https://learn.microsoft.com/graph/api/unifiedroledefinition-assignedprincipals?view=graph-rest-beta)
+- [Invoke-MgBetaAssignedRoleManagementEntitlementManagementDeletedItemRoleDefinitionInheritPermissionFromPrincipal](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.identity.governance/invoke-mgbetaassignedrolemanagemententitlementmanagementdeleteditemroledefinitioninheritpermissionfromprincipal)
+- [Graph API Reference](https://learn.microsoft.com/graph/api/unifiedroledefinition-assignedprincipals?view=graph-rest-beta)
 
 
 
