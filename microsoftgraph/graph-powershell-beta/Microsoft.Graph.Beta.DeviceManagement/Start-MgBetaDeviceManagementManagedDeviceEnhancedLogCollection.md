@@ -71,16 +71,6 @@ This cmdlet has the following aliases,
 
 Triggers an AppleCare-authorized enhanced log collection session on a supervised Apple device.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-{{ Add code here }}
-
-### EXAMPLE 2
-
-{{ Add code here }}
-
 ## PARAMETERS
 
 ### -AdditionalProperties
@@ -605,6 +595,7 @@ INPUTOBJECT `<IDeviceManagementIdentity>`: Identity Parameter
 ## RELATED LINKS
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.devicemanagement/start-mgbetadevicemanagementmanageddeviceenhancedlogcollection)
+
 
 
 
