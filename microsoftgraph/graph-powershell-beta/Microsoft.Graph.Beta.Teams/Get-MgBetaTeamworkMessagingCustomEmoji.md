@@ -55,14 +55,6 @@ This cmdlet has the following aliases,
 
 The collection of custom emojis available in organization messaging.
 
-## EXAMPLES
-
-### EXAMPLE 1
-
-Import-Module Microsoft.Graph.Beta.Teams
-
-Get-MgBetaTeamworkMessagingCustomEmoji
-
 ## PARAMETERS
 
 ### -All
@@ -584,6 +576,8 @@ INPUTOBJECT `<ITeamsIdentity>`: Identity Parameter
 
 - [](https://learn.microsoft.com/powershell/module/microsoft.graph.beta.teams/get-mgbetateamworkmessagingcustomemoji)
 - [](https://learn.microsoft.com/graph/api/teamworkmessaging-list-customemojis?view=graph-rest-beta)
+
+
 
 
 
