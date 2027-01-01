@@ -1,6 +1,6 @@
 ---
 Module Name: Microsoft.Graph.Compliance
-Module Guid: d34d64a7-44ef-4797-9dfa-6919a4435e3e
+Module Guid: c43cf457-f5b3-4c35-9ebd-b5e4dab6dc79
 Download Help Link: https://learn.microsoft.com/en-us/powershell/module/microsoft.graph.compliance/?view=graph-powershell-1.0
 Help Version: 1.0.0.0
 Locale: en-US
