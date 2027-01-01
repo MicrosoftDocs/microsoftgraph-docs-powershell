@@ -402,7 +402,7 @@ INPUTOBJECT `<IFilesIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.files/get-mguserdriveitemlistitemversioncount)
+- [Get-MgUserDriveItemListItemVersionCount](https://learn.microsoft.com/powershell/module/microsoft.graph.files/get-mguserdriveitemlistitemversioncount)
 
 
 

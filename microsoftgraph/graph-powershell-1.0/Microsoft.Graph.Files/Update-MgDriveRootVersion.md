@@ -707,7 +707,7 @@ Read-only.
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.files/update-mgdriverootversion)
+- [Update-MgDriveRootVersion](https://learn.microsoft.com/powershell/module/microsoft.graph.files/update-mgdriverootversion)
 
 
 

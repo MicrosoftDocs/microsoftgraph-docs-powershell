@@ -624,7 +624,7 @@ INPUTOBJECT `<IFilesIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.files/get-mgdriveitempermission)
+- [Get-MgDriveItemPermission](https://learn.microsoft.com/powershell/module/microsoft.graph.files/get-mgdriveitempermission)
 
 
 

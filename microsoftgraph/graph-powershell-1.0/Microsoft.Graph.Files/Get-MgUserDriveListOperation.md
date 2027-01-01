@@ -599,7 +599,7 @@ INPUTOBJECT `<IFilesIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.files/get-mguserdrivelistoperation)
+- [Get-MgUserDriveListOperation](https://learn.microsoft.com/powershell/module/microsoft.graph.files/get-mguserdrivelistoperation)
 
 
 

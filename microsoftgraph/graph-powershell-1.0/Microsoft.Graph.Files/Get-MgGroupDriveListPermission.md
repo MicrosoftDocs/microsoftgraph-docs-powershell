@@ -603,7 +603,7 @@ INPUTOBJECT `<IFilesIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.files/get-mggroupdrivelistpermission)
+- [Get-MgGroupDriveListPermission](https://learn.microsoft.com/powershell/module/microsoft.graph.files/get-mggroupdrivelistpermission)
 
 
 

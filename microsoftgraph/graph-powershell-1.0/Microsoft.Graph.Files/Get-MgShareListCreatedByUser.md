@@ -363,7 +363,7 @@ INPUTOBJECT `<IFilesIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.files/get-mgsharelistcreatedbyuser)
+- [Get-MgShareListCreatedByUser](https://learn.microsoft.com/powershell/module/microsoft.graph.files/get-mgsharelistcreatedbyuser)
 
 
 

@@ -426,7 +426,7 @@ INPUTOBJECT `<IFilesIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.files/remove-mgdrivelistoperation)
+- [Remove-MgDriveListOperation](https://learn.microsoft.com/powershell/module/microsoft.graph.files/remove-mgdrivelistoperation)
 
 
 

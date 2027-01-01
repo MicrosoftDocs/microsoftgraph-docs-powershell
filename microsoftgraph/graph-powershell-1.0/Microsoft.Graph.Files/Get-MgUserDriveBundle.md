@@ -601,7 +601,7 @@ INPUTOBJECT `<IFilesIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.files/get-mguserdrivebundle)
+- [Get-MgUserDriveBundle](https://learn.microsoft.com/powershell/module/microsoft.graph.files/get-mguserdrivebundle)
 
 
 

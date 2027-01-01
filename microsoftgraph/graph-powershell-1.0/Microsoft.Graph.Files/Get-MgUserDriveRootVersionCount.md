@@ -380,7 +380,7 @@ INPUTOBJECT `<IFilesIdentity>`: Identity Parameter
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.files/get-mguserdriverootversioncount)
+- [Get-MgUserDriveRootVersionCount](https://learn.microsoft.com/powershell/module/microsoft.graph.files/get-mguserdriverootversioncount)
 
 
 

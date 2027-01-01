@@ -709,7 +709,7 @@ Read-only.
 
 ## RELATED LINKS
 
-- [](https://learn.microsoft.com/powershell/module/microsoft.graph.files/new-mguserdrivelistitemversion)
+- [New-MgUserDriveListItemVersion](https://learn.microsoft.com/powershell/module/microsoft.graph.files/new-mguserdrivelistitemversion)
 
 
 
